@@ -14,7 +14,7 @@ A /loop works `roadmap.md` one item per tick. Its rules, launch queue and state 
 
 ## Old names that stay on purpose
 Ex-Icelus (2026-12-01, Joshua wanted a dead simple name, bare "Dave" belongs to Dave Inc), ex-Charwork, ex-Wiretext, ex-Blockframe, ex-Blockprint, ex-Glyphic, ex-Glyphbox, ex-Morpheus, ex-Morphis (all 2026-10-19; Apple refused Morpheus and Morphis was a coinage, so it became Icelus). Bundle ID `com.nulljosh.wiretext`, Kotlin package
-`com.nulljosh.charwork`, Pages project `wiretext` (wiretext.jaybulb.com still serves), localStorage keys
+`com.nulljosh.charwork`, Pages project `wiretext` (wiretext.jaybulb.com has no DNS record as of 2026-12-01; wiretext.pages.dev serves), localStorage keys
 `wiretext-theme` and `wiretext-tour-seen`, `blockprint-doc` and `blockprint-ascii`, the `blockprint: 1` file key and opening `.blockprint` files, plus `glyphic-palette` and `glyphic-language` storage keys and opening `.glyphic` files, plus the `glyphbox-look`, `glyphbox-more`, `glyphbox-system` and `glyphbox-tour-seen` keys, the `glyphbox-session` Keychain service, opening `.glyphbox` files and the glyphbox.jaybulb.com, morpheus.jaybulb.com and morphis.jaybulb.com hosts (still serve, still allowed to use Describe it). Since Davey: the `icelusLibrary` and `icelusSystem` file keys, the `icelus-files` and `icelus-file-<id>` localStorage keys, opening `.icelus` files, the `icelus://` MCP resource URIs, the MCP registry name `com.jaybulb.icelus/icelus`, the `icelus-private` repo and the icelus.jaybulb.com host. Renaming any of them breaks installs or resets preferences.
 
 ## Run
