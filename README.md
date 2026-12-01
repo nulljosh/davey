@@ -1,11 +1,11 @@
-<img src="icon.svg" width="80" alt="Icelus">
+<img src="icon.svg" width="80" alt="Davey">
 
 ![version](https://img.shields.io/badge/version-v55.5.0-blue)
 ![license](https://img.shields.io/badge/license-Apache%202.0-green)
 
 Describe a screen and it draws. Then edit it like Figma, with real buttons, fields and switches. Underneath, every screen is text on a character grid, so it pastes into a README or a chat and stays editable.
 
-Free on the web, $0.99 on the App Store for iPhone, iPad and Mac.
+Free on the web, $0.99 on the App Store for iPhone, iPad and Mac. Formerly Icelus.
 
 ## Features
 

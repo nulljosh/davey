@@ -37,6 +37,6 @@ struct BoxyView: View {
             }
         }
         .frame(width: size, height: size)
-        .accessibilityLabel("Boxy, the Icelus mascot")
+        .accessibilityLabel("Boxy, the Davey mascot")
     }
 }

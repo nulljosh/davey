@@ -1,11 +1,11 @@
 ---
-name: icelus
-description: Design a UI screen in Icelus, a design tool whose screens are text underneath, so they paste into a PR, issue, README or chat. Use when someone asks for a screen, wireframe, mockup or layout, wants to show a UI idea without an image, or wants a design handed to a coding agent.
+name: davey
+description: Design a UI screen in Davey, a design tool whose screens are text underneath, so they paste into a PR, issue, README or chat. Use when someone asks for a screen, wireframe, mockup or layout, wants to show a UI idea without an image, or wants a design handed to a coding agent.
 ---
 
-# Icelus
+# Davey
 
-Icelus is a design tool for screens. In the app a person describes a screen in a chat (Describe it) or
+Davey is a design tool for screens. In the app a person describes a screen in a chat (Describe it) or
 edits it on a real canvas; underneath, every screen is text in box-drawing characters, so it goes anywhere
 words go and stays editable at https://icelus.jaybulb.com.
 
@@ -41,7 +41,7 @@ Turn it into a wireframe with whichever is to hand:
 
 - MCP: add `https://icelus.jaybulb.com/mcp` and call `sketch_to_wireframe` with `{ "source": "..." }`.
 - HTTP: `curl -sX POST https://icelus.jaybulb.com/api/parse -H 'content-type: application/json' -d '{"source":"[OK]"}'`
-- Repo checkout: `printf '[OK]' | node bin/icelus.js draw`
+- Repo checkout: `printf '[OK]' | node bin/davey.js draw`
 
 Each returns the wireframe `text` and, for the API, a `project` file. Paste `text` in a fenced code block.
 
@@ -59,14 +59,14 @@ The person can open the project file in the app to keep editing by hand.
 When the screens are agreed, turn them into a build brief and build from it:
 
 - In the app: Export, then Copy for Claude Code (or Download build brief for a `BUILD.md`).
-- CLI: `node bin/icelus.js handoff project.json > BUILD.md`.
+- CLI: `node bin/davey.js handoff project.json > BUILD.md`.
 - MCP: `wireframe_to_handoff` with `{ "project": ... }`.
 
 To show the screens to people: Export, then Present (Save as PDF from there), or Download deck; CLI
-`node bin/icelus.js deck project.json > deck.html`; MCP `wireframe_to_deck`.
+`node bin/davey.js deck project.json > deck.html`; MCP `wireframe_to_deck`.
 
 For code instead of a brief: Export, then Copy React code or Copy SwiftUI code; CLI
-`node bin/icelus.js react project.json > Layout.jsx` (or `swiftui`); MCP `wireframe_to_code` with
+`node bin/davey.js react project.json > Layout.jsx` (or `swiftui`); MCP `wireframe_to_code` with
 `{ "project": ..., "format": "react" }`. Both compile as they are.
 
 The brief draws every screen, lists each part with its words, place and state, gives the flow between

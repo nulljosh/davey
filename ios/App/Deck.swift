@@ -17,7 +17,7 @@ func slides(_ elements: [Element], cols: Int, rows: Int) -> [Slide] {
     }
     if !screens.isEmpty { return screens.map { Slide(title: ($0.text ?? "").isEmpty ? "Screen" : $0.text!, text: crop($0)) } }
     let all = trimText(grid.map { String($0) }.joined(separator: "\n"))
-    return all.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? [] : [Slide(title: "Icelus", text: all)]
+    return all.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? [] : [Slide(title: "Davey", text: all)]
 }
 
 /// How big a slide's text can be: its widest line and its line count.
@@ -32,7 +32,7 @@ private func esc(_ s: String) -> String {
         .replacingOccurrences(of: "'", with: "&#39;")
 }
 
-func toDeck(_ elements: [Element], cols: Int, rows: Int, title: String = "Icelus deck") -> String {
+func toDeck(_ elements: [Element], cols: Int, rows: Int, title: String = "Davey deck") -> String {
     let list = slides(elements, cols: cols, rows: rows)
     let sections = list.enumerated().map { i, s -> String in
         let (w, h) = slideSize(s.text)

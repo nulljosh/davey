@@ -1,6 +1,6 @@
-# Icelus strategy
+# Davey strategy
 
-Written 2026-10-18, updated 2026-10-19 for v37. Direction changed on 2026-10-19: Icelus is a real design tool (Figma and Photoshop, with real elements) that you can talk to, and the text underneath is what makes it agent-readable. Rivals in detail: [RESEARCH.md](RESEARCH.md). Money: [MONEY.md](../MONEY.md). Order of work: [roadmap.md](../roadmap.md).
+Written 2026-10-18, updated 2026-10-19 for v37. Direction changed on 2026-10-19: Davey is a real design tool (Figma and Photoshop, with real elements) that you can talk to, and the text underneath is what makes it agent-readable. Rivals in detail: [RESEARCH.md](RESEARCH.md). Money: [MONEY.md](../MONEY.md). Order of work: [roadmap.md](../roadmap.md).
 
 ## Where it stands
 
@@ -20,7 +20,7 @@ checkout sells nothing.
 
 ## Rivals and the gaps they leave
 
-| Tool | What it does well | Gap Icelus takes |
+| Tool | What it does well | Gap Davey takes |
 |---|---|---|
 | Monodraw ($9.99, Mac) | Connected arrows, banners, groups, layers | No web, no iPhone, no agents, ten times the price |
 | ASCIIFlow (free, web) | Fast boxes, lines and freehand | No parts, no app, no API |
@@ -33,7 +33,7 @@ checkout sells nothing.
 | Google Stitch (free, Gemini) | Infinite canvas, voice, clickable prototypes, DESIGN.md export, an MCP server for Claude Code | Output is pixels and code; no component library, no multiplayer yet |
 | Claude Design (Anthropic, April 2026) | Prompt to prototype, decks, design systems from a codebase, Claude Code handoff | A heavy design surface, not a sketch that pastes into a PR |
 
-The pattern: every tool outputs a picture or a file. Icelus outputs text. Text diffs, pastes, survives
+The pattern: every tool outputs a picture or a file. Davey outputs text. Text diffs, pastes, survives
 in a commit, and is the native language of agents.
 
 ## Gaps to close, ranked (research 2026-10-19)
@@ -41,7 +41,7 @@ Ranked by how many rivals have it times how cheap it is for us. Each one ships o
 
 1. Share by link (Excalidraw, Stitch, Claude Design). **Done 2026-10-19:** the sketch rides in the URL hash, no server.
 2. A bigger part library (Balsamiq has about 75 controls). **Started 2026-10-19:** 23 to 37 parts plus four drawing tools.
-3. A typed syntax that renders in Markdown (Mermaid, Salt). **Done 2026-10-19:** Type it in the app, `/api/parse`, an MCP tool. Still to do: a `icelus` Markdown fence that renders on GitHub.
+3. A typed syntax that renders in Markdown (Mermaid, Salt). **Done 2026-10-19:** Type it in the app, `/api/parse`, an MCP tool. Still to do: a `davey` Markdown fence that renders on GitHub.
 4. Several screens and a click-through prototype (Stitch, Claude Design, Balsamiq). Screens are done (v6); play mode is v54.
 5. Describe it, prompt to screen (Stitch, Uizard, Claude Design). **Done 2026-10-19 on the web (v37):** Workers AI, free daily quota, app origin only. Next: the native chat and a bring-your-own Claude key.
 6. Groups and layers (Monodraw). **Done** in v16 and v17.
@@ -88,12 +88,12 @@ Sources: [Claude Design June update](https://pureai.com/articles/2026/06/17/anth
 
 Own the plain-text screen format, the way Markdown owns plain-text documents.
 
-1. **Publish the format.** A short open spec for `.icelus` projects and the typed syntax (v5), Apache 2.0.
-   Anyone can render it; Icelus is the best editor for it.
+1. **Publish the format.** A short open spec for `.davey` projects and the typed syntax (v5), Apache 2.0.
+   Anyone can render it; Davey is the best editor for it.
 2. **Be in every agent's hands.** The MCP server and API exist now. Add the Claude skill, MCP directory listings,
-   and an `npx icelus` CLI, so when an agent is asked to sketch a screen it reaches for Icelus.
+   and an `npx davey` CLI, so when an agent is asked to sketch a screen it reaches for Davey.
 3. **Be where the text lands.** A GitHub Action that renders and checks wireframes in READMEs and PRs, VS Code and
-   Obsidian plugins, Slack unfurls. Every pasted sketch carries a small "made with Icelus" link back.
+   Obsidian plugins, Slack unfurls. Every pasted sketch carries a small "made with Davey" link back.
 4. **Price it out of reach.** Free on the web forever, $0.99 native. Nobody undercuts free plus a dollar.
 5. **A data moat.** A public gallery of screens (v93). Templates people remix keep them here; the gallery
    also teaches agents what good screens look like.
@@ -112,7 +112,7 @@ Era 3 (Claude Design, v21 to v30) is done and Describe it closed the loop in v37
 
 ## Toward Figma
 
-Figma won on multiplayer, components and prototypes. Icelus does each one in text.
+Figma won on multiplayer, components and prototypes. Davey does each one in text.
 
 - Together (Era 7, v63 to v72): accounts, cloud projects, live editing through a Durable Object, comments, history, branches.
 - Symbols and variants (v18, v19), libraries (v48), variables and modes (v47), auto layout (v43).

@@ -74,18 +74,18 @@ private func jsx(_ p: CodePart) -> String {
 
 private func css(_ cols: Int) -> String {
     """
-    .icelus { --row: 1.5em; position: relative; font: 14px/1.5 ui-monospace, "SF Mono", Menlo, monospace; width: \(cols)ch; }
-    .icelus .part, .icelus .screen { position: absolute; box-sizing: border-box; }
-    .icelus .accent { color: #1D4ED8; }
-    .icelus .screen { border: 1px solid currentColor; border-radius: 8px; }
-    .icelus .screen h2 { margin: 0; padding: 0 1ch; font-size: inherit; }
-    .icelus pre, .icelus p, .icelus h1 { margin: 0; font: inherit; white-space: pre; }
-    .icelus h1 { font-weight: 700; font-size: 2em; line-height: calc(3 * var(--row) / 2); }
-    .icelus input, .icelus select, .icelus button { font: inherit; width: 100%; box-sizing: border-box; }
-    .icelus label input { width: auto; }
-    .icelus hr { margin: calc(var(--row) / 2) 0 0; }
-    .icelus table { border-collapse: collapse; width: 100%; }
-    .icelus th, .icelus td { border: 1px solid currentColor; padding: 0 1ch; text-align: left; }
+    .davey { --row: 1.5em; position: relative; font: 14px/1.5 ui-monospace, "SF Mono", Menlo, monospace; width: \(cols)ch; }
+    .davey .part, .davey .screen { position: absolute; box-sizing: border-box; }
+    .davey .accent { color: #1D4ED8; }
+    .davey .screen { border: 1px solid currentColor; border-radius: 8px; }
+    .davey .screen h2 { margin: 0; padding: 0 1ch; font-size: inherit; }
+    .davey pre, .davey p, .davey h1 { margin: 0; font: inherit; white-space: pre; }
+    .davey h1 { font-weight: 700; font-size: 2em; line-height: calc(3 * var(--row) / 2); }
+    .davey input, .davey select, .davey button { font: inherit; width: 100%; box-sizing: border-box; }
+    .davey label input { width: auto; }
+    .davey hr { margin: calc(var(--row) / 2) 0 0; }
+    .davey table { border-collapse: collapse; width: 100%; }
+    .davey th, .davey td { border: 1px solid currentColor; padding: 0 1ch; text-align: left; }
     """
 }
 
@@ -110,12 +110,12 @@ func toReact(_ elements: [Element], cols: Int, rows: Int, name: String = "Layout
         return "      <div className={\(js("part part-\(el.presetId)\(el.accent ? " accent" : "")"))} \(box)>\(jsx(p))</div>"
     }
     return """
-    // \(id), drawn in Icelus. A React component with plain CSS; restyle it as you build.
+    // \(id), drawn in Davey. A React component with plain CSS; restyle it as you build.
     const css = \(js(css(n(cols))));
 
     export default function \(id)() {
       return (
-        <main className="icelus" style={{ height: 'calc(\(n(rows)) * var(--row))' }}>
+        <main className="davey" style={{ height: 'calc(\(n(rows)) * var(--row))' }}>
           <style>{css}</style>
     \(parts.joined(separator: "\n"))
         </main>
@@ -164,7 +164,7 @@ func toSwiftUI(_ elements: [Element], cols: Int, rows: Int, name: String = "Layo
         return "            \(view)\n                .frame(width: \(n(el.width)) * ch, height: \(n(el.height)) * row, alignment: .topLeading)\n                .offset(x: \(n(el.col)) * ch, y: \(n(el.row)) * row)"
     }
     return """
-    // \(id), drawn in Icelus. A SwiftUI view on the character grid; restyle it as you build.
+    // \(id), drawn in Davey. A SwiftUI view on the character grid; restyle it as you build.
     import SwiftUI
 
     struct \(id): View {

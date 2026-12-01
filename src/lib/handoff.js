@@ -11,7 +11,7 @@ import { critique, critiqueMessage } from './critique.js';
 const cell = s => String(s ?? '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
 const words = el => cell(el.text ?? el.template.join(' ').replace(/[─│┌┐└┘├┤┬┴┼╭╮╰╯━┃┏┓┗┛═║╔╗╚╝\[\]()]+|_{2,}/g, ' '));
 
-export function handoff(elements, cols, rows, name = 'Icelus project') {
+export function handoff(elements, cols, rows, name = 'Davey project') {
   const shown = elements.filter(el => !el.hidden);
   const grid = renderElements(shown, cols, rows);
   const screens = shown.filter(el => el.presetId === 'screen').sort((a, b) => a.row - b.row || a.col - b.col);
@@ -21,7 +21,7 @@ export function handoff(elements, cols, rows, name = 'Icelus project') {
     'Build these screens as a working app. Each screen is drawn in plain text below: match its layout, its order and its words. ' +
     'The parts list gives each part\'s kind and where it sits on the character grid (column, row, width by height). ' +
     'Arrows in the Flow section are navigation; the part in parentheses is what you press. States are how a part looks pressed, disabled or in error. ' +
-    'Notes are open requests from the designer; do them. Use the project file at the end with the Icelus MCP server ' +
+    'Notes are open requests from the designer; do them. Use the project file at the end with the Davey MCP server ' +
     '(https://icelus.jaybulb.com/mcp) if you need to change the design.', ''];
   const flow = flowLines(shown);
   if (flow.length) out.push('## Flow', '', ...flow, '');
@@ -31,7 +31,7 @@ export function handoff(elements, cols, rows, name = 'Icelus project') {
     const parts = g.parts.filter(el => el.presetId !== 'line').sort((a, b) => a.row - b.row || a.col - b.col);
     out.push(`## ${g.title}`, '', '```', trimText(text), '```', '');
     const { source } = toSketch(parts);
-    if (source.trim()) out.push('Typed lines (the Icelus syntax):', '', '```', source.trim(), '```', '');
+    if (source.trim()) out.push('Typed lines (the Davey syntax):', '', '```', source.trim(), '```', '');
     if (parts.length) {
       out.push('| Part | Words | Where | State |', '|---|---|---|---|');
       for (const el of parts) out.push(`| ${cell(el.label)} | ${words(el) || ' '} | ${el.col - (f?.col ?? 0)}, ${el.row - (f?.row ?? 0)}, ${el.width}×${el.height} | ${el.variant ?? 'default'} |`);

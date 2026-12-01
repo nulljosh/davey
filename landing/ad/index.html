@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Icelus ad</title>
+<title>Davey ad</title>
 <style>
   html, body { margin: 0; height: 100%; background: #0B2A86; }
   canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; }
@@ -13,7 +13,7 @@
 <body>
 <canvas id="c" width="1920" height="1080"></canvas>
 <script>
-// The 30 second Icelus ad. Deterministic: render(t) draws frame t from nothing, so
+// The 30 second Davey ad. Deterministic: render(t) draws frame t from nothing, so
 // tools/ad-capture.mjs can step it frame by frame. Opened without ?capture it plays live.
 const W = 1920, H = 1080, DUR = 30;
 const ctx = document.getElementById('c').getContext('2d');
@@ -36,7 +36,7 @@ function text(s, x, y, size, weight = 700, color = '#fff', align = 'center', alp
   ctx.font = `${weight} ${size}px ${SANS}`; ctx.fillText(s, x, y); ctx.restore();
 }
 
-// ---- the sketch: real Icelus parts, stamped one by one
+// ---- the sketch: real Davey parts, stamped one by one
 const CARD = ['┌──────────────────┐', '│ Welcome back     │', '│                  │', '│ Sign in to keep  │',
   '│ your sketches.   │', '│                  │', '│ [ Create one ]   │', '└──────────────────┘'];
 const NAV = ['┌─────────────────────────────────┐', '│ ≡  Logo            Search    ☆  │', '└─────────────────────────────────┘'];
@@ -130,7 +130,7 @@ function scene1(t) {
   const a = seg(t, 0.2, 0.9) * (1 - seg(t, 4.6, 5.2));
   const m = ease(seg(t, 3.0, 3.8));
   text('Most design tools hand you a picture.', W / 2, 200, 76, 700, '#fff', 'center', a * (1 - m));
-  text('Icelus hands you text.', W / 2, 200, 76, 700, '#fff', 'center', a * m);
+  text('Davey hands you text.', W / 2, 200, 76, 700, '#fff', 'center', a * m);
   const x = 600, y = 320, w = 720, h = 470;
   ctx.save(); ctx.globalAlpha = a;
   ctx.fillStyle = '#fff'; rr(x, y, w, h, 28); ctx.fill();
@@ -185,7 +185,7 @@ function appScene(t) {
   ctx.fillStyle = '#F5F5F7'; rr(WIN.x, WIN.y, WIN.w, WIN.h, 32); ctx.fill(); ctx.restore();
   ctx.fillStyle = BLUE; rr(WIN.x + 28, WIN.y + 26, 40, 40, 11); ctx.fill();
   ctx.strokeStyle = '#fff'; ctx.lineWidth = 3.5; rr(WIN.x + 37, WIN.y + 35, 22, 22, 4); ctx.stroke();
-  text('Icelus', WIN.x + 84, WIN.y + 47, 28, 700, INK, 'left');
+  text('Davey', WIN.x + 84, WIN.y + 47, 28, 700, INK, 'left');
   chip(BTN_UNDO.x, BTN_UNDO.y, BTN_UNDO.w, BTN_UNDO.h, 'Undo', t >= 16.35 && t < 16.6);
   chip(BTN_COPY.x, BTN_COPY.y, BTN_COPY.w, BTN_COPY.h, t >= 17.15 ? 'Copied' : 'Copy', t >= 17.1);
 
@@ -259,7 +259,7 @@ function endScene(t) {
   if (a <= 0) return;
   ctx.save(); ctx.globalAlpha = a;
   boxy(W / 2, 360 + Math.sin(t * 2.4) * 8, 250, t, seg(t, 25.6, 26.0) * (1 - seg(t, 28.2, 28.6)));
-  text('Icelus', W / 2, 640, 132, 700);
+  text('Davey', W / 2, 640, 132, 700);
   text('Sketch a screen in plain text.', W / 2, 740, 48, 600, 'rgba(255,255,255,.88)');
   text('Free on the web. $0.99 on the App Store.', W / 2, 850, 30, 600, 'rgba(255,255,255,.78)', 'center', seg(t, 26.4, 27.0));
   text('icelus.jaybulb.com', W / 2, 905, 30, 700, '#fff', 'center', seg(t, 26.4, 27.0));

@@ -70,7 +70,7 @@ extension ContentView {
             if state.elements.contains(where: { $0.symbol != nil }) {
                 Button("Copy library") { copyToClipboard(serializeLibrary(makeLibrary(state.elements, name: String(localized: "Library")))) }
             }
-            Button("Copy for Claude Code") { copyToClipboard(handoff(state.elements, cols: state.cols, rows: state.rows, name: String(localized: "Icelus project"))) }
+            Button("Copy for Claude Code") { copyToClipboard(handoff(state.elements, cols: state.cols, rows: state.rows, name: String(localized: "Davey project"))) }
             if state.elements.contains(where: { $0.presetId == "screen" }) {
                 Button("Copy all screens") {
                     copyToClipboard(screensDocument(state.elements, cols: state.cols, rows: state.rows) ?? "")
@@ -78,9 +78,9 @@ extension ContentView {
             }
             Divider()
             ShareLink("Share text", item: trimText(state.text))
-            ShareLink("Share image", item: Snapshot(text: state.text), preview: SharePreview("Icelus wireframe"))
+            ShareLink("Share image", item: Snapshot(text: state.text), preview: SharePreview("Davey wireframe"))
             if !deck.isEmpty {
-                ShareLink("Share PowerPoint", item: PptxDeck(data: toPptx(state.elements, cols: state.cols, rows: state.rows)), preview: SharePreview("Icelus deck"))
+                ShareLink("Share PowerPoint", item: PptxDeck(data: toPptx(state.elements, cols: state.cols, rows: state.rows)), preview: SharePreview("Davey deck"))
             }
         } label: {
             Label("Export", systemImage: "square.and.arrow.up")

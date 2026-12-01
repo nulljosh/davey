@@ -1,8 +1,8 @@
-# Icelus loop handoff (2026-10-19, evening)
+# Davey loop handoff (2026-10-19, evening)
 
 ## What the loop is
 
-A /loop that works `roadmap.md` one item per tick: build the smallest version that works, web first and then the Swift port, test both sides, commit, push, deploy the web, tick the item. Each finished major gets a version bump, a tag and new App Store text. The icon is the box of glyphs and stays. Joshua's bar is A+ on every screen, checked in the simulator and in a headless browser. The tick rules, the launch queue and the watch items live in `~/.claude/loops/icelus.md`.
+A /loop that works `roadmap.md` one item per tick: build the smallest version that works, web first and then the Swift port, test both sides, commit, push, deploy the web, tick the item. Each finished major gets a version bump, a tag and new App Store text. The icon is the box of glyphs and stays. Joshua's bar is A+ on every screen, checked in the simulator and in a headless browser. The tick rules, the launch queue and the watch items live in `~/.claude/loops/davey.md`.
 
 ## Where things stand
 
@@ -27,5 +27,5 @@ Waiting on Joshua: App Store privacy answers for accounts, rate limits on /api/c
 ## Restart prompt
 
 ```
-/loop Read ~/.claude/loops/icelus.md and run one tick.
+/loop Read ~/.claude/loops/davey.md and run one tick.
 ```

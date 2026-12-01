@@ -40,7 +40,7 @@ private func inner(_ el: Element) -> String {
     }
 }
 
-func toHTML(_ elements: [Element], cols: Int, rows: Int, title: String = "Icelus layout") -> String {
+func toHTML(_ elements: [Element], cols: Int, rows: Int, title: String = "Davey layout") -> String {
     let parts = elements.map { el -> String in
         let box = "style=\"left:\(el.col)ch;top:calc(\(el.row) * var(--row));width:\(el.width)ch;height:calc(\(el.height) * var(--row))\""
         if el.presetId == "screen" {

@@ -59,7 +59,7 @@ describe('code export', () => {
   });
 
   it('an empty canvas and huge coordinates still make valid files', () => {
-    expect(render(toReact([], 10, 5))).toContain('<main class="icelus"');
+    expect(render(toReact([], 10, 5))).toContain('<main class="davey"');
     const big = { id: 'b', presetId: 'button', label: 'B', template: ['[ Go ]'], col: 1e9, row: -5, width: 'x', height: 1 };
     const html = render(toReact([big], 10, 5));
     expect(html).toContain('left:1000000000ch');

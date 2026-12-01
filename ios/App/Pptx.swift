@@ -42,12 +42,12 @@ private func slideXml(_ s: Slide) -> String {
 }
 
 private let solid = "<a:solidFill><a:schemeClr val=\"phClr\"/></a:solidFill>"
-private let theme = xmlHead + "<a:theme xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" name=\"Icelus\"><a:themeElements><a:clrScheme name=\"Icelus\">"
+private let theme = xmlHead + "<a:theme xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" name=\"Davey\"><a:themeElements><a:clrScheme name=\"Davey\">"
     + [("dk1", "1D1D1F"), ("lt1", "FFFFFF"), ("dk2", "1D1D1F"), ("lt2", "F5F5F7"), ("accent1", "0071E3"), ("accent2", "6E6E73"), ("accent3", "86868B"),
        ("accent4", "AEAEB2"), ("accent5", "C7C7CC"), ("accent6", "D1D1D6"), ("hlink", "0071E3"), ("folHlink", "0071E3")]
         .map { "<a:\($0.0)><a:srgbClr val=\"\($0.1)\"/></a:\($0.0)>" }.joined()
-    + "</a:clrScheme><a:fontScheme name=\"Icelus\"><a:majorFont><a:latin typeface=\"Helvetica Neue\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:majorFont><a:minorFont><a:latin typeface=\"Helvetica Neue\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:minorFont></a:fontScheme>"
-    + "<a:fmtScheme name=\"Icelus\"><a:fillStyleLst>\(solid)\(solid)\(solid)</a:fillStyleLst><a:lnStyleLst>"
+    + "</a:clrScheme><a:fontScheme name=\"Davey\"><a:majorFont><a:latin typeface=\"Helvetica Neue\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:majorFont><a:minorFont><a:latin typeface=\"Helvetica Neue\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:minorFont></a:fontScheme>"
+    + "<a:fmtScheme name=\"Davey\"><a:fillStyleLst>\(solid)\(solid)\(solid)</a:fillStyleLst><a:lnStyleLst>"
     + [6350, 12700, 19050].map { "<a:ln w=\"\($0)\">\(solid)</a:ln>" }.joined()
     + "</a:lnStyleLst><a:effectStyleLst>" + String(repeating: "<a:effectStyle><a:effectLst/></a:effectStyle>", count: 3)
     + "</a:effectStyleLst><a:bgFillStyleLst>\(solid)\(solid)\(solid)</a:bgFillStyleLst></a:fmtScheme></a:themeElements></a:theme>"
@@ -56,7 +56,7 @@ private let master = xmlHead + "<p:sldMaster \(ns)><p:cSld><p:bg><p:bgPr><a:soli
 private let layout = xmlHead + "<p:sldLayout \(ns) type=\"blank\" preserve=\"1\">\(tree)<p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sldLayout>"
 
 /// The parts of the .pptx as (path, xml). Internal so the checks can read them.
-func pptxParts(_ elements: [Element], cols: Int, rows: Int, title: String = "Icelus deck") -> [(String, String)] {
+func pptxParts(_ elements: [Element], cols: Int, rows: Int, title: String = "Davey deck") -> [(String, String)] {
     var list = slides(elements, cols: cols, rows: rows)
     if list.isEmpty { list = [Slide(title: title, text: "No screens yet.")] }
     let idx = Array(1...list.count)
@@ -65,7 +65,7 @@ func pptxParts(_ elements: [Element], cols: Int, rows: Int, title: String = "Ice
             + idx.map { "<Override PartName=\"/ppt/slides/slide\($0).xml\" ContentType=\"application/vnd.openxmlformats-officedocument.presentationml.slide+xml\"/>" }.joined() + "</Types>"),
         ("_rels/.rels", rels([("rId1", "officeDocument", "ppt/presentation.xml"), ("rId2", "metadata/core-properties", "docProps/core.xml")])
             .replacingOccurrences(of: "\(relNS)/metadata/core-properties", with: "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties")),
-        ("docProps/core.xml", xmlHead + "<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:title>\(pesc(title))</dc:title><dc:creator>Icelus</dc:creator></cp:coreProperties>"),
+        ("docProps/core.xml", xmlHead + "<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:title>\(pesc(title))</dc:title><dc:creator>Davey</dc:creator></cp:coreProperties>"),
         ("ppt/presentation.xml", xmlHead + "<p:presentation \(ns)><p:sldMasterIdLst><p:sldMasterId id=\"2147483648\" r:id=\"rId1\"/></p:sldMasterIdLst><p:sldIdLst>"
             + idx.map { "<p:sldId id=\"\(255 + $0)\" r:id=\"rId\($0 + 2)\"/>" }.joined() + "</p:sldIdLst><p:sldSz cx=\"\(slideW)\" cy=\"\(slideH)\"/><p:notesSz cx=\"\(slideH)\" cy=\"\(slideW)\"/></p:presentation>"),
         ("ppt/_rels/presentation.xml.rels", rels([("rId1", "slideMaster", "slideMasters/slideMaster1.xml"), ("rId2", "theme", "theme/theme1.xml")] + idx.map { ("rId\($0 + 2)", "slide", "slides/slide\($0).xml") })),
@@ -108,6 +108,6 @@ func storedZip(_ entries: [(String, String)]) -> Data {
 }
 
 /// The deck as .pptx bytes.
-func toPptx(_ elements: [Element], cols: Int, rows: Int, title: String = "Icelus deck") -> Data {
+func toPptx(_ elements: [Element], cols: Int, rows: Int, title: String = "Davey deck") -> Data {
     storedZip(pptxParts(elements, cols: cols, rows: rows, title: title))
 }

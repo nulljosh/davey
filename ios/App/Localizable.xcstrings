@@ -21260,500 +21260,500 @@
         }
       }
     },
-    "Icelus project": {
+    "Davey project": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "مشروع Icelus"
+            "value": "مشروع Davey"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus প্রজেক্ট"
+            "value": "Davey প্রজেক্ট"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus-Projekt"
+            "value": "Davey-Projekt"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus project"
+            "value": "Davey project"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyecto de Icelus"
+            "value": "Proyecto de Davey"
           }
         },
         "fa": {
           "stringUnit": {
             "state": "translated",
-            "value": "پروژه Icelus"
+            "value": "پروژه Davey"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projet Icelus"
+            "value": "Projet Davey"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "פרויקט Icelus"
+            "value": "פרויקט Davey"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus प्रोजेक्ट"
+            "value": "Davey प्रोजेक्ट"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek Icelus"
+            "value": "Proyek Davey"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetto Icelus"
+            "value": "Progetto Davey"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus プロジェクト"
+            "value": "Davey プロジェクト"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 프로젝트"
+            "value": "Davey 프로젝트"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projek Icelus"
+            "value": "Projek Davey"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus-project"
+            "value": "Davey-project"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projekt Icelus"
+            "value": "Projekt Davey"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projeto Icelus"
+            "value": "Projeto Davey"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проект Icelus"
+            "value": "Проект Davey"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus-projekt"
+            "value": "Davey-projekt"
           }
         },
         "sw": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mradi wa Icelus"
+            "value": "Mradi wa Davey"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "โปรเจกต์ Icelus"
+            "value": "โปรเจกต์ Davey"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus projesi"
+            "value": "Davey projesi"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проєкт Icelus"
+            "value": "Проєкт Davey"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus پروجیکٹ"
+            "value": "Davey پروجیکٹ"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dự án Icelus"
+            "value": "Dự án Davey"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 项目"
+            "value": "Davey 项目"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 專案"
+            "value": "Davey 專案"
           }
         }
       }
     },
-    "Icelus reads the page and writes it as typed lines. Change them if you like, then draw.": {
+    "Davey reads the page and writes it as typed lines. Change them if you like, then draw.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يقرأ Icelus الصفحة ويكتبها كسطور مكتوبة. غيّرها إن شئت، ثم ارسم."
+            "value": "يقرأ Davey الصفحة ويكتبها كسطور مكتوبة. غيّرها إن شئت، ثم ارسم."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus পেজটি পড়ে টাইপ করা লাইনে লিখে দেয়। চাইলে বদলান, তারপর আঁকুন।"
+            "value": "Davey পেজটি পড়ে টাইপ করা লাইনে লিখে দেয়। চাইলে বদলান, তারপর আঁকুন।"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus liest die Seite und schreibt sie als getippte Zeilen. Ändere sie nach Belieben, dann zeichne."
+            "value": "Davey liest die Seite und schreibt sie als getippte Zeilen. Ändere sie nach Belieben, dann zeichne."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus reads the page and writes it as typed lines. Change them if you like, then draw."
+            "value": "Davey reads the page and writes it as typed lines. Change them if you like, then draw."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus lee la página y la escribe como líneas de texto. Cámbialas si quieres y luego dibuja."
+            "value": "Davey lee la página y la escribe como líneas de texto. Cámbialas si quieres y luego dibuja."
           }
         },
         "fa": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus صفحه را می‌خواند و آن را به‌صورت خطوط تایپی می‌نویسد. اگر خواستید تغییرشان دهید، سپس بکشید."
+            "value": "Davey صفحه را می‌خواند و آن را به‌صورت خطوط تایپی می‌نویسد. اگر خواستید تغییرشان دهید، سپس بکشید."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus lit la page et l’écrit en lignes tapées. Modifiez-les si vous voulez, puis dessinez."
+            "value": "Davey lit la page et l’écrit en lignes tapées. Modifiez-les si vous voulez, puis dessinez."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus קורא את העמוד וכותב אותו כשורות מוקלדות. שנו אותן אם תרצו, ואז ציירו."
+            "value": "Davey קורא את העמוד וכותב אותו כשורות מוקלדות. שנו אותן אם תרצו, ואז ציירו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus पेज पढ़कर उसे टाइप की गई पंक्तियों में लिखता है। चाहें तो बदलें, फिर ड्रॉ करें।"
+            "value": "Davey पेज पढ़कर उसे टाइप की गई पंक्तियों में लिखता है। चाहें तो बदलें, फिर ड्रॉ करें।"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus membaca halaman dan menuliskannya sebagai baris ketikan. Ubah jika mau, lalu gambar."
+            "value": "Davey membaca halaman dan menuliskannya sebagai baris ketikan. Ubah jika mau, lalu gambar."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus legge la pagina e la scrive come righe digitate. Modificale se vuoi, poi disegna."
+            "value": "Davey legge la pagina e la scrive come righe digitate. Modificale se vuoi, poi disegna."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus がページを読み、入力行として書き出します。必要なら直してから描きます。"
+            "value": "Davey がページを読み、入力行として書き出します。必要なら直してから描きます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus가 페이지를 읽어 입력 줄로 적어 줍니다. 원하면 고친 뒤 그리세요."
+            "value": "Davey가 페이지를 읽어 입력 줄로 적어 줍니다. 원하면 고친 뒤 그리세요."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus membaca halaman dan menulisnya sebagai baris taipan. Ubah jika mahu, kemudian lukis."
+            "value": "Davey membaca halaman dan menulisnya sebagai baris taipan. Ubah jika mahu, kemudian lukis."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus leest de pagina en schrijft hem als getypte regels. Pas ze aan als je wilt en teken dan."
+            "value": "Davey leest de pagina en schrijft hem als getypte regels. Pas ze aan als je wilt en teken dan."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus czyta stronę i zapisuje ją jako wpisane linie. Zmień je, jeśli chcesz, i narysuj."
+            "value": "Davey czyta stronę i zapisuje ją jako wpisane linie. Zmień je, jeśli chcesz, i narysuj."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Icelus lê a página e a escreve como linhas digitadas. Mude-as se quiser e depois desenhe."
+            "value": "O Davey lê a página e a escreve como linhas digitadas. Mude-as se quiser e depois desenhe."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus читает страницу и записывает её набранными строками. Измените их, если нужно, и нарисуйте."
+            "value": "Davey читает страницу и записывает её набранными строками. Измените их, если нужно, и нарисуйте."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus läser sidan och skriver den som inskrivna rader. Ändra dem om du vill och rita sedan."
+            "value": "Davey läser sidan och skriver den som inskrivna rader. Ändra dem om du vill och rita sedan."
           }
         },
         "sw": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus inasoma ukurasa na kuuandika kama mistari ya maandishi. Ibadilishe ukipenda, kisha chora."
+            "value": "Davey inasoma ukurasa na kuuandika kama mistari ya maandishi. Ibadilishe ukipenda, kisha chora."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus อ่านหน้าและเขียนออกมาเป็นบรรทัดพิมพ์ แก้ได้ตามใจ แล้วค่อยวาด"
+            "value": "Davey อ่านหน้าและเขียนออกมาเป็นบรรทัดพิมพ์ แก้ได้ตามใจ แล้วค่อยวาด"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus sayfayı okur ve yazılı satırlar olarak yazar. İstersen değiştir, sonra çiz."
+            "value": "Davey sayfayı okur ve yazılı satırlar olarak yazar. İstersen değiştir, sonra çiz."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus читає сторінку й записує її набраними рядками. Змініть їх за бажання, а тоді намалюйте."
+            "value": "Davey читає сторінку й записує її набраними рядками. Змініть їх за бажання, а тоді намалюйте."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus صفحہ پڑھ کر اسے ٹائپ کی ہوئی لائنوں میں لکھتا ہے۔ چاہیں تو بدلیں، پھر ڈرا کریں۔"
+            "value": "Davey صفحہ پڑھ کر اسے ٹائپ کی ہوئی لائنوں میں لکھتا ہے۔ چاہیں تو بدلیں، پھر ڈرا کریں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus đọc trang và viết lại thành các dòng gõ. Sửa nếu muốn, rồi vẽ."
+            "value": "Davey đọc trang và viết lại thành các dòng gõ. Sửa nếu muốn, rồi vẽ."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 读取网页并写成文字行。可以先改一改，再绘制。"
+            "value": "Davey 读取网页并写成文字行。可以先改一改，再绘制。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 讀取網頁並寫成文字行。可以先改一改，再繪製。"
+            "value": "Davey 讀取網頁並寫成文字行。可以先改一改，再繪製。"
           }
         }
       }
     },
-    "Icelus wireframe": {
+    "Davey wireframe": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "إطار Icelus السلكي"
+            "value": "إطار Davey السلكي"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus ওয়্যারফ্রেম"
+            "value": "Davey ওয়্যারফ্রেম"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus-Wireframe"
+            "value": "Davey-Wireframe"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus wireframe"
+            "value": "Davey wireframe"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe de Icelus"
+            "value": "Wireframe de Davey"
           }
         },
         "fa": {
           "stringUnit": {
             "state": "translated",
-            "value": "وایرفریم Icelus"
+            "value": "وایرفریم Davey"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe Icelus"
+            "value": "Wireframe Davey"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "מתווה חוטי של Icelus"
+            "value": "מתווה חוטי של Davey"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus वायरफ़्रेम"
+            "value": "Davey वायरफ़्रेम"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe Icelus"
+            "value": "Wireframe Davey"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe Icelus"
+            "value": "Wireframe Davey"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus ワイヤーフレーム"
+            "value": "Davey ワイヤーフレーム"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 와이어프레임"
+            "value": "Davey 와이어프레임"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe Icelus"
+            "value": "Wireframe Davey"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus-wireframe"
+            "value": "Davey-wireframe"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe Icelus"
+            "value": "Wireframe Davey"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wireframe do Icelus"
+            "value": "Wireframe do Davey"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вайрфрейм Icelus"
+            "value": "Вайрфрейм Davey"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus-wireframe"
+            "value": "Davey-wireframe"
           }
         },
         "sw": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fremu ya Icelus"
+            "value": "Fremu ya Davey"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ไวร์เฟรม Icelus"
+            "value": "ไวร์เฟรม Davey"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus wireframe"
+            "value": "Davey wireframe"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вайрфрейм Icelus"
+            "value": "Вайрфрейм Davey"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus وائر فریم"
+            "value": "Davey وائر فریم"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Khung dây Icelus"
+            "value": "Khung dây Davey"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 线框"
+            "value": "Davey 线框"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Icelus 線框"
+            "value": "Davey 線框"
           }
         }
       }

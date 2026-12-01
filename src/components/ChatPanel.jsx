@@ -46,9 +46,9 @@ export default function ChatPanel({ onClose, onScreen, current, currentName, are
         {turns.map((turn, i) => (
           turn.role === 'user'
             ? <p key={i} className="chat-msg chat-you">{turn.content}</p>
-            : <div key={i} className="chat-msg chat-icelus"><span>{t('describe_drew')}</span><pre>{turn.content}</pre></div>
+            : <div key={i} className="chat-msg chat-davey"><span>{t('describe_drew')}</span><pre>{turn.content}</pre></div>
         ))}
-        {busy && <p className="chat-msg chat-icelus chat-busy">{t('describe_busy')}</p>}
+        {busy && <p className="chat-msg chat-davey chat-busy">{t('describe_busy')}</p>}
         {problem && <p className="chat-problem" role="alert">{problem}</p>}
       </div>
       <form className="chat-form" onSubmit={send}>

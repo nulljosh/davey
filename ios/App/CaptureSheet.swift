@@ -20,7 +20,7 @@ struct CaptureSheet: View {
                     .textInputAutocapitalization(.never)
                     #endif
                     .onSubmit(capture)
-                Text("Icelus reads the page and writes it as typed lines. Change them if you like, then draw.")
+                Text("Davey reads the page and writes it as typed lines. Change them if you like, then draw.")
                     .font(.footnote).foregroundStyle(Theme.muted)
                 if failed { Text("Could not read that page.").foregroundStyle(Theme.accent) }
             }

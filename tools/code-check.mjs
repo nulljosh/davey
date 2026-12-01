@@ -24,7 +24,7 @@ new Function('React', 'module', 'exports', code)(React, mod, mod.exports);
 const html = renderToStaticMarkup(React.createElement(mod.exports.default));
 console.log(`react ok: ${elements.length} parts, ${html.length} bytes of markup`);
 
-const dir = mkdtempSync(join(tmpdir(), 'icelus-code-'));
+const dir = mkdtempSync(join(tmpdir(), 'davey-code-'));
 const file = join(dir, 'EveryPartView.swift');
 writeFileSync(file, toSwiftUI(elements, 100, row, 'Every part'));
 execFileSync('xcrun', ['swiftc', '-typecheck', file], { stdio: 'inherit' });

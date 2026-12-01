@@ -2,7 +2,7 @@ func runSystemChecks() {
     let raw = #"{"icelusSystem":1,"name":"Acme","style":"rounded","parts":[{"label":"PrimaryButton","template":["[ Primary ]"]},{"label":"Bad","template":[]}]}"#
     let sys = parseSystem(raw)
     check(sys?.name == "Acme" && sys?.style == "rounded" && sys?.parts.count == 1, "system: a system file is read, bad parts dropped")
-    check(parseSystem(#"{"parts":[]}"#) == nil, "system: only icelus system files")
+    check(parseSystem(#"{"parts":[]}"#) == nil, "system: only davey system files")
     let once = withSystem([], sys!), twice = withSystem(once, sys!)
     check(twice.count == 1 && twice[0].category == mineCategory && twice[0].label == "PrimaryButton", "system: parts join Mine once")
     check(parseSystem(serializeSystem(sys!))?.name == "Acme", "system: the stored system reads back")

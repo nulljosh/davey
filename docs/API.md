@@ -1,6 +1,6 @@
-# Icelus API
+# Davey API
 
-Icelus has two agent-facing interfaces, and they are not the same shape:
+Davey has two agent-facing interfaces, and they are not the same shape:
 
 - **WebMCP**, in the browser, driving the live canvas. Stateful, it has `undo`.
 - **HTTP**, on the deployed site: a REST API and a server MCP endpoint. Stateless
@@ -86,7 +86,7 @@ server-side canvas to undo. The caller holds the state.
 
 ## WebMCP (browser only)
 
-With the app open, Icelus registers tools on `document.modelContext`.
+With the app open, Davey registers tools on `document.modelContext`.
 Source: `src/lib/webmcp.js`.
 
 ### Read-only

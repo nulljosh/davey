@@ -35,7 +35,7 @@ function inner(el) {
   return `<pre>${el.template.map(esc).join('\n')}</pre>`;
 }
 
-export function toHTML(elements, cols, rows, title = 'Icelus layout') {
+export function toHTML(elements, cols, rows, title = 'Davey layout') {
   const parts = elements.map(el => {
     const box = `style="left:${el.col}ch;top:calc(${el.row} * var(--row));width:${el.width}ch;height:calc(${el.height} * var(--row))"`;
     if (el.presetId === 'screen') return `<section class="screen" aria-label="${esc(el.text ?? 'Screen')}" ${box}><h2>${esc(el.text ?? 'Screen')}</h2></section>`;

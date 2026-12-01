@@ -1,6 +1,6 @@
 # Architecture
 
-Icelus is a design tool whose screens are text characters on a grid. A project is a list of parts on a character
+Davey is a design tool whose screens are text characters on a grid. A project is a list of parts on a character
 grid, and the same project JSON opens on the web, iPhone, iPad, Mac, Apple Watch and the terminal. Since v36 the
 canvas draws parts as real controls by default (`lib/real.js`); the character look is a Settings switch. The engine is written once in
 JavaScript and ported line for line to Swift, with the same tests on both sides.
@@ -74,7 +74,7 @@ It predates the element model and is behind the web; v48 turns it into a real An
 `npm run build` runs `scripts/build-site.sh`: Vite builds the app and the embed into `dist/app`, and `landing/` is
 copied to `dist/`, so the landing and the app ship together as one Cloudflare Pages project (`wiretext`, an old
 name that stays). `npx wrangler pages deploy` publishes both; a push deploys nothing. `action.yml` is the GitHub
-Action, `bin/icelus.js` the command line.
+Action, `bin/davey.js` the command line.
 
 ## Rules that keep it working
 

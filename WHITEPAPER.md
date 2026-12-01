@@ -1,8 +1,8 @@
-# Icelus Technical Whitepaper
+# Davey Technical Whitepaper
 
 **v55.5.0** | November 2026
 
-Icelus is a design tool for screens, for people and agents. You describe a screen in a sentence and it
+Davey is a design tool for screens, for people and agents. You describe a screen in a sentence and it
 draws, or you stamp parts yourself, then edit it like a design tool: real controls on artboards, a brush,
 selections, gradients, color and adjustment layers. Underneath, every screen is text on a character grid, which
 is why it pastes into a commit, an issue or a chat and stays editable, and why an agent can read and diff it.

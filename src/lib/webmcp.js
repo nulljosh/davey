@@ -1,4 +1,4 @@
-// WebMCP tool registration. Exposes Icelus's wireframe actions to in-browser
+// WebMCP tool registration. Exposes Davey's wireframe actions to in-browser
 // agents via document.modelContext.
 //
 // ponytail: tools dispatch the same reducer actions the toolbar and canvas

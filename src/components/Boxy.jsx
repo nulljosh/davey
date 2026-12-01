@@ -5,7 +5,7 @@ import './Boxy.css';
 // pen flashes like a caret.
 export default function Boxy({ size = 120, className = '' }) {
   return (
-    <svg className={`boxy ${className}`} width={size} height={size} viewBox="0 0 240 240" role="img" aria-label="Boxy, the Icelus mascot">
+    <svg className={`boxy ${className}`} width={size} height={size} viewBox="0 0 240 240" role="img" aria-label="Boxy, the Davey mascot">
       <rect x="67" y="77" width="106" height="106" rx="21" fill="#DCE8FF" />
       <path d="M146 70H88a28 28 0 0 0-28 28v64a28 28 0 0 0 28 28h64a28 28 0 0 0 28-28V104" fill="none" stroke="var(--accent)" strokeWidth="14" strokeLinecap="round" />
       <rect className="boxy-caret" x="166" y="58" width="12" height="34" rx="6" fill="#5B9BFF" transform="rotate(45 172 75)" />

@@ -56,7 +56,7 @@ struct SlideView: View {
 
 /// Every slide as a landscape page of one PDF in the temporary folder.
 @MainActor func deckPDF(_ slides: [Slide]) -> URL? {
-    let url = FileManager.default.temporaryDirectory.appendingPathComponent("Icelus deck.pdf")
+    let url = FileManager.default.temporaryDirectory.appendingPathComponent("Davey deck.pdf")
     var box = CGRect(x: 0, y: 0, width: 1280, height: 720)
     guard let ctx = CGContext(url as CFURL, mediaBox: &box, nil) else { return nil }
     for slide in slides {

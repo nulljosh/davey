@@ -16,16 +16,16 @@
         },
         {
           "name": "archive",
-          "run": "cd ios && asc xcode archive --project Icelus.xcodeproj --scheme Icelus-iOS --archive-path ../.asc/artifacts/Icelus.xcarchive --overwrite --xcodebuild-flag=-skipPackagePluginValidation --xcodebuild-flag=-allowProvisioningUpdates --output json"
+          "run": "cd ios && asc xcode archive --project Davey.xcodeproj --scheme Davey-iOS --archive-path ../.asc/artifacts/Davey.xcarchive --overwrite --xcodebuild-flag=-skipPackagePluginValidation --xcodebuild-flag=-allowProvisioningUpdates --output json"
         },
         {
           "name": "export",
-          "run": "cd ios && asc xcode export --archive-path ../.asc/artifacts/Icelus.xcarchive --export-options ExportOptions.plist --xcodebuild-flag=-allowProvisioningUpdates --overwrite --ipa-path ../.asc/artifacts/Icelus.ipa --output json"
+          "run": "cd ios && asc xcode export --archive-path ../.asc/artifacts/Davey.xcarchive --export-options ExportOptions.plist --xcodebuild-flag=-allowProvisioningUpdates --overwrite --ipa-path ../.asc/artifacts/Davey.ipa --output json"
         },
         {
           "name": "publish",
           "if": "SUBMIT",
-          "run": "asc publish appstore --app $IOS_APP_ID --ipa .asc/artifacts/Icelus.ipa --version $VERSION --wait --submit --confirm --output json"
+          "run": "asc publish appstore --app $IOS_APP_ID --ipa .asc/artifacts/Davey.ipa --version $VERSION --wait --submit --confirm --output json"
         }
       ]
     }

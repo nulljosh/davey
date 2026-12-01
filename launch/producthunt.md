@@ -1,6 +1,6 @@
 # Product Hunt
 
-Name: Icelus
+Name: Davey
 
 Tagline (43): Sketch an interface out of plain characters
 
@@ -13,12 +13,12 @@ Pricing: $0.99 on the App Store. Free on web.
 Links
 Web: https://wiretext.jaybulb.com
 App Store: https://apps.apple.com/app/id6794988951
-GitHub: https://github.com/nulljosh/icelus
+GitHub: https://github.com/nulljosh/davey
 
 ## First comment
 
-Hi, I'm Josh, I built Icelus.
+Hi, I'm Josh, I built Davey.
 
-Every wireframe tool exports an image nobody can edit in a pull request or a chat. Icelus draws the wireframe out of characters. Pick a component, place it on the grid, copy. It pastes into a README, an issue, a commit message, a Slack thread, and stays editable everywhere. Listed on the App Store as Wiretext.
+Every wireframe tool exports an image nobody can edit in a pull request or a chat. Davey draws the wireframe out of characters. Pick a component, place it on the grid, copy. It pastes into a README, an issue, a commit message, a Slack thread, and stays editable everywhere. Listed on the App Store as Wiretext.
 
 $0.99 on the App Store, free on web. Happy to answer anything.

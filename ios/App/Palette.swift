@@ -43,7 +43,7 @@ func addToPalette(_ palette: [Preset], _ el: Element) -> [Preset] {
     Array((palette + [toPalettePart(el, existing: palette)]).suffix(paletteLimit))
 }
 
-/// A design system file (src/lib/system.js, made by `icelus system`): its parts join Mine, and Review checks
+/// A design system file (src/lib/system.js, made by `davey system`): its parts join Mine, and Review checks
 /// boxes against its style. Kept in UserDefaults under glyphbox-system, without its parts.
 struct DesignSystem: Equatable {
     let name: String

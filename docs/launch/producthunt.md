@@ -2,9 +2,9 @@
 
 Status: already launched once under the app's first name on 2026-09-21 (GTM.md, "never repost"). Product Hunt allows
 a relaunch only after a major update, about six months on. Plan: rename the existing product page to
-Icelus now (name, tagline, icon, gallery below), relaunch at v10, not before 2027-03-21.
+Davey now (name, tagline, icon, gallery below), relaunch at v10, not before 2027-03-21.
 
-Name: Icelus
+Name: Davey
 
 Tagline (60 max): Describe a screen and it draws. Text underneath.
 
@@ -25,7 +25,7 @@ Gallery: `gallery/01-landing.png`, `02-app.png`, `03-app-dark.png` (1270x760 at 
 
 Hi, I'm Joshua. I kept wanting to show a layout in a pull request or a chat, and every time it meant a
 screenshot from a design tool that nobody could edit and nobody would update. A screen kept as text
-just goes where the words go. So I built Icelus, and it grew into a design tool you can talk to: say what
+just goes where the words go. So I built Davey, and it grew into a design tool you can talk to: say what
 the screen is for and it draws one.
 
 You can also pick a part, a button or a table or a modal, and stamp it on the canvas, where it looks like the

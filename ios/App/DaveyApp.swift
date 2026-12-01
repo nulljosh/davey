@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct IcelusApp: App {
+struct DaveyApp: App {
     @State private var splashing = true
 
     var body: some Scene {

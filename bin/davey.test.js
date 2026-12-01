@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
-import { run } from './icelus.js';
+import { run } from './davey.js';
 
 const io = files => f => files[f ?? '-'];
 
-describe('icelus command line', () => {
+describe('davey command line', () => {
   it('draws typed lines and round-trips them through a project', () => {
     const typed = { '-': '"Email"  [Go]' };
     expect(run(['draw'], io(typed)).out).toBe('  [ Email_________ ]  [ Go ]');

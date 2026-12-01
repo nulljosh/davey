@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0304B7786F23B9AC4CDDB714 /* Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B86C939EDF81AFAD5C3F31BF /* Actions.swift */; };
+		04D07F0F60FECEABCF013068 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B71F7C68E3509A5C65154A82 /* CanvasView.swift */; };
+		05188C2102025348EC694A18 /* Heal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5084747C94C076CCFBE485E /* Heal.swift */; };
+		0BEAC34E59DA66D9BCB02DFD /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D104E8391E28365DF7790ABE /* Engine.swift */; };
+		0E97FF5E15981FFFAEC8FDCD /* Lines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EBAB78F0066E9DEF9A6FC9A /* Lines.swift */; };
+		16A9D4CACDE1A44BACDA921A /* DaveyWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9828CE6C9870F3A32902DD76 /* DaveyWatchApp.swift */; };
+		21822A180E235100F8AED6CF /* Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB7D752CB2D06C886659233 /* Layout.swift */; };
+		37DBC3B9A75F1A8051F27B08 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDC723A99E572C99AB81C85 /* Store.swift */; };
+		3C25C7C6E9A3A03C2E0E778A /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02670D8D67F7D9ECB829CA91 /* Project.swift */; };
+		58CFCFC268B6E8173A35B94D /* PaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D2640B287350AE60FB4899 /* PaletteView.swift */; };
+		81087BFAEAD5E374D903A6F7 /* Hotspots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E39754A4FA57C7168601718 /* Hotspots.swift */; };
+		880ADA69ED08FCF5045A54F2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF5169F017331CA82F0047BD /* Assets.xcassets */; };
+		906237B691F819996FDA5095 /* Modes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C840D409EC6D0A1D4CCAB5D /* Modes.swift */; };
+		93091BC6BB23207B152E0CA1 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51513013E825339D24CF140 /* Theme.swift */; };
+		98319CA599C71090A4901354 /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2A4B9370E69F68843F0D8B /* History.swift */; };
+		B491DBC03AE9D1BE997FE262 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0AE4A58FFFF92D6F6D2D84 /* ContentView.swift */; };
+		B6B0CD3D12FD9D197740CD24 /* Grids.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FE7BDCA185B201D738CF8DC /* Grids.swift */; };
+		BB0627C323030BB6FDD22260 /* Mask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440FF9CB69A2C7ACA001A587 /* Mask.swift */; };
+		C3CD2AB9E166BD563F6C3009 /* Presets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BEB1C05C528C3F869A1C1F2 /* Presets.swift */; };
+		E4A473C628A61B7CE7D2F31A /* Shapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D990B72C74D2D3332A46C49 /* Shapes.swift */; };
+		F5B7A13A56EAF81DF2D825BE /* Symbols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FC753CB4C2614E572B3D80E /* Symbols.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02670D8D67F7D9ECB829CA91 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		0D990B72C74D2D3332A46C49 /* Shapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shapes.swift; sourceTree = "<group>"; };
+		1C840D409EC6D0A1D4CCAB5D /* Modes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modes.swift; sourceTree = "<group>"; };
+		440FF9CB69A2C7ACA001A587 /* Mask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mask.swift; sourceTree = "<group>"; };
+		4BEB1C05C528C3F869A1C1F2 /* Presets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Presets.swift; sourceTree = "<group>"; };
+		4FC753CB4C2614E572B3D80E /* Symbols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Symbols.swift; sourceTree = "<group>"; };
+		77D2640B287350AE60FB4899 /* PaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteView.swift; sourceTree = "<group>"; };
+		7FE7BDCA185B201D738CF8DC /* Grids.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Grids.swift; sourceTree = "<group>"; };
+		8E39754A4FA57C7168601718 /* Hotspots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotspots.swift; sourceTree = "<group>"; };
+		9828CE6C9870F3A32902DD76 /* DaveyWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaveyWatchApp.swift; sourceTree = "<group>"; };
+		9EBAB78F0066E9DEF9A6FC9A /* Lines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lines.swift; sourceTree = "<group>"; };
+		A5084747C94C076CCFBE485E /* Heal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Heal.swift; sourceTree = "<group>"; };
+		AD0AE4A58FFFF92D6F6D2D84 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AEB7D752CB2D06C886659233 /* Layout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Layout.swift; sourceTree = "<group>"; };
+		B71F7C68E3509A5C65154A82 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
+		B86C939EDF81AFAD5C3F31BF /* Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Actions.swift; sourceTree = "<group>"; };
+		CCDC723A99E572C99AB81C85 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		D0780C51EEBEACA8285673A0 /* DaveyWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DaveyWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D104E8391E28365DF7790ABE /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine.swift; sourceTree = "<group>"; };
+		EC2A4B9370E69F68843F0D8B /* History.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = History.swift; sourceTree = "<group>"; };
+		F51513013E825339D24CF140 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		FF5169F017331CA82F0047BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		14560CC13A8B9F9F67218FFE = {
+			isa = PBXGroup;
+			children = (
+				FF5169F017331CA82F0047BD /* Assets.xcassets */,
+				AD0AE4A58FFFF92D6F6D2D84 /* ContentView.swift */,
+				9828CE6C9870F3A32902DD76 /* DaveyWatchApp.swift */,
+				3E72246D18D560E42553E40F /* App */,
+				BF4BD3D21893598E2A428C88 /* Views */,
+				8FEFD9C65DFB85ADC6DFFD02 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3E72246D18D560E42553E40F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B86C939EDF81AFAD5C3F31BF /* Actions.swift */,
+				D104E8391E28365DF7790ABE /* Engine.swift */,
+				7FE7BDCA185B201D738CF8DC /* Grids.swift */,
+				A5084747C94C076CCFBE485E /* Heal.swift */,
+				EC2A4B9370E69F68843F0D8B /* History.swift */,
+				8E39754A4FA57C7168601718 /* Hotspots.swift */,
+				AEB7D752CB2D06C886659233 /* Layout.swift */,
+				9EBAB78F0066E9DEF9A6FC9A /* Lines.swift */,
+				440FF9CB69A2C7ACA001A587 /* Mask.swift */,
+				1C840D409EC6D0A1D4CCAB5D /* Modes.swift */,
+				4BEB1C05C528C3F869A1C1F2 /* Presets.swift */,
+				02670D8D67F7D9ECB829CA91 /* Project.swift */,
+				0D990B72C74D2D3332A46C49 /* Shapes.swift */,
+				CCDC723A99E572C99AB81C85 /* Store.swift */,
+				4FC753CB4C2614E572B3D80E /* Symbols.swift */,
+				F51513013E825339D24CF140 /* Theme.swift */,
+			);
+			name = App;
+			path = ../ios/App;
+			sourceTree = "<group>";
+		};
+		8FEFD9C65DFB85ADC6DFFD02 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D0780C51EEBEACA8285673A0 /* DaveyWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BF4BD3D21893598E2A428C88 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B71F7C68E3509A5C65154A82 /* CanvasView.swift */,
+				77D2640B287350AE60FB4899 /* PaletteView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A5DEC3E3EF48333FBA611B3 /* DaveyWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5DFC8B8B56DEC55888A920D7 /* Build configuration list for PBXNativeTarget "DaveyWatch" */;
+			buildPhases = (
+				5ED1FC894B01C4B8EDB691FE /* Sources */,
+				D909F01EC248389E96526446 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DaveyWatch;
+			packageProductDependencies = (
+			);
+			productName = DaveyWatch;
+			productReference = D0780C51EEBEACA8285673A0 /* DaveyWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FDED1F050BB7A59667C11C94 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8A5DEC3E3EF48333FBA611B3 = {
+						DevelopmentTeam = QMM486NPYC;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 336430ACFF666C3BADB6EF10 /* Build configuration list for PBXProject "DaveyWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 14560CC13A8B9F9F67218FFE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8FEFD9C65DFB85ADC6DFFD02 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A5DEC3E3EF48333FBA611B3 /* DaveyWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D909F01EC248389E96526446 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				880ADA69ED08FCF5045A54F2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5ED1FC894B01C4B8EDB691FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0304B7786F23B9AC4CDDB714 /* Actions.swift in Sources */,
+				04D07F0F60FECEABCF013068 /* CanvasView.swift in Sources */,
+				B491DBC03AE9D1BE997FE262 /* ContentView.swift in Sources */,
+				16A9D4CACDE1A44BACDA921A /* DaveyWatchApp.swift in Sources */,
+				0BEAC34E59DA66D9BCB02DFD /* Engine.swift in Sources */,
+				B6B0CD3D12FD9D197740CD24 /* Grids.swift in Sources */,
+				05188C2102025348EC694A18 /* Heal.swift in Sources */,
+				98319CA599C71090A4901354 /* History.swift in Sources */,
+				81087BFAEAD5E374D903A6F7 /* Hotspots.swift in Sources */,
+				21822A180E235100F8AED6CF /* Layout.swift in Sources */,
+				0E97FF5E15981FFFAEC8FDCD /* Lines.swift in Sources */,
+				BB0627C323030BB6FDD22260 /* Mask.swift in Sources */,
+				906237B691F819996FDA5095 /* Modes.swift in Sources */,
+				58CFCFC268B6E8173A35B94D /* PaletteView.swift in Sources */,
+				C3CD2AB9E166BD563F6C3009 /* Presets.swift in Sources */,
+				3C25C7C6E9A3A03C2E0E778A /* Project.swift in Sources */,
+				E4A473C628A61B7CE7D2F31A /* Shapes.swift in Sources */,
+				37DBC3B9A75F1A8051F27B08 /* Store.swift in Sources */,
+				F5B7A13A56EAF81DF2D825BE /* Symbols.swift in Sources */,
+				93091BC6BB23207B152E0CA1 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0FC8653817827388E9CFA1E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.wiretext.watchos;
+				PRODUCT_NAME = Davey;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		54A92F1FE1BE932A7EBC87A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.wiretext.watchos;
+				PRODUCT_NAME = Davey;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		6EA014D2CCB878BA18F57600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		F3A5C5A473927B188EC55EFE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		336430ACFF666C3BADB6EF10 /* Build configuration list for PBXProject "DaveyWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3A5C5A473927B188EC55EFE /* Debug */,
+				6EA014D2CCB878BA18F57600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5DFC8B8B56DEC55888A920D7 /* Build configuration list for PBXNativeTarget "DaveyWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0FC8653817827388E9CFA1E2 /* Debug */,
+				54A92F1FE1BE932A7EBC87A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FDED1F050BB7A59667C11C94 /* Project object */;
+}

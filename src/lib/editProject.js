@@ -26,7 +26,7 @@ import { ToolError, MAX_COLS, MAX_ROWS, int, text } from './toolArgs.js';
 
 export function editProject(args) {
   const project = parseProject(JSON.stringify(args.project ?? null));
-  if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+  if (!project) throw new ToolError('project must be a Davey project with an elements array');
   if (!Array.isArray(args.ops) || args.ops.length > MAX_OPS) throw new ToolError(`ops must be an array of at most ${MAX_OPS}`);
   // Strokes cost per point, so one call carries at most 5,000 points across all its paint and erase ops.
   const strokePoints = args.ops.reduce((sum, op) => sum + (Array.isArray(op?.points) ? op.points.length : 0), 0);

@@ -219,7 +219,7 @@ let packs: [Preset] = [
     Preset(id: "md-fab", label: "Action button", category: "Material", template: ["╭───╮", "│ + │", "╰───╯"]),
     Preset(id: "md-chips", label: "Chips", category: "Material", template: ["( Filter ✓ )  ( Sort )  ( Near me )"]),
     Preset(id: "md-snackbar", label: "Snackbar", category: "Material", template: ["┌────────────────────────────┐", "│ Message sent          UNDO │", "└────────────────────────────┘"]),
-    Preset(id: "term-prompt", label: "Prompt", category: "Terminal", template: ["$ icelus draw screen.txt"]),
+    Preset(id: "term-prompt", label: "Prompt", category: "Terminal", template: ["$ davey draw screen.txt"]),
     Preset(id: "term-progress", label: "Progress", category: "Terminal", template: ["[██████████░░░░░░] 62%"]),
     Preset(id: "term-menu", label: "Menu", category: "Terminal", template: ["> Start", "  Settings", "  Quit"]),
     Preset(id: "term-window", label: "Window", category: "Terminal", template: ["┌─ ~/project ───────────────┐", "│ $ npm test                │", "│ 103 passed                │", "└───────────────────────────┘"]),

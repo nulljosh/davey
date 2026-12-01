@@ -1,5 +1,5 @@
 {
-  "name": "icelus",
+  "name": "davey",
   "license": "Apache-2.0",
   "version": "55.5.0",
   "description": "Sketch a screen in plain text. Pick a part, stamp it on a grid, copy it anywhere.",
@@ -28,6 +28,6 @@
     "vitest": "^3.2.4"
   },
   "bin": {
-    "icelus": "bin/icelus.js"
+    "davey": "bin/davey.js"
   }
 }

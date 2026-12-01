@@ -14,7 +14,7 @@ private func words(_ el: Element) -> String {
     return cell(plain.replacingOccurrences(of: #"_{2,}"#, with: " ", options: .regularExpression))
 }
 
-func handoff(_ elements: [Element], cols: Int, rows: Int, name: String = "Icelus project") -> String {
+func handoff(_ elements: [Element], cols: Int, rows: Int, name: String = "Davey project") -> String {
     let shown = elements.filter { !$0.hidden }
     let grid = renderElements(shown, cols: cols, rows: rows)
     let screens = shown.filter { $0.presetId == "screen" }.sorted { ($0.row, $0.col) < ($1.row, $1.col) }
@@ -24,7 +24,7 @@ func handoff(_ elements: [Element], cols: Int, rows: Int, name: String = "Icelus
                "Build these screens as a working app. Each screen is drawn in plain text below: match its layout, its order and its words. " +
                "The parts list gives each part's kind and where it sits on the character grid (column, row, width by height). " +
                "Arrows in the Flow section are navigation; the part in parentheses is what you press. States are how a part looks pressed, disabled or in error. " +
-               "Notes are open requests from the designer; do them. Use the project file at the end with the Icelus MCP server " +
+               "Notes are open requests from the designer; do them. Use the project file at the end with the Davey MCP server " +
                "(https://icelus.jaybulb.com/mcp) if you need to change the design.", ""]
     let flow = flowLines(shown)
     if !flow.isEmpty { out += ["## Flow", ""] + flow + [""] }
@@ -38,7 +38,7 @@ func handoff(_ elements: [Element], cols: Int, rows: Int, name: String = "Icelus
         let parts = g.parts.filter { $0.presetId != "line" }.sorted { ($0.row, $0.col) < ($1.row, $1.col) }
         out += ["## \(g.title)", "", "```", trimText(text), "```", ""]
         let source = toSketch(parts).source.trimmingCharacters(in: .whitespacesAndNewlines)
-        if !source.isEmpty { out += ["Typed lines (the Icelus syntax):", "", "```", source, "```", ""] }
+        if !source.isEmpty { out += ["Typed lines (the Davey syntax):", "", "```", source, "```", ""] }
         if !parts.isEmpty {
             out += ["| Part | Words | Where | State |", "|---|---|---|---|"]
             let dx = g.frame?.col ?? 0, dy = g.frame?.row ?? 0

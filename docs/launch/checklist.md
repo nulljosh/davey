@@ -1,6 +1,6 @@
 # What Joshua does by hand
 
-1. Product Hunt: open the existing Product Hunt page and rename it Icelus with the tagline, icon and
+1. Product Hunt: open the existing Product Hunt page and rename it Davey with the tagline, icon and
    gallery from `producthunt.md`. No new launch until v10 (not before 2027-03-21).
 2. Reddit: post r/SideProject first, r/webdev a week later, from `reddit.md`.
 3. X: post the thread in `x.md` with `landing/ad.mp4` on post 2.

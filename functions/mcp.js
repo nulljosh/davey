@@ -46,7 +46,7 @@ export async function onRequest({ request: req }) {
       return reply({
         protocolVersion: params.protocolVersion || '2025-06-18',
         capabilities: { tools: {}, resources: {}, prompts: {} },
-        serverInfo: { name: 'icelus', version: VERSION },
+        serverInfo: { name: 'davey', version: VERSION },
       });
     case 'notifications/initialized':
       return new Response(null, { status: 202, headers: CORS });
@@ -79,7 +79,7 @@ export async function onRequest({ request: req }) {
         // A tool rejecting its input is a tool result, not a transport error — the client
         // should see the message and be able to retry, not get a dead connection.
         if (err instanceof ToolError) {
-          return reply({ content: [{ type: 'text', text: `icelus: ${err.message}` }], isError: true });
+          return reply({ content: [{ type: 'text', text: `davey: ${err.message}` }], isError: true });
         }
         throw err;
       }

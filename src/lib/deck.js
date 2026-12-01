@@ -13,7 +13,7 @@ export function slides(elements, cols, rows) {
   const crop = s => trimText(grid.slice(s.row, s.row + s.height).map(r => r.slice(s.col, s.col + s.width).join('')).join('\n'));
   if (screens.length) return screens.map(s => ({ title: s.text || 'Screen', text: crop(s) }));
   const all = trimText(grid.map(r => r.join('')).join('\n'));
-  return all.trim() ? [{ title: 'Icelus', text: all }] : [];
+  return all.trim() ? [{ title: 'Davey', text: all }] : [];
 }
 
 /** How big a slide's text can be: its widest line and its line count. */
@@ -24,7 +24,7 @@ export function slideSize(text) {
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-export function toDeck(elements, cols, rows, title = 'Icelus deck') {
+export function toDeck(elements, cols, rows, title = 'Davey deck') {
   const list = slides(elements, cols, rows);
   const sections = list.map((s, i) => {
     const { w, h } = slideSize(s.text);

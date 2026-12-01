@@ -1,4 +1,4 @@
-// Hero: Icelus' canvas drawing on its own. Real presets from src/lib/presets.js are stamped onto the character grid,
+// Hero: Davey' canvas drawing on its own. Real presets from src/lib/presets.js are stamped onto the character grid,
 // a few characters a frame, the way the app places them; the oldest is wiped when the grid fills. Decoration only.
 (function () {
   var pre = document.getElementById('cgrid'); if (!pre) return;

@@ -24,14 +24,14 @@ describe('hand it to Claude Code', () => {
   });
   it('works with no screens and escapes table pipes', () => {
     const out = handoff([{ id: 't', presetId: 'text', label: 'Text', text: 'a | b', template: ['a | b'], col: 0, row: 0, width: 5, height: 1 }], 20, 5);
-    expect(out).toContain('## Icelus project');
+    expect(out).toContain('## Davey project');
     expect(out).toContain('a \\| b');
   });
 });
 
 describe('handoff for agents', async () => {
   const { callTool } = await import('./tools.js');
-  const { run } = await import('../../bin/icelus.js');
+  const { run } = await import('../../bin/davey.js');
   const project = { blockprint: 1, cols: 40, rows: 10, elements: parseSketch('[Go]', 0) };
   it('is an API tool and a CLI command', async () => {
     expect((await callTool('wireframe_to_handoff', { project, name: 'Demo' })).markdown).toMatch(/^# Demo: build brief/);

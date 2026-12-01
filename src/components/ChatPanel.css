@@ -8,9 +8,9 @@
 .chat-hint, .chat-target { font: var(--type-subhead); color: var(--color-secondary); }
 .chat-msg { max-width: 88%; padding: var(--sp-2) var(--sp-3); border-radius: var(--r-list); font: var(--type-subhead); }
 .chat-you { align-self: flex-end; background: var(--accent-deep); color: #fff; }
-.chat-icelus { align-self: flex-start; background: var(--surface2); }
-.chat-icelus span { display: block; font: var(--type-footnote); color: var(--color-secondary); margin-bottom: var(--sp-1); }
-.chat-icelus pre { font: var(--type-preview); white-space: pre-wrap; }
+.chat-davey { align-self: flex-start; background: var(--surface2); }
+.chat-davey span { display: block; font: var(--type-footnote); color: var(--color-secondary); margin-bottom: var(--sp-1); }
+.chat-davey pre { font: var(--type-preview); white-space: pre-wrap; }
 .chat-busy { color: var(--color-secondary); }
 .chat-problem { font: var(--type-subhead); color: #D70015; }
 .chat-form { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-3) var(--sp-5) var(--sp-5); border-top: 1px solid var(--border); }

@@ -73,7 +73,7 @@ export const TOOLS = [
   {
     name: 'sketch_to_wireframe',
     description:
-      'Draw a whole screen from a few typed lines and return the wireframe text plus a Icelus project ' +
+      'Draw a whole screen from a few typed lines and return the wireframe text plus a Davey project ' +
       'file (save it as .json and open it in the app to keep editing). ' + SYNTAX_HELP,
     inputSchema: {
       type: 'object',
@@ -88,7 +88,7 @@ export const TOOLS = [
   {
     name: 'edit_project',
     description:
-      'Edit an Icelus project file part by part and return the new wireframe text plus project. ' +
+      'Edit an Davey project file part by part and return the new wireframe text plus project. ' +
       'Stateless: pass the project in, keep the one that comes back. Each op names a part by `index`, its ' +
       'place in `elements` when the call starts. Ops: move {col,row}, resize {width,height}, text {text}, ' +
       `style {style: ${BOX_STYLES.join('|')}}, tweak a screen {spacing, padding: 0-8, style}, note {note} (empty resolves it), opens {screen: index of a screen, 'back', or null; or link: an https address} (a hotspot: pressing the part opens that screen, 'back' returns to the screen before, a link opens that web page; it shows in the Flow of the screens document and the build brief), color {ink, paper: 0-15 terminal colors, null clears}, mask {inset: {top,right,bottom,left} cells hidden from each edge, clip: index of a part to show it only inside (null clears either)}, blend {mode: join|over|under|knockout, how a part meets what is under it}, clean (no index; removes the distractions critique_project finds: stray marks, parts that show nothing), snapshot {name} (no index; keeps a named copy of the canvas in the project), restore {name} (no index; the canvas goes back to that snapshot), auto {gap, pad: 0-8 or the name of a variable, or off: true} on a screen (auto layout: its parts stay stacked, gap rows apart, and restack after every edit), mode {mode: ascii|single|heavy|double|rounded, or null} (no index; the whole canvas in one line set), var {name, value: 0-8, or null to remove} (no index; a named spacing value that every screen using it by name follows), copy {texts: {key: words}} (no index; rewrites runs of words by their copy_deck keys), focus (no index; puts the controls in reading order, screen by screen, so keyboard focus follows the layout), pull {library} (no index; every copy of a library symbol takes the library's version, from project_to_library), own {text, style: true to keep a symbol copy's own words or box style while the rest follows the symbol}, swap {with: index of a part in another symbol} (the copy becomes that symbol, in place), sizes on a screen (copies it at phone 40, tablet 64 and desktop 100 columns to its right, resized so pins apply; words, style and color then stay in step across the copies), grid {cols: 1-24, gutter: 0-8, or off: true, all: true for every screen} on a screen (a column grid parts snap to; never in the text), pin {x: left|right|both|center, y: top|bottom|both|center} (constraints: when its screen is resized the part follows; both stretches it), harmonize (the part takes the box style, ink and paper most parts on its screen share), expand {by: 1-50} (a table grows by rows, a list by items, carrying the pattern on: Item 3 then Item 4), play {name of a project action, or steps: [{op: move, dCol, dRow} | {op: set, changes: {style, ink, paper, blend, variant, accent, hidden, locked}} | {op: text, text} | {op: resize, width, height} | {op: delete}]} (replays an action on the part), adjust {kind} on an adjustment layer, variations (three takes of a screen), keep (one take, the rest cleared), delete (arrows that ran through the part join up), arrow {fromCol,fromRow,toCol,toRow} (no index; an end ` +
@@ -100,7 +100,7 @@ export const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         ops: { type: 'array', items: { type: 'object' }, description: `Up to ${MAX_OPS} edits, applied in order.` },
       },
       required: ['project', 'ops'],
@@ -109,14 +109,14 @@ export const TOOLS = [
   {
     name: 'critique_project',
     description:
-      'Review a Icelus project the way a designer would: parts off the grid, parts that overlap, boxes cut open, ' +
+      'Review a Davey project the way a designer would: parts off the grid, parts that overlap, boxes cut open, ' +
       'placeholder labels, a list with no empty state, a form with no error state, and open notes. Each issue has a ' +
       'rule, a severity (error, warn, info), its cell and a message. Fix them with edit_project and run it again. ' +
       'Pass a design system (from system_from_code) to also flag boxes off its style.',
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         system: { type: 'object', description: 'Optional design system file: { icelusSystem: 1, name, style, parts }.' },
       },
       required: ['project'],
@@ -125,9 +125,9 @@ export const TOOLS = [
   {
     name: 'system_from_code',
     description:
-      'Make a Icelus design system from a codebase: pass source files (React, Vue, Svelte, SwiftUI, Compose, CSS) ' +
+      'Make a Davey design system from a codebase: pass source files (React, Vue, Svelte, SwiftUI, Compose, CSS) ' +
       'and get a system file whose parts are its components drawn in text, in the box style its radius tokens use. ' +
-      'Open the file in Icelus to add the parts to the palette, or pass it to critique_project.',
+      'Open the file in Davey to add the parts to the palette, or pass it to critique_project.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -140,24 +140,24 @@ export const TOOLS = [
   {
     name: 'list_notes',
     description:
-      'The notes people pinned to parts of a Icelus project: what they want changed, with each part\'s index. ' +
+      'The notes people pinned to parts of a Davey project: what they want changed, with each part\'s index. ' +
       'Act on them with edit_project, then resolve each with a note op and an empty note.',
     inputSchema: {
       type: 'object',
-      properties: { project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' } },
+      properties: { project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' } },
       required: ['project'],
     },
   },
   {
     name: 'wireframe_to_handoff',
     description:
-      'Hand a Icelus project to a coding agent: one Markdown build brief with every screen drawn in text, its typed ' +
+      'Hand a Davey project to a coding agent: one Markdown build brief with every screen drawn in text, its typed ' +
       'lines, a parts table (kind, words, cell position and size, state), the flow between screens, open notes, what ' +
       'Review still flags, and the project file. Build the app from it.',
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         name: { type: 'string', description: 'The project name for the title.' },
       },
       required: ['project'],
@@ -170,7 +170,7 @@ export const TOOLS = [
       'Change them with edit_project {op: copy, texts: {key: new words}}: only those characters change and frames stay whole.',
     inputSchema: {
       type: 'object',
-      properties: { project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' } },
+      properties: { project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' } },
       required: ['project'],
     },
   },
@@ -183,7 +183,7 @@ export const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         start: { type: 'integer', description: 'The screen to start on, by its place in elements. Omit for the first screen.' },
         presses: { type: 'array', items: { type: 'integer' }, description: 'Parts to press in order, by their place in elements. At most 50.' },
       },
@@ -198,7 +198,7 @@ export const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         index: { type: 'integer', description: 'Which part, by its place in elements.' },
         to: { type: 'integer', description: 'Optional second part: adds gap {across, down}, the empty cells between the two (0 where they overlap on that axis).' },
       },
@@ -208,13 +208,13 @@ export const TOOLS = [
   {
     name: 'project_to_library',
     description:
-      'Publish a Icelus project\'s symbols as a part library (JSON: { icelusLibrary: 1, name, parts }). Each part keeps its ' +
+      'Publish a Davey project\'s symbols as a part library (JSON: { icelusLibrary: 1, name, parts }). Each part keeps its ' +
       'symbol id, so a project that places it stays linked: edit_project {op: pull, library} later updates every copy, ' +
       'minus what a copy owns.',
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         name: { type: 'string', description: 'The library name, at most 40 characters.' },
       },
       required: ['project'],
@@ -223,24 +223,24 @@ export const TOOLS = [
   {
     name: 'wireframe_to_sketch',
     description:
-      'The way back from sketch_to_wireframe: write a Icelus project as typed lines. Parts the syntax has ' +
+      'The way back from sketch_to_wireframe: write a Davey project as typed lines. Parts the syntax has ' +
       'no word for (cards, nav bars, arrows) are left out and listed in `skipped`.',
     inputSchema: {
       type: 'object',
-      properties: { project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' } },
+      properties: { project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' } },
       required: ['project'],
     },
   },
   {
     name: 'wireframe_to_code',
     description:
-      'Turn a Icelus project into code that compiles: a React component with plain CSS (one .jsx file) or a ' +
+      'Turn a Davey project into code that compiles: a React component with plain CSS (one .jsx file) or a ' +
       'SwiftUI view (one .swift file, iOS 16 or macOS 13). Buttons, inputs, checkboxes, radios, selects, tables, ' +
       'headings and screens become real controls at their grid positions. Restyle it from there.',
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         format: { type: 'string', enum: ['react', 'swiftui'], description: 'react (default) or swiftui.' },
         name: { type: 'string', description: 'The component name, for example Sign in.' },
       },
@@ -250,13 +250,13 @@ export const TOOLS = [
   {
     name: 'wireframe_to_deck',
     description:
-      'Turn a Icelus project into a deck: every screen as a slide in reading order, as one self-contained HTML ' +
+      'Turn a Davey project into a deck: every screen as a slide in reading order, as one self-contained HTML ' +
       'file that presents with the arrow keys and prints one slide per page (Save as PDF gives the PDF). Also ' +
       'returns the slides as { title, text }.',
     inputSchema: {
       type: 'object',
       properties: {
-        project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' },
+        project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' },
         title: { type: 'string', description: 'The deck title.' },
       },
       required: ['project'],
@@ -265,29 +265,29 @@ export const TOOLS = [
   {
     name: 'wireframe_to_ansi',
     description:
-      'A Icelus project as ANSI text: the wireframe with each part\'s ink and paper as terminal colors (SGR codes), ' +
+      'A Davey project as ANSI text: the wireframe with each part\'s ink and paper as terminal colors (SGR codes), ' +
       'for a terminal, a README rendered by a terminal tool, or a log. Plain text copies stay colorless.',
     inputSchema: {
       type: 'object',
-      properties: { project: { type: 'object', description: 'A Icelus project: { blockprint: 1, cols, rows, elements }.' } },
+      properties: { project: { type: 'object', description: 'A Davey project: { blockprint: 1, cols, rows, elements }.' } },
       required: ['project'],
     },
   },
   {
     name: 'wireframe_to_html',
     description:
-      'Hand a Icelus project to a developer as one HTML page: buttons, inputs, checkboxes, selects, tables and ' +
+      'Hand a Davey project to a developer as one HTML page: buttons, inputs, checkboxes, selects, tables and ' +
       'headings become real elements at the same grid positions; anything else stays a <pre> of its characters.',
     inputSchema: {
       type: 'object',
-      properties: { project: { type: 'object', description: 'A Icelus project: { blockprint, cols, rows, elements }.' } },
+      properties: { project: { type: 'object', description: 'A Davey project: { blockprint, cols, rows, elements }.' } },
       required: ['project'],
     },
   },
   {
     name: 'text_to_project',
     description:
-      'Turn any text wireframe (box-drawing or +---+ ASCII) into an editable Icelus project: boxes become parts, ' +
+      'Turn any text wireframe (box-drawing or +---+ ASCII) into an editable Davey project: boxes become parts, ' +
       'tables stay whole, loose text and [ buttons ] become their own parts. Drawing the project gives back the same text.',
     inputSchema: {
       type: 'object',

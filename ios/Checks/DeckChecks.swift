@@ -5,7 +5,7 @@ func runDeckChecks() {
     let list = slides([screen("Two", 30, 0), screen("Three", 0, 10), screen("One", 0, 0)] + parseSketch("[Go]", startRow: 2, startCol: 1), cols: 60, rows: 20)
     check(list.map(\.title) == ["One", "Two", "Three"], "deck: slides in reading order")
     check(list[0].text.hasPrefix("┌─ One") && list[0].text.contains("[ Go ]") && !list[1].text.contains("Go"), "deck: each slide cropped to its screen")
-    check(slides(parseSketch("[Go]", startRow: 1, startCol: 1), cols: 20, rows: 5) == [Slide(title: "Icelus", text: "\n [ Go ]")], "deck: no screens is one slide")
+    check(slides(parseSketch("[Go]", startRow: 1, startCol: 1), cols: 20, rows: 5) == [Slide(title: "Davey", text: "\n [ Go ]")], "deck: no screens is one slide")
     check(slides([], cols: 20, rows: 5).isEmpty, "deck: empty canvas, no slides")
     var gone = screen("Gone", 0, 0); gone.hidden = true
     check(slides([gone, screen("Here", 0, 8)], cols: 30, rows: 20).map(\.title) == ["Here"], "deck: hidden screens skipped")

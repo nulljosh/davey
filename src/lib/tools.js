@@ -1,4 +1,4 @@
-// The one definition of what Icelus can do over the network: functions/api/ and functions/mcp.js both call
+// The one definition of what Davey can do over the network: functions/api/ and functions/mcp.js both call
 // `callTool`, so they cannot drift. Unlike webmcp.js (stateful, the live canvas) these are transforms: a
 // wireframe goes in, a wireframe comes out, so there is no database, session store or Durable Object.
 
@@ -91,10 +91,10 @@ export function callTool(name, rawArgs) {
 
     case 'critique_project': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       const index = new Map(project.elements.map((el, i) => [el.id, i]));
       const system = args.system == null ? null : parseSystem(args.system);
-      if (args.system != null && !system) throw new ToolError('system must be a Icelus design system file');
+      if (args.system != null && !system) throw new ToolError('system must be a Davey design system file');
       return { issues: critique(project.elements, project.cols, project.rows, system).map(({ id, otherId, ...i }) =>
         ({ ...i, ...(id && { index: index.get(id) }), message: critiqueMessage(i) })) };
     }
@@ -110,26 +110,26 @@ export function callTool(name, rawArgs) {
 
     case 'list_notes': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       return { notes: project.elements.flatMap((el, index) => (el.note ? [{ index, part: el.presetId, col: el.col, row: el.row, note: el.note }] : [])) };
     }
 
     case 'wireframe_to_handoff': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
-      const name = typeof args.name === 'string' && args.name.trim() ? args.name.trim().slice(0, 80) : 'Icelus project';
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
+      const name = typeof args.name === 'string' && args.name.trim() ? args.name.trim().slice(0, 80) : 'Davey project';
       return { markdown: handoff(project.elements, project.cols, project.rows, name) };
     }
 
     case 'copy_deck': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       return { entries: copyEntries(project.elements).map(({ key, part, text, label }) => ({ key, part, label, text })) };
     }
 
     case 'play_prototype': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       const els = project.elements, at = i => (Number.isInteger(i) && i >= 0 && i < els.length ? els[i].id : null);
       const presses = args.presses ?? [];
       if (!Array.isArray(presses) || presses.length > 50) throw new ToolError('presses must be a list of at most 50 part indexes');
@@ -145,7 +145,7 @@ export function callTool(name, rawArgs) {
 
     case 'inspect_part': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       const i = args.index;
       if (!Number.isInteger(i) || i < 0 || i >= project.elements.length) throw new ToolError(`index must be 0 to ${project.elements.length - 1}`);
       const out = inspectPart(project.elements, project.elements[i].id);
@@ -157,19 +157,19 @@ export function callTool(name, rawArgs) {
 
     case 'project_to_library': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       return { library: makeLibrary(project.elements, typeof args.name === 'string' ? args.name : 'Library') };
     }
 
     case 'wireframe_to_sketch': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       return toSketch(project.elements);
     }
 
     case 'wireframe_to_code': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       const format = args.format ?? 'react';
       if (format !== 'react' && format !== 'swiftui') throw new ToolError('format must be react or swiftui');
       const name = typeof args.name === 'string' ? args.name.slice(0, 80) : 'Layout';
@@ -179,21 +179,21 @@ export function callTool(name, rawArgs) {
 
     case 'wireframe_to_deck': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
-      const title = typeof args.title === 'string' && args.title.trim() ? args.title.trim().slice(0, 80) : 'Icelus deck';
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
+      const title = typeof args.title === 'string' && args.title.trim() ? args.title.trim().slice(0, 80) : 'Davey deck';
       return { slides: slides(project.elements, project.cols, project.rows), html: toDeck(project.elements, project.cols, project.rows, title) };
     }
 
     case 'wireframe_to_ansi': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       const { elements, cols, rows } = project;
       return { ansi: toAnsi(renderElements(elements, cols, rows), colorMask(elements, cols, rows)) };
     }
 
     case 'wireframe_to_html': {
       const project = parseProject(JSON.stringify(args.project ?? null));
-      if (!project) throw new ToolError('project must be a Icelus project with an elements array');
+      if (!project) throw new ToolError('project must be a Davey project with an elements array');
       return { html: toHTML(project.elements, project.cols, project.rows) };
     }
 

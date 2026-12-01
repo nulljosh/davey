@@ -7,7 +7,7 @@ Joshua posts by hand, one sub a day at most. Never the same body twice.
 Title: I built a design tool you describe a screen to, and the screens are plain text underneath
 
 I write a lot of issues and pull requests, and every time I wanted to show a layout it meant an image from a
-design tool that went stale the day after. So I built Icelus. You describe a screen in a sentence, or stamp parts like buttons, inputs and
+design tool that went stale the day after. So I built Davey. You describe a screen in a sentence, or stamp parts like buttons, inputs and
 tables yourself, then move, resize and paint over them on a real canvas. Underneath it is a character grid,
 so you can copy the whole screen as text. It pastes anywhere and stays editable.
 

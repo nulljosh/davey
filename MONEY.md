@@ -1,6 +1,6 @@
-# Icelus Money
+# Davey Money
 
-How Icelus makes money. The company plan is `REVENUE.md` in the Code root; the ledger is `GTM.md`.
+How Davey makes money. The company plan is `REVENUE.md` in the Code root; the ledger is `GTM.md`.
 
 ## Price and rail
 
@@ -12,7 +12,7 @@ The design tool: the canvas, the parts, the text under every screen, the exports
 
 ## Who pays and why
 
-A product person or developer who wants a wireframe they can paste into a commit, an issue or a chat. Most rivals charge more, and some charge monthly. Icelus is one dollar, and it saves as you draw.
+A product person or developer who wants a wireframe they can paste into a commit, an issue or a chat. Most rivals charge more, and some charge monthly. Davey is one dollar, and it saves as you draw.
 
 ## Cost to serve
 
@@ -22,7 +22,7 @@ Describe it and Translate call Workers AI (Llama 3.3 70B) through the `[ai]` bin
 
 - 2026-09-20: price set to $0.99.
 - 2026-10-18: iOS 2.0.0 went to review.
-- 2026-10-19: renamed to Icelus. The old names are listed in `CLAUDE.md`.
+- 2026-10-19: renamed to Davey. The old names are listed in `CLAUDE.md`.
 - Last read in the old file (date not recorded): 27 downloads, 706 store impressions and 102 page views. Every download came while the app was free.
 - Revenue: no verified number (the App Store Connect key cannot read sales yet).
 
@@ -36,16 +36,16 @@ Once 2.0.0 is live, read the first month of store sales against web page views.
 
 ## Million, billion, trillion
 
-**A million.** Icelus is the wireframe tool people paste into their pull requests, bought once for a dollar.
+**A million.** Davey is the wireframe tool people paste into their pull requests, bought once for a dollar.
 
-**A billion.** Icelus is the design tool on every Jaybulb device, where a sketch becomes text a developer can use.
+**A billion.** Davey is the design tool on every Jaybulb device, where a sketch becomes text a developer can use.
 
-**A trillion.** Icelus is how every screen on the platform gets drawn and handed to a developer, as text.
+**A trillion.** Davey is how every screen on the platform gets drawn and handed to a developer, as text.
 
 ## Change it
 
 `asc pricing schedule create --app 6794988951 --price 0.99 --base-territory USA --start-date YYYY-MM-DD`. Swap `--price 0.99` for `--free` to revert. No build, no review. Only with Joshua's yes in chat.
 
-Anyone who got Icelus while it was free keeps it free.
+Anyone who got Davey while it was free keeps it free.
 
 *ASC 6794988951. Verified 2026-11-02.*

@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct IcelusWatchApp: App {
+struct DaveyWatchApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

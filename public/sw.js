@@ -1,6 +1,6 @@
 // ponytail: network-first for pages, cache-first for the hashed assets they name.
 // Bump CACHE to evict everything a previous version stored.
-const CACHE = "icelus-v4";
+const CACHE = "davey-v4";
 const FILES = ["/app/",  "/app/manifest.webmanifest"];
 
 self.addEventListener("install", e => {

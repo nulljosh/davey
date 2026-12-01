@@ -1,21 +1,21 @@
-# Icelus
+# Davey
 
 v55.5.0. A design tool for screens, for people and agents: describe a screen and it draws, edit it on a real canvas
 like Figma or Photoshop, and underneath every screen is text on a character grid that pastes anywhere. Web (Vite + React 19) at icelus.jaybulb.com, native SwiftUI for
 iPhone, iPad and Mac (ASC app 6794988951, $0.99), plus a Watch app and a terminal companion.
 
-Work queue: `roadmap.md`. The /loop runs it from `~/.claude/loops/icelus.md`. Money: `MONEY.md`.
+Work queue: `roadmap.md`. The /loop runs it from `~/.claude/loops/davey.md`. Money: `MONEY.md`.
 Strategy and rivals: `docs/STRATEGY.md`.
 
 ## The loop
 A /loop works `roadmap.md` one item per tick. Its rules, launch queue and state live in
-`~/.claude/loops/icelus.md`; a fresh session reads `docs/LOOP-HANDOFF.md`. Restart with
-`/loop Read ~/.claude/loops/icelus.md and run one tick.`
+`~/.claude/loops/davey.md`; a fresh session reads `docs/LOOP-HANDOFF.md`. Restart with
+`/loop Read ~/.claude/loops/davey.md and run one tick.`
 
 ## Old names that stay on purpose
-Ex-Charwork, ex-Wiretext, ex-Blockframe, ex-Blockprint, ex-Glyphic, ex-Glyphbox, ex-Morpheus, ex-Morphis (all 2026-10-19; Apple refused Morpheus and Morphis was a coinage, so the one name everywhere is Icelus, the Greek god who makes dreams look real). Bundle ID `com.nulljosh.wiretext`, Kotlin package
+Ex-Icelus (2026-12-01, Joshua wanted a dead simple name, bare "Dave" belongs to Dave Inc), ex-Charwork, ex-Wiretext, ex-Blockframe, ex-Blockprint, ex-Glyphic, ex-Glyphbox, ex-Morpheus, ex-Morphis (all 2026-10-19; Apple refused Morpheus and Morphis was a coinage, so it became Icelus). Bundle ID `com.nulljosh.wiretext`, Kotlin package
 `com.nulljosh.charwork`, Pages project `wiretext` (wiretext.jaybulb.com still serves), localStorage keys
-`wiretext-theme` and `wiretext-tour-seen`, `blockprint-doc` and `blockprint-ascii`, the `blockprint: 1` file key and opening `.blockprint` files, plus `glyphic-palette` and `glyphic-language` storage keys and opening `.glyphic` files, plus the `glyphbox-look`, `glyphbox-more`, `glyphbox-system` and `glyphbox-tour-seen` keys, the `glyphbox-session` Keychain service, opening `.glyphbox` files and the glyphbox.jaybulb.com, morpheus.jaybulb.com and morphis.jaybulb.com hosts (still serve, still allowed to use Describe it). Renaming any of them breaks installs or resets preferences.
+`wiretext-theme` and `wiretext-tour-seen`, `blockprint-doc` and `blockprint-ascii`, the `blockprint: 1` file key and opening `.blockprint` files, plus `glyphic-palette` and `glyphic-language` storage keys and opening `.glyphic` files, plus the `glyphbox-look`, `glyphbox-more`, `glyphbox-system` and `glyphbox-tour-seen` keys, the `glyphbox-session` Keychain service, opening `.glyphbox` files and the glyphbox.jaybulb.com, morpheus.jaybulb.com and morphis.jaybulb.com hosts (still serve, still allowed to use Describe it). Since Davey: the `icelusLibrary` and `icelusSystem` file keys, the `icelus-files` and `icelus-file-<id>` localStorage keys, opening `.icelus` files, the `icelus://` MCP resource URIs, the MCP registry name `com.jaybulb.icelus/icelus`, the `icelus-private` repo and the icelus.jaybulb.com host. Renaming any of them breaks installs or resets preferences.
 
 ## Run
 
@@ -29,8 +29,8 @@ swiftc -o /tmp/wtcheck ios/App/Engine.swift ios/App/Lines.swift ios/App/Shapes.s
 Mac build check (no signing, run in the background, never next to another heavy job):
 
 ```bash
-cd ios && xcodegen generate && xcodebuild build -project Icelus.xcodeproj -scheme Icelus-iOS \
-  -destination 'platform=macOS' -derivedDataPath /tmp/dd-icelus-mac -skipPackagePluginValidation \
+cd ios && xcodegen generate && xcodebuild build -project Davey.xcodeproj -scheme Davey-iOS \
+  -destination 'platform=macOS' -derivedDataPath /tmp/dd-davey-mac -skipPackagePluginValidation \
   CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 ```
 
@@ -86,5 +86,5 @@ The system font (SF Pro on Apple devices), never a custom face. Monospace only i
   `application-identifier` is not a valid Mac entitlement.
 - Measure text with CoreText, not UIFont, so the canvas compiles on both platforms without `#if`.
 - Honest semver from 55.5.0 (2026-11-07). The store number cannot go down (iPhone was live at 50.0.0), so the bloat stops here instead: a feature is a minor (55.6.0), a fix is a patch (55.5.1), a major only on Joshua's call for a change to how the app works. Never a major per roadmap row.
-- Mac App Store shots: `open -W -n Icelus.app --args -shot-mac /tmp/x.png [-shot-sheet new-sign-in]` saves the window at 2880x1800 with no Screen Recording prompt (`MacShot` in IcelusApp.swift). The Mac record already has timestamp builds, so archive with `CURRENT_PROJECT_VERSION=$(date +%Y%m%d%H%M)`.
+- Mac App Store shots: `open -W -n Davey.app --args -shot-mac /tmp/x.png [-shot-sheet new-sign-in]` saves the window at 2880x1800 with no Screen Recording prompt (`MacShot` in DaveyApp.swift). The Mac record already has timestamp builds, so archive with `CURRENT_PROJECT_VERSION=$(date +%Y%m%d%H%M)`.
 - One store build in review at a time. Check `asc versions list --app 6794988951` before submitting.

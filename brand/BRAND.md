@@ -1,16 +1,16 @@
-# Icelus brand kit and design system
+# Davey brand kit and design system
 
-**v38.0.0.** The mark is a box of glyphs: a corner, a half block, a full block and a corner, in a rounded box. It says what Icelus makes and stays the same from version to version.
+**v38.0.0.** The mark is a box of glyphs: a corner, a half block, a full block and a corner, in a rounded box. It says what Davey makes and stays the same from version to version.
 
 `sheet.html` shows the whole kit on one page, light and dark. Screenshot it after any brand change.
 
 ## The mark
 One bold flat white glyph on a blueprint-blue gradient tile (`#5B9BFF` to `#1D4ED8`). No text, no outline,
 no emblem. The glyph is a box of glyphs: a rounded box holding two box-drawing corners, a half block and a
-full block. It says what Icelus makes. A major may refine it, never replace it, and it is never a picture
+full block. It says what Davey makes. A major may refine it, never replace it, and it is never a picture
 of a feature.
 
-- `../Icelus.icon` is the source of truth (Icon Composer). Light and dark fills are set in it.
+- `../Davey.icon` is the source of truth (Icon Composer). Light and dark fills are set in it.
 - `../icon.svg` is the flat copy for READMEs (80 px). `icon-1024.png` is the App Store icon, no alpha.
 - `mark.svg` is the glyph alone in `currentColor`, and the input to `make_brand.py` (`icon` skill) when the icon is recut.
 - Every surface is cut from `icon-1024.png`: iOS and Mac `AppIcon`, Watch `AppIcon`, web `icon-192`/`512`,
@@ -18,7 +18,7 @@ of a feature.
 - Clear space equal to the glyph's thickest stroke. Smallest size 16 px. Check it at 29 px before shipping.
 
 ## Mascot
-Boxy is a frame in Icelus, still being drawn: a rounded blueprint-blue outline with its last corner open where
+Boxy is a frame in Davey, still being drawn: a rounded blueprint-blue outline with its last corner open where
 the pen is, two text cursors for eyes, a small smile, and two selection handles for feet. It is the thing you
 make in the app, caught halfway and pleased about it. The pen flashes like a caret and the eyes blink every few
 seconds; both stop for reduced motion. Never a solid block (that read as a toy brick).
@@ -88,4 +88,4 @@ Short sentences, plain words, one person at a time. Say what it does, then stop.
 no "seamlessly". The line: Describe a screen. Edit it like a design tool. It is text underneath, so it pastes anywhere. The older line, "Sketch a screen in plain text", is retired as the pitch; it still describes the text look.
 
 ## The landing and the Icelus plate
-The landing follows the Themis page, after the Hermes Agent site: one night-blue field (`--field`, `--field-deep` in dark), a giant headline in the system serif (`ui-serif`, New York on Apple devices, no bundled face), and one engraving. The engraving is Icelus, the winged dream god, cut from Bernard Picart's *The House of Sleep* (1733, Rijksmuseum, CC0) and printed as a blue plate: navy lines on pale paper, trimmed to the arch of his niche, with slow engraved rays behind. It is credited under the image. Never a stock photo, and never a screenshot in its place.
+The landing follows the Themis page, after the Hermes Agent site: one night-blue field (`--field`, `--field-deep` in dark), a giant headline in the system serif (`ui-serif`, New York on Apple devices, no bundled face), and one engraving. The engraving is Icelus, the winged dream god the app was first named for, cut from Bernard Picart's *The House of Sleep* (1733, Rijksmuseum, CC0) and printed as a blue plate: navy lines on pale paper, trimmed to the arch of his niche, with slow engraved rays behind. It is credited under the image. Never a stock photo, and never a screenshot in its place.

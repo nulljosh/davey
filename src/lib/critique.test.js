@@ -41,7 +41,7 @@ describe('critique', () => {
 
 describe('critique for agents', async () => {
   const { callTool } = await import('./tools.js');
-  const { run } = await import('../../bin/icelus.js');
+  const { run } = await import('../../bin/davey.js');
   const project = { blockprint: 1, cols: 60, rows: 30, elements: [place('checkbox', 0, 0)] };
   it('is an API tool with part indexes', async () => {
     const { issues } = await callTool('critique_project', { project });

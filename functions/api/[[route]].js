@@ -10,7 +10,7 @@ import { translateMessages, cleanTranslation, cleanStrings } from '../../src/lib
 // The model behind Describe it. Free tier Workers AI; the daily quota is the ceiling on what it can cost.
 const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 // Only the app may ask, so another site cannot spend the quota. Not a lock (a script can send any Origin).
-const APP_ORIGIN = /^https:\/\/((icelus|morphis|morpheus|glyphbox|wiretext)\.jaybulb\.com|[a-z0-9-]+\.wiretext\.pages\.dev)$|^http:\/\/localhost(:\d+)?$/;
+const APP_ORIGIN = /^https:\/\/((davey|morphis|morpheus|glyphbox|wiretext)\.jaybulb\.com|[a-z0-9-]+\.wiretext\.pages\.dev)$|^http:\/\/localhost(:\d+)?$/;
 
 const CORS = {
   'access-control-allow-origin': '*',
@@ -78,7 +78,7 @@ export async function onRequest({ request, env }) {
   }
 
   if (request.method === 'POST' && path === '/api/describe') {
-    if (!APP_ORIGIN.test(request.headers.get('origin') ?? '')) return json({ error: 'Describe it works from the Icelus app.' }, 403);
+    if (!APP_ORIGIN.test(request.headers.get('origin') ?? '')) return json({ error: 'Describe it works from the Davey app.' }, 403);
     if (!env?.AI) return json({ error: 'Describe it is not set up here.' }, 503);
     const { body, bad, tooLarge } = await readJson(request);
     if (tooLarge) return json({ error: `Body is over ${MAX_BODY} bytes.` }, 413);
@@ -102,7 +102,7 @@ export async function onRequest({ request, env }) {
   }
 
   if (request.method === 'POST' && path === '/api/translate') {
-    if (!APP_ORIGIN.test(request.headers.get('origin') ?? '')) return json({ error: 'Translate works from the Icelus app.' }, 403);
+    if (!APP_ORIGIN.test(request.headers.get('origin') ?? '')) return json({ error: 'Translate works from the Davey app.' }, 403);
     if (!env?.AI) return json({ error: 'Translate is not set up here.' }, 503);
     const { body, bad, tooLarge } = await readJson(request);
     if (tooLarge) return json({ error: `Body is over ${MAX_BODY} bytes.` }, 413);
@@ -134,7 +134,7 @@ async function fetchPage(url, hops = 0) {
   let res;
   try {
     res = await fetch(url, { redirect: 'manual', signal: AbortSignal.timeout(8000),
-      headers: { 'user-agent': 'Icelus capture (+https://icelus.jaybulb.com)', accept: 'text/html' } });
+      headers: { 'user-agent': 'Davey capture (+https://icelus.jaybulb.com)', accept: 'text/html' } });
   } catch { return { error: 'The page did not answer.' }; }
   if (res.status >= 300 && res.status < 400 && res.headers.get('location') && hops < 3) {
     const next = safePageUrl(new URL(res.headers.get('location'), url).href);

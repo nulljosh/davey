@@ -29,7 +29,7 @@ struct ContentView: View {
     @AppStorage("glyphbox-more") var showMore = false
     @AppStorage("glyphbox-look") var look = "real"
     @AppStorage("glyphbox-tour-seen") var tourSeen = false
-    @State var splashDone = false // the welcome sheet waits for the launch splash (IcelusApp.swift), or it slides over it
+    @State var splashDone = false // the welcome sheet waits for the launch splash (DaveyApp.swift), or it slides over it
     /// The tutorial step, or nil when it is not running (Tutorial.swift).
     @State var lesson: Int?
     @State var lessonStart = LessonSnapshot()

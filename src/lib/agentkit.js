@@ -1,6 +1,6 @@
 // The agent kit: what an MCP client can read (resources) and start from (prompts), next to the tools in
 // tools.js. Resources are the syntax, the parts and worked examples as projects. Prompts are the three jobs
-// agents do with Icelus: sketch a screen, review and fix one, build from one. All of it is static, so
+// agents do with Davey: sketch a screen, review and fix one, build from one. All of it is static, so
 // /mcp stays stateless.
 
 import { createElement, serializeProject, renderElements, gridToText, trimText } from './engine.js';
@@ -60,7 +60,7 @@ export const RESOURCES = [
 
 export function readResource(uri) {
   if (uri === 'icelus://syntax') {
-    return `# Icelus typed syntax\n\n${SYNTAX_HELP}\n\n## Example\n\n\`\`\`\n${EXAMPLES[0].screens[0][1]}\n\`\`\`\n`;
+    return `# Davey typed syntax\n\n${SYNTAX_HELP}\n\n## Example\n\n\`\`\`\n${EXAMPLES[0].screens[0][1]}\n\`\`\`\n`;
   }
   if (uri === 'icelus://parts') {
     return JSON.stringify([...PRESETS, ...PACKS].map(p => ({ id: p.id, label: p.label, category: p.category, template: createElement(p, 0, 0).template })));
@@ -76,9 +76,9 @@ export const PROMPTS = [
   { name: 'sketch_screen', description: 'Sketch a screen from a description, then review it until it is clean.',
     arguments: [arg('description', 'What the screen is for, in a sentence or two.', true)] },
   { name: 'review_project', description: 'Run a design review on a project and fix what it finds.',
-    arguments: [arg('project', 'A Icelus project as JSON.', true)] },
-  { name: 'build_from_design', description: 'Build an app from a Icelus project: the brief, the code, then the work.',
-    arguments: [arg('project', 'A Icelus project as JSON.', true), arg('stack', 'react or swiftui. Default react.')] },
+    arguments: [arg('project', 'A Davey project as JSON.', true)] },
+  { name: 'build_from_design', description: 'Build an app from a Davey project: the brief, the code, then the work.',
+    arguments: [arg('project', 'A Davey project as JSON.', true), arg('stack', 'react or swiftui. Default react.')] },
 ];
 
 const MAX_ARG = 20_000;
@@ -94,7 +94,7 @@ export function getPrompt(name, args = {}) {
     case 'sketch_screen': {
       const d = value('description');
       if (!d) return { error: 'description is required' };
-      return user(`Sketch this screen in Icelus: ${d}\n\n` +
+      return user(`Sketch this screen in Davey: ${d}\n\n` +
         'Write it in typed lines (read icelus://syntax), then call sketch_to_wireframe with { source }. ' +
         'Run critique_project on the project it returns and fix every issue with edit_project, again until it comes back clean. ' +
         'Finish with the drawn text in a code block and the project file.');
@@ -102,7 +102,7 @@ export function getPrompt(name, args = {}) {
     case 'review_project': {
       const p = value('project');
       if (!p) return { error: 'project is required' };
-      return user('Review this Icelus project and fix what you find.\n\n' +
+      return user('Review this Davey project and fix what you find.\n\n' +
         'Call critique_project. For each issue, fix the part it names with edit_project (or add the missing empty or error state), ' +
         'then run critique_project again until it is clean. Resolve open notes with list_notes. Return the fixed project.\n\n' +
         `\`\`\`json\n${p}\n\`\`\``);

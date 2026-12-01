@@ -1,4 +1,4 @@
-/* Icelus design system: the one token file. Values come from constraints, not the eye: an 8 point grid,
+/* Davey design system: the one token file. Values come from constraints, not the eye: an 8 point grid,
    one set of radii, 48 point capsule controls, the system font, one accent. src/index.css imports it and
    ios/App/Theme.swift mirrors the colors, light and dark. Add here, never a second palette. */
 :root {
@@ -60,7 +60,7 @@
   --accent-muted: rgba(29, 78, 216, 0.12);
   --ring: 0 0 0 4px rgba(29, 78, 216, 0.30);
 
-  /* The landing's night field and the Icelus plate (landing/landing.css copies these, since landing/ ships alone):
+  /* The landing's night field and the Davey plate (landing/landing.css copies these, since landing/ ships alone):
      the navy of Boxy's face as the ground, a deeper night in dark, and pale blue ink for type and engraved lines. */
   --field:       #0B1F5C;
   --field-deep:  #061133;

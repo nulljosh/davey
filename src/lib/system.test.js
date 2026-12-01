@@ -43,7 +43,7 @@ describe('design system from code', () => {
 
 describe('design system for agents', async () => {
   const { callTool } = await import('./tools.js');
-  const { run } = await import('../../bin/icelus.js');
+  const { run } = await import('../../bin/davey.js');
   it('is an API tool, and critique_project takes it', async () => {
     const sys = await callTool('system_from_code', { files, name: 'Acme' });
     expect(sys.parts).toHaveLength(4);

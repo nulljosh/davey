@@ -1,4 +1,4 @@
-Name: Icelus
+Name: Davey
 
 One-liner: Sketch an interface out of plain characters.
 
@@ -6,7 +6,7 @@ Description: A wireframe tool that draws interfaces in Unicode instead of images
 
 Category: Design Tools / Developer Tools
 
-Links: https://wiretext.jaybulb.com · https://apps.apple.com/app/id6794988951 · https://github.com/nulljosh/icelus
+Links: https://wiretext.jaybulb.com · https://apps.apple.com/app/id6794988951 · https://github.com/nulljosh/davey
 
 Submit to: AlternativeTo, Indie Hackers products, Uneed, SaaSHub.
 

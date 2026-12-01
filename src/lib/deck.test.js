@@ -15,7 +15,7 @@ describe('decks', () => {
     expect(list[1].text).not.toContain('Go');
   });
   it('no screens is one slide of the canvas, an empty canvas none, hidden screens skipped', () => {
-    expect(slides(parseSketch('[Go]', 1, 1), 20, 5)).toEqual([{ title: 'Icelus', text: '\n [ Go ]' }]);
+    expect(slides(parseSketch('[Go]', 1, 1), 20, 5)).toEqual([{ title: 'Davey', text: '\n [ Go ]' }]);
     expect(slides([], 20, 5)).toEqual([]);
     expect(slides([{ ...screen('Gone', 0, 0), hidden: true }, screen('Here', 0, 8)], 30, 20).map(s => s.title)).toEqual(['Here']);
   });

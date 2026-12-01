@@ -496,7 +496,7 @@ export default function App() {
     setToast(t('in_palette', { name: partLabel(el) }));
   }, [mine, saveMine]);
   const handleRemoveMine = useCallback((id) => saveMine(mine.filter(p => p.id !== id)), [mine, saveMine]);
-  // A design system file (icelus system): its parts join Mine and Review checks boxes against its style.
+  // A design system file (davey system): its parts join Mine and Review checks boxes against its style.
   const [system, setSystem] = useState(() => { try { return parseSystem(localStorage.getItem(SYSTEM_KEY)); } catch { return null; } });
   const saveSystem = useCallback((next) => {
     setSystem(next);
@@ -653,7 +653,7 @@ export default function App() {
   }, []);
 
   const handleSaveProject = useCallback(() => {
-    download('wireframe.icelus', new Blob([serializeProject(state)], { type: 'application/json' }));
+    download('wireframe.davey', new Blob([serializeProject(state)], { type: 'application/json' }));
   }, [state]);
 
   const handlePhoto = useCallback(async (e) => {
@@ -829,7 +829,7 @@ export default function App() {
       const bottom = Math.max(2, ...state.elements.map(el => el.row + el.height));
       const width = Math.ceil(right * 8.5 + 32), height = Math.ceil(bottom * 14 + 32 + 26);
       const src = `${window.location.origin}${import.meta.env.BASE_URL}embed#p=${code}`;
-      copy(`<iframe src="${src}" title="Icelus sketch" width="${width}" height="${height}" style="border:0" loading="lazy"></iframe>`, t('embed_copied'));
+      copy(`<iframe src="${src}" title="Davey sketch" width="${width}" height="${height}" style="border:0" loading="lazy"></iframe>`, t('embed_copied'));
     });
   }, [state, copy]);
 
@@ -907,9 +907,9 @@ export default function App() {
       {chatOpen && <ChatPanel onClose={() => setChatOpen(false)} current={describedSource} currentName={describedScreen?.text}
         area={cellArea(cellSel)} notes={describedNotes} onScreen={source => { dispatch({ type: 'PLACE_DESCRIBED', source, replaceId: describedScreen?.id, area: cellArea(cellSel) }); setCellSel([]); }} />}
       <input ref={photoRef} type="file" accept="image/*" hidden onChange={handlePhoto} />
-      <input ref={fileRef} type="file" accept=".icelus,.morphis,.morpheus,.glyphbox,.glyphic,.blockprint,.json,.txt,text/plain,application/json" hidden onChange={handleOpenFile} />
+      <input ref={fileRef} type="file" accept=".davey,.icelus,.morphis,.morpheus,.glyphbox,.glyphic,.blockprint,.json,.txt,text/plain,application/json" hidden onChange={handleOpenFile} />
       <header className="app-header">
-        {DEMO ? <span className="app-title"><img src={`${import.meta.env.BASE_URL}icon-192.png`} alt="" width="32" height="32" />Icelus</span> : (
+        {DEMO ? <span className="app-title"><img src={`${import.meta.env.BASE_URL}icon-192.png`} alt="" width="32" height="32" />Davey</span> : (
           <button type="button" className="app-title app-file" onClick={() => setFilesOpen(true)} aria-label={`${t('files')}: ${files.name}`}>
             <img src={`${import.meta.env.BASE_URL}icon-192.png`} alt="" width="32" height="32" /><span>{files.name}</span><span className="app-file-chevron" aria-hidden="true" />
           </button>

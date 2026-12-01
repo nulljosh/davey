@@ -1,5 +1,5 @@
 // Shortcuts actions. Text in, wireframe text out, on device, so a Shortcut can draw a screen from a few
-// typed lines (Share Sheet, Siri, the Shortcuts app) without opening Icelus.
+// typed lines (Share Sheet, Siri, the Shortcuts app) without opening Davey.
 
 import AppIntents
 
@@ -30,7 +30,7 @@ struct PlainASCIIIntent: AppIntent {
     }
 }
 
-struct IcelusShortcuts: AppShortcutsProvider {
+struct DaveyShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: DrawScreenIntent(), phrases: ["Draw a screen in \(.applicationName)"],
                     shortTitle: "Draw a screen", systemImageName: "rectangle.on.rectangle")

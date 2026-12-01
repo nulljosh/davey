@@ -1,4 +1,4 @@
-// Footer wordmark: a giant "Icelus" in the system serif, shaded like a line engraving. Horizontal rules run across the
+// Footer wordmark: a giant "Davey" in the system serif, shaded like a line engraving. Horizontal rules run across the
 // band; inside the letters they thicken on the side facing away from a light that drifts slowly, so the word looks cut
 // into the page. Colours come from the live theme. It runs only while on screen and holds one still frame under
 // reduced motion. Without WebGL the plain serif word stays.
@@ -64,7 +64,7 @@
 
   // The same serif stack the headline uses (the page's system serif; no font file is loaded)
   var family = getComputedStyle(document.querySelector('.hero h1') || document.body).fontFamily;
-  var WORD = 'Icelus';
+  var WORD = 'Davey';
 
   // The word is drawn once per size into two 2D canvases: sharp, and blurred for the shading.
   function bake() {

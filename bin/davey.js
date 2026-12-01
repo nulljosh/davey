@@ -1,17 +1,17 @@
 #!/usr/bin/env node
 // The command line. Same engine as the app, so a file drawn here opens there and back.
 //
-//   icelus draw [file]                 typed lines in, wireframe text out
-//   icelus text <project.json> [--markdown|--ascii]
-//   icelus lines <project.json>        a project back as typed lines
-//   icelus project [file]              typed lines in, a project file out
-//   icelus lint <project.json>         parts off the grid or on top of each other
-//   icelus critique <project.json>     a design review: overlaps, cut boxes, placeholder labels, missing states
-//   icelus handoff <project.json>      a Markdown build brief for a coding agent
-//   icelus react|swiftui <project.json> the layout as a React component or a SwiftUI view
-//   icelus deck <project.json>         every screen as a slide, one HTML file that prints to PDF
-//   icelus ansi <project.json>         the wireframe in its terminal colors
-//   icelus system [dir]                a design system file from a codebase's components and radius tokens
+//   davey draw [file]                 typed lines in, wireframe text out
+//   davey text <project.json> [--markdown|--ascii]
+//   davey lines <project.json>        a project back as typed lines
+//   davey project [file]              typed lines in, a project file out
+//   davey lint <project.json>         parts off the grid or on top of each other
+//   davey critique <project.json>     a design review: overlaps, cut boxes, placeholder labels, missing states
+//   davey handoff <project.json>      a Markdown build brief for a coding agent
+//   davey react|swiftui <project.json> the layout as a React component or a SwiftUI view
+//   davey deck <project.json>         every screen as a slide, one HTML file that prints to PDF
+//   davey ansi <project.json>         the wireframe in its terminal colors
+//   davey system [dir]                a design system file from a codebase's components and radius tokens
 //
 // No file, or "-", reads stdin.
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -30,7 +30,7 @@ import { toReact, toSwiftUI } from '../src/lib/code.js';
 import { toDeck } from '../src/lib/deck.js';
 import { colorMask, toAnsi } from '../src/lib/color.js';
 
-const USAGE = 'usage: icelus draw|text|lines|project|lint|critique|handoff|react|swiftui|deck|ansi|system [file] [--markdown|--ascii] | icelus check <file.md>...';
+const USAGE = 'usage: davey draw|text|lines|project|lint|critique|handoff|react|swiftui|deck|ansi|system [file] [--markdown|--ascii] | davey check <file.md>...';
 const SEE_THROUGH = new Set(['line', 'text', 'banner', 'paint', 'adjust']);
 
 const draw = ({ cols, rows, elements }) => trimText(gridToText(renderElements(elements, cols, rows)));
@@ -84,7 +84,7 @@ export function run([command, ...rest], read, list = sourceFiles) {
   const flags = new Set(rest.filter(a => a.startsWith('--')));
   const project = () => {
     const p = parseProject(read(file));
-    if (!p) throw new Error(`${file ?? 'stdin'} is not a Icelus project`);
+    if (!p) throw new Error(`${file ?? 'stdin'} is not a Davey project`);
     return p;
   };
   const sketch = () => ({ cols: DEFAULT_COLS, rows: DEFAULT_ROWS, elements: parseSketch(read(file), 0) });
@@ -105,7 +105,7 @@ export function run([command, ...rest], read, list = sourceFiles) {
     }
     case 'handoff': {
       const p = project();
-      return { out: handoff(p.elements, p.cols, p.rows, file ? basename(file).replace(/\.[^.]+$/, '') : 'Icelus project') };
+      return { out: handoff(p.elements, p.cols, p.rows, file ? basename(file).replace(/\.[^.]+$/, '') : 'Davey project') };
     }
     case 'react':
     case 'swiftui': {
@@ -119,7 +119,7 @@ export function run([command, ...rest], read, list = sourceFiles) {
     }
     case 'deck': {
       const p = project();
-      return { out: toDeck(p.elements, p.cols, p.rows, file ? basename(file).replace(/\.[^.]+$/, '') : 'Icelus deck') };
+      return { out: toDeck(p.elements, p.cols, p.rows, file ? basename(file).replace(/\.[^.]+$/, '') : 'Davey deck') };
     }
     case 'system': {
       const dir = file ?? '.';

@@ -1,10 +1,10 @@
-# Contributing to icelus
+# Contributing to davey
 
 ## Setup
 
 ```
-git clone https://github.com/nulljosh/icelus.git
-cd icelus
+git clone https://github.com/nulljosh/davey.git
+cd davey
 npm install
 ```
 
