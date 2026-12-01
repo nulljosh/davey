@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Capture a page, a port of the web dialog: icelus.jaybulb.com/api/capture reads the page (capture.js) and
+/// Capture a page, a port of the web dialog: davey.jaybulb.com/api/capture reads the page (capture.js) and
 /// its typed lines land in the Type it sheet, to check before drawing.
 struct CaptureSheet: View {
     let onCaptured: (String) -> Void
@@ -33,7 +33,7 @@ struct CaptureSheet: View {
     }
 
     private func capture() {
-        guard let endpoint = URL(string: "https://icelus.jaybulb.com/api/capture"),
+        guard let endpoint = URL(string: "https://davey.jaybulb.com/api/capture"),
               let body = try? JSONSerialization.data(withJSONObject: ["url": address]) else { return }
         var request = URLRequest(url: endpoint, timeoutInterval: 15)
         request.httpMethod = "POST"

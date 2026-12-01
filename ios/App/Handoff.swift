@@ -25,7 +25,7 @@ func handoff(_ elements: [Element], cols: Int, rows: Int, name: String = "Davey 
                "The parts list gives each part's kind and where it sits on the character grid (column, row, width by height). " +
                "Arrows in the Flow section are navigation; the part in parentheses is what you press. States are how a part looks pressed, disabled or in error. " +
                "Notes are open requests from the designer; do them. Use the project file at the end with the Davey MCP server " +
-               "(https://icelus.jaybulb.com/mcp) if you need to change the design.", ""]
+               "(https://davey.jaybulb.com/mcp) if you need to change the design.", ""]
     let flow = flowLines(shown)
     if !flow.isEmpty { out += ["## Flow", ""] + flow + [""] }
     for g in groups {

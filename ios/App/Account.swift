@@ -7,7 +7,7 @@ import Security
 
 let accountAPI = URL(string: "https://api.jaybulb.com")!
 /// Where confirm and reset links send people: the web app, which finishes the step. Then they sign in here.
-let accountReturn = "https://icelus.jaybulb.com/app/"
+let accountReturn = "https://davey.jaybulb.com/app/"
 let nameMax = 40
 
 struct AccountUser: Equatable { let id: String; let email: String; var name: String }
@@ -91,7 +91,7 @@ struct AccountClient {
         var req = URLRequest(url: url, timeoutInterval: 15)
         req.httpMethod = method
         req.setValue("application/json", forHTTPHeaderField: "content-type")
-        req.setValue("https://icelus.jaybulb.com", forHTTPHeaderField: "Origin") // names the app in confirm and reset mail
+        req.setValue("https://davey.jaybulb.com", forHTTPHeaderField: "Origin") // names the app in confirm and reset mail
         if let token { req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
         if let body { req.httpBody = try? JSONSerialization.data(withJSONObject: body) }
         guard let (data, res) = try? await URLSession.shared.data(for: req), let http = res as? HTTPURLResponse else {

@@ -7,7 +7,7 @@ description: Design a UI screen in Davey, a design tool whose screens are text u
 
 Davey is a design tool for screens. In the app a person describes a screen in a chat (Describe it) or
 edits it on a real canvas; underneath, every screen is text in box-drawing characters, so it goes anywhere
-words go and stays editable at https://icelus.jaybulb.com.
+words go and stays editable at https://davey.jaybulb.com.
 
 Agents do not call `/api/describe`: that route is for the app only and answers other callers with 403. Write
 the screen yourself in the typed syntax below and use `sketch_to_wireframe` to draw it and `edit_project`
@@ -15,7 +15,7 @@ to change it.
 
 ## Connect
 
-Add the MCP server at `https://icelus.jaybulb.com/mcp`. It has tools for every step below, resources
+Add the MCP server at `https://davey.jaybulb.com/mcp`. It has tools for every step below, resources
 to read first (`icelus://syntax`, `icelus://parts`, `icelus://examples/sign-in` and three more) and
 prompts for the three jobs: `sketch_screen`, `review_project` and `build_from_design`. Worked examples,
 typed and drawn, are in `docs/EXAMPLES.md`.
@@ -39,8 +39,8 @@ Write it in the typed syntax, one line per row. Two or more spaces put parts sid
 
 Turn it into a wireframe with whichever is to hand:
 
-- MCP: add `https://icelus.jaybulb.com/mcp` and call `sketch_to_wireframe` with `{ "source": "..." }`.
-- HTTP: `curl -sX POST https://icelus.jaybulb.com/api/parse -H 'content-type: application/json' -d '{"source":"[OK]"}'`
+- MCP: add `https://davey.jaybulb.com/mcp` and call `sketch_to_wireframe` with `{ "source": "..." }`.
+- HTTP: `curl -sX POST https://davey.jaybulb.com/api/parse -H 'content-type: application/json' -d '{"source":"[OK]"}'`
 - Repo checkout: `printf '[OK]' | node bin/davey.js draw`
 
 Each returns the wireframe `text` and, for the API, a `project` file. Paste `text` in a fenced code block.

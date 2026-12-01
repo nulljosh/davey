@@ -5,7 +5,7 @@ app a week. Best timing is v5, when the typed syntax and `npx davey` give it a r
 
 Title: Show HN: Davey – a design tool whose screens are plain text, with an MCP server
 
-URL: https://icelus.jaybulb.com
+URL: https://davey.jaybulb.com
 
 Body: I wanted screens that live in pull requests and READMEs instead of image attachments. Davey is
 a design tool (describe a screen and it draws, or edit on a real canvas) where underneath every part (button, table, modal) is a small template of box-drawing characters you can

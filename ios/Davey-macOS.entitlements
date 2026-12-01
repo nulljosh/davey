@@ -8,7 +8,7 @@
 	     com.apple.application-identifier, and automatic signing adds that itself. -->
 	<key>com.apple.security.app-sandbox</key>
 	<true/>
-	<!-- Capture a page sends the address you type to icelus.jaybulb.com/api/capture. -->
+	<!-- Capture a page sends the address you type to davey.jaybulb.com/api/capture. -->
 	<key>com.apple.security.network.client</key>
 	<true/>
 </dict>

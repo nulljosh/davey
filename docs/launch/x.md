@@ -1,7 +1,7 @@
 # X thread
 
 1. Davey 37 is out. Describe a screen in a sentence and it draws. Edit it on a real canvas like a design
-   tool; underneath it is text, so it pastes into a PR, an issue or a chat. Free on the web: icelus.jaybulb.com
+   tool; underneath it is text, so it pastes into a PR, an issue or a chat. Free on the web: davey.jaybulb.com
 
 2. Every part is its own object. Drag it, resize it, duplicate it, stack it, paint over it. Copy as text,
    Markdown or plain ASCII, or share an image. [attach landing/ad.mp4]

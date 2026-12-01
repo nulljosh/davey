@@ -16,7 +16,7 @@ Topics: Design Tools, Developer Tools, Artificial Intelligence
 
 Pricing: Free on the web. $0.99 once on the App Store, no subscription.
 
-Links: https://icelus.jaybulb.com · https://apps.apple.com/app/id6794988951
+Links: https://davey.jaybulb.com · https://apps.apple.com/app/id6794988951
 
 Gallery: `gallery/01-landing.png`, `02-app.png`, `03-app-dark.png` (1270x760 at 2x). Video: `landing/ad.mp4`
 (30 s), upload to YouTube unlisted for the PH video field.

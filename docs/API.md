@@ -37,8 +37,8 @@ public page, and `/api/describe` calls Workers AI (the one route that is not ope
 The route behind the Describe chat in the app (v37). `message` is up to 2,000 characters; `current` is the
 typed lines of the screen to change (up to 4,000); `history` is the last six `{ role, content }` turns.
 Workers AI writes the answer in the typed syntax below, `cleanReply` strips fences and prose, and the same
-parser behind `/api/parse` turns it into `project`. It answers only the app's own origin (icelus.jaybulb.com,
-the old wiretext.jaybulb.com and localhost); anything else gets `403`. That is a courtesy check, not a lock,
+parser behind `/api/parse` turns it into `project`. It answers only the app's own origin (davey.jaybulb.com,
+the old icelus.jaybulb.com and wiretext.jaybulb.com and localhost); anything else gets `403`. That is a courtesy check, not a lock,
 since a script can send any `Origin`; the free daily Workers AI quota is the real ceiling on cost. Errors:
 `400` empty message, `422` when the model is busy or draws nothing, `503` when the `AI` binding is missing
 (for example under `npm run dev`). It is not an MCP tool: agents already write the typed syntax themselves with
@@ -50,7 +50,7 @@ off the grid is clipped, not an error; bad input (unknown `componentId`, a non-i
 `col`, text over 200,000 characters) is a `400` naming the problem.
 
 ```bash
-curl -sX POST https://icelus.jaybulb.com/api/place \
+curl -sX POST https://davey.jaybulb.com/api/place \
   -H 'content-type: application/json' \
   -d '{"componentId":"button","col":2,"row":1,"cols":12,"rows":3}'
 ```
@@ -63,7 +63,7 @@ transport is ported from `sidewise/src/mcp.js`. Tools: `list_components`,
 elements for a developer) and `text_to_project` (any pasted text wireframe made editable).
 
 ```bash
-curl -sX POST https://icelus.jaybulb.com/mcp \
+curl -sX POST https://davey.jaybulb.com/mcp \
   -H 'content-type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
@@ -77,7 +77,7 @@ clean), `review_project {project}` (critique and fix) and `build_from_design {pr
 brief, the code, then the build). Unknown names and missing arguments come back as JSON-RPC errors.
 
 ```bash
-curl -sX POST https://icelus.jaybulb.com/mcp -H 'content-type: application/json' \
+curl -sX POST https://davey.jaybulb.com/mcp -H 'content-type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"prompts/get","params":{"name":"sketch_screen","arguments":{"description":"a checkout"}}}'
 ```
 

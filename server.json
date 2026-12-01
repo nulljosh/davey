@@ -3,11 +3,11 @@
   "name": "com.jaybulb.icelus/icelus",
   "description": "Sketch UI screens as plain-text wireframes: typed lines in, box-drawing text out.",
   "version": "55.5.0",
-  "websiteUrl": "https://icelus.jaybulb.com",
+  "websiteUrl": "https://davey.jaybulb.com",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://icelus.jaybulb.com/mcp"
+      "url": "https://davey.jaybulb.com/mcp"
     }
   ]
 }

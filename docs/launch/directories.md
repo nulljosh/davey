@@ -11,7 +11,7 @@ an API, an MCP server, Shortcuts actions and a GitHub Action.
 
 Category: Design tools, AI design, wireframing
 
-Links: https://icelus.jaybulb.com · https://apps.apple.com/app/id6794988951
+Links: https://davey.jaybulb.com · https://apps.apple.com/app/id6794988951
 
 Where: AlternativeTo (as an alternative to ASCIIFlow, Monodraw, Balsamiq), Uneed, SaaSHub, Indie Hackers
 products, There's An AI For That (for the MCP and API), and MCP server lists (mcp.so, Smithery, Glama).

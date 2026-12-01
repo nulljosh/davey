@@ -22,7 +22,7 @@ export function handoff(elements, cols, rows, name = 'Davey project') {
     'The parts list gives each part\'s kind and where it sits on the character grid (column, row, width by height). ' +
     'Arrows in the Flow section are navigation; the part in parentheses is what you press. States are how a part looks pressed, disabled or in error. ' +
     'Notes are open requests from the designer; do them. Use the project file at the end with the Davey MCP server ' +
-    '(https://icelus.jaybulb.com/mcp) if you need to change the design.', ''];
+    '(https://davey.jaybulb.com/mcp) if you need to change the design.', ''];
   const flow = flowLines(shown);
   if (flow.length) out.push('## Flow', '', ...flow, '');
   for (const g of groups) {

@@ -4,7 +4,7 @@ How Davey makes money. The company plan is `REVENUE.md` in the Code root; the le
 
 ## Price and rail
 
-$0.99 upfront on the App Store (ASC 6794988951), iPhone, iPad and Mac. Apple keeps 15%, so each sale pays about $0.84. Free on the web at icelus.jaybulb.com, where the landing page runs the real app.
+$0.99 upfront on the App Store (ASC 6794988951), iPhone, iPad and Mac. Apple keeps 15%, so each sale pays about $0.84. Free on the web at davey.jaybulb.com, where the landing page runs the real app.
 
 ## What is actually sold
 

@@ -15,7 +15,7 @@ It started as a web toy and grew into a native app for iPhone, iPad and Mac, plu
 tool, all reading the same small JSON file. There's also an API and an MCP server so agents can draw screens.
 
 Built with React, SwiftUI and Cloudflare Pages Functions. I'd love feedback on which parts are missing and
-whether the export formats fit how you work. https://icelus.jaybulb.com
+whether the export formats fit how you work. https://davey.jaybulb.com
 
 ## r/webdev (2026-10-26; frame as a tool you built, check the weekly showoff rule first)
 
@@ -28,4 +28,4 @@ whole and turns loose text into parts, and drawing them again gives back the exa
 it against every template). The same check runs as a GitHub Action that fails a build when a box in your docs
 stops closing. The canvas draws only the cells in view, so a 500 by 500 grid still hovers at 60 fps. It runs in
 27 languages and works fully from the keyboard. Curious how other people sketch layouts in issues.
-https://icelus.jaybulb.com
+https://davey.jaybulb.com
