@@ -49,6 +49,6 @@ describe('capture for agents', async () => {
   it('is an API tool that returns lines, text and a project', async () => {
     const out = await callTool('html_to_wireframe', { html: '<h1>Hi</h1><button>Go</button>' });
     expect(out.source).toBe('# Hi\n[Go]');
-    expect(out.project.elements.length).toBeGreaterThan(0);
+    expect(out.project.elements.map(e => e.presetId)).toEqual(['banner', 'button']);
   });
 });

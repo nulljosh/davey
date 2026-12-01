@@ -15,7 +15,8 @@ describe('agent kit', () => {
     expect(exampleProject('nope')).toBeNull();
   });
   it('reads every listed resource, and nothing else', () => {
-    for (const r of RESOURCES) expect(readResource(r.uri), r.uri).toBeTruthy();
+    for (const r of RESOURCES.filter(r => r.uri.includes('/examples/'))) expect(exampleText(JSON.parse(readResource(r.uri))), r.uri).toBe(exampleText(exampleProject(r.uri.split('/').pop())));
+    expect(RESOURCES.map(r => typeof readResource(r.uri))).toEqual(RESOURCES.map(() => 'string'));
     expect(JSON.parse(readResource('icelus://parts')).length).toBeGreaterThan(30);
     expect(readResource('icelus://syntax')).toContain('[Sign in] is a button');
     for (const bad of ['icelus://examples/../parts', 'file:///etc/passwd', '', null, 42]) expect(readResource(bad)).toBeNull();
@@ -25,8 +26,8 @@ describe('agent kit', () => {
     expect(getPrompt('sketch_screen', { description: 'a checkout' }).messages[0].content.text).toContain('a checkout');
     expect(getPrompt('build_from_design', { project: '{}', stack: 'swiftui' }).messages[0].content.text).toContain('format swiftui');
     expect(getPrompt('build_from_design', { project: '{}', stack: 'cobol' }).messages[0].content.text).toContain('format react');
-    expect(getPrompt('review_project', {}).error).toBeTruthy();
-    expect(getPrompt('sketch_screen', { description: 7 }).error).toBeTruthy();
+    expect(getPrompt('review_project', {})).toEqual({ error: 'project is required' });
+    expect(getPrompt('sketch_screen', { description: 7 })).toEqual({ error: 'description is required' });
     expect(getPrompt('sketch_screen', { description: 'x'.repeat(50_000) }).messages[0].content.text.length).toBeLessThan(21_000);
     expect(getPrompt('nope', {})).toBeNull();
   });

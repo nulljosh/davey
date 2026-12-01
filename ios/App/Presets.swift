@@ -39,13 +39,13 @@ let presets: [Preset] = [
         "└──────┴──────┴──────┘",
     ]),
     Preset(id: "modal", label: "Modal", category: "Overlay", template: [
-        "┌────────────[×]──────┐",
-        "│ Modal Title         │",
-        "│                     │",
-        "│ Content goes here   │",
-        "│                     │",
+        "┌───────────────────[×]──────┐",
+        "│ Modal Title                │",
+        "│                            │",
+        "│ Content goes here          │",
+        "│                            │",
         "│         [ Cancel ]  [ OK ] │",
-        "└─────────────────────┘",
+        "└────────────────────────────┘",
     ]),
     Preset(id: "browser", label: "Browser", category: "Layout", template: [
         "┌─────────────────────────────┐",
@@ -74,7 +74,7 @@ let presets: [Preset] = [
     Preset(id: "tabs", label: "Tabs", category: "Layout", template: [
         "┌──────┐  ────────  ────────",
         "│ Tab1 │   Tab 2     Tab 3  ",
-        "├──────┴──────────────────┐",
+        "├──────┴───────────────────┐",
         "│ Content                  │",
         "└──────────────────────────┘",
     ]),

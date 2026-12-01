@@ -55,6 +55,7 @@ describe('symbol properties', () => {
     expect(out.project.elements[1].own).toEqual(['text']);
     expect(out.project.elements[0].template.join('')).not.toContain('Solo');
     expect(out.project.elements[2].template).toEqual(card.template);
-    expect(() => callTool('edit_project', { project, ops: [{ op: 'swap', index: 0, with: 0 }] })).not.toThrow();
+    const noIds = els => els.map(({ id, ...e }) => e);
+    expect(noIds(callTool('edit_project', { project, ops: [{ op: 'swap', index: 0, with: 0 }] }).project.elements)).toEqual(noIds(project.elements)); // a swap with itself changes nothing
   });
 });

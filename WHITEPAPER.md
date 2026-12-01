@@ -1,6 +1,6 @@
 # Davey Technical Whitepaper
 
-**v55.5.0** | November 2026
+**v55.6.0** | December 2026
 
 Davey is a design tool for screens, for people and agents. You describe a screen in a sentence and it
 draws, or you stamp parts yourself, then edit it like a design tool: real controls on artboards, a brush,

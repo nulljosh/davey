@@ -87,7 +87,7 @@ export async function onRequest({ request, env }) {
     if (!messages) return json({ error: 'Say what the screen is for.' }, 400);
     let reply;
     try {
-      reply = await env.AI.run(MODEL, { messages, max_tokens: 700, temperature: 0.4 });
+      reply = await env.AI.run(MODEL, { messages, max_tokens: 700, temperature: 0.2 });
     } catch (err) {
       return json({ error: /limit|quota|capacity/i.test(String(err)) ? 'Describe it is busy. Try again in a minute.' : 'The model did not answer. Try again.' }, 422);
     }

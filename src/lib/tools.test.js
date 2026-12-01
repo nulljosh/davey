@@ -4,6 +4,7 @@
 import { describe, it, expect } from 'vitest';
 import { callTool, ToolError, MAX_TEXT } from './tools.js';
 import { DEFAULT_COLS, DEFAULT_ROWS } from './engine.js';
+import { PRESETS, PACKS } from './presets.js';
 
 const bad = (name, args) => expect(() => callTool(name, args)).toThrow(ToolError);
 
@@ -11,7 +12,7 @@ describe('list_components', () => {
   it('returns every preset with its categories', () => {
     const r = callTool('list_components', {});
     expect(r.count).toBe(r.components.length);
-    expect(r.components.length).toBeGreaterThan(0);
+    expect(r.count).toBe(PRESETS.length + PACKS.length); // the parts and the four packs of four
     expect(r.categories).toContain(r.components[0].category);
   });
 
@@ -90,8 +91,9 @@ describe('dispatch', () => {
   });
 
   it('survives null/garbage arguments', () => {
-    expect(callTool('list_components', null).count).toBeGreaterThan(0);
-    expect(callTool('list_components', 'nonsense').count).toBeGreaterThan(0);
+    const all = callTool('list_components', {});
+    expect(callTool('list_components', null)).toEqual(all);
+    expect(callTool('list_components', 'nonsense')).toEqual(all);
   });
 });
 
@@ -228,7 +230,7 @@ describe('huge input', () => {
     const empty = { blockprint: 1, cols: 500, rows: 500, elements: [] };
     expect(callTool('edit_project', { project: empty, ops: [{ op: 'fill', wand: { col: 9, row: 9 }, char: '░' }] }).project.elements[0].width).toBe(500);
     const { project } = callTool('sketch_to_wireframe', { source: 'hello' });
-    expect(() => callTool('edit_project', { project, ops: [{ op: 'text', index: 0, text: '\n'.repeat(199_999) }] })).not.toThrow();
+    expect(callTool('edit_project', { project, ops: [{ op: 'text', index: 0, text: '\n'.repeat(199_999) }] }).project.elements[0]).toMatchObject({ height: 200_000, width: 1 });
     const flow = Array.from({ length: 20_000 }, (_, i) => `n${i} -> n${i + 1}`).join('\n').slice(0, 199_000);
     expect(callTool('sketch_to_wireframe', { source: flow }).project.elements.length).toBeLessThan(500);
   });

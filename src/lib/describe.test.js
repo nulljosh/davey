@@ -26,6 +26,13 @@ describe('describe it', () => {
   });
 });
 
+describe('cleanReply drops asides', () => {
+  it('keeps the screen and drops Note lines the model adds', () => {
+    expect(cleanReply('# Settings\n[x] Notifications\n[Sign out]\n---\nNote: Changes will be saved automatically')).toBe('# Settings\n[x] Notifications\n[Sign out]\n---');
+    expect(cleanReply('# Notes\n"Notes: anything"\nNotebook')).toBe('# Notes\n"Notes: anything"\nNotebook'); // a quoted field and a word are kept
+  });
+});
+
 describe('describe into a selection', () => {
   it('the area is the box around the picked cells', () => {
     expect(cellArea([[5, 3], [9, 3], [7, 6]])).toEqual({ col: 5, row: 3, width: 5, height: 4 });
@@ -47,8 +54,8 @@ describe('describe into a selection, server side', () => {
     const sys = describeMessages('two buttons', { area: { width: 23, height: 6 } })[0].content;
     expect(sys).toMatch(/only what the person asked for/);
     expect(sys).toMatch(/23 columns and 6 rows/);
-    expect(sys).not.toMatch(/every form an error/);
-    expect(describeMessages('two buttons', { area: { width: 'x', height: 6 } })[0].content).toMatch(/every form an error/); // bad area, normal rules
+    expect(sys).not.toMatch(/draw exactly those parts in their order/);
+    expect(describeMessages('two buttons', { area: { width: 'x', height: 6 } })[0].content).toMatch(/draw exactly those parts in their order/); // bad area, normal rules
   });
 });
 

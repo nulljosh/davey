@@ -83,7 +83,7 @@ describe('variations', async () => {
     const kept = keepVariation(elements, ids[1]);
     expect(kept.filter(e => e.presetId === 'screen').map(e => e.id)).toEqual([ids[1]]);
     expect(kept.find(e => e.id === ids[1]).take).toBeUndefined();
-    expect(kept.find(e => e.id === 'o')).toBeDefined();
+    expect(kept.find(e => e.id === 'o')).toEqual(outside); // a part outside the screen is left exactly as it was
     expect(kept.length).toBe(1 + 3 + 1);
   });
   it('the tag rides in the project file', () => {

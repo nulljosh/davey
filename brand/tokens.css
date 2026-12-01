@@ -60,13 +60,13 @@
   --accent-muted: rgba(29, 78, 216, 0.12);
   --ring: 0 0 0 4px rgba(29, 78, 216, 0.30);
 
-  /* The landing's night field and the Davey plate (landing/landing.css copies these, since landing/ ships alone):
-     the navy of Boxy's face as the ground, a deeper night in dark, and pale blue ink for type and engraved lines. */
+  /* The landing's navy band (landing/landing.css copies these, since landing/ ships alone): the navy of Boxy's
+     face, a deeper night in dark, pale blue ink for type on it. Display type tracks to --display. */
+  --display:     -0.035em;
   --field:       #0B1F5C;
   --field-deep:  #061133;
   --on-field:    #F2F5FF;
   --on-field-2:  #A9C4F7;
-  --engraving:   #E4ECFF;
 }
 
 /* Dark is true black, grouped surfaces #1c1c1e. */

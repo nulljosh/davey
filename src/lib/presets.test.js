@@ -2,8 +2,9 @@ import { describe, it, expect } from 'vitest';
 import { PRESETS, CATEGORIES, getPreset } from './presets.js';
 
 describe('PRESETS', () => {
-  it('has at least one preset', () => {
-    expect(PRESETS.length).toBeGreaterThan(0);
+  it('has the 39 parts, each id once', () => {
+    expect(PRESETS).toHaveLength(39);
+    expect(new Set(PRESETS.map(p => p.id)).size).toBe(39);
   });
 
   it('each preset has required fields', () => {
@@ -12,7 +13,6 @@ describe('PRESETS', () => {
       expect(typeof p.label).toBe('string');
       expect(typeof p.category).toBe('string');
       expect(Array.isArray(p.template)).toBe(true);
-      expect(p.template.length).toBeGreaterThan(0);
       expect(typeof p.width).toBe('number');
       expect(typeof p.height).toBe('number');
     });
@@ -20,7 +20,8 @@ describe('PRESETS', () => {
 
   it('width/height match template dimensions', () => {
     PRESETS.forEach(p => {
-      expect(p.height).toBe(p.template.length);
+      expect(p.height, p.id).toBe(p.template.length);
+      expect(p.width, p.id).toBe(Math.max(...p.template.map(l => [...l].length))); // modal, tabs and browser drifted once
     });
   });
 });
@@ -35,8 +36,7 @@ describe('CATEGORIES', () => {
 describe('getPreset', () => {
   it('returns preset by id', () => {
     const p = getPreset('button');
-    expect(p).not.toBeNull();
-    expect(p.id).toBe('button');
+    expect(p).toMatchObject({ id: 'button', label: 'Button', category: 'Input', template: ['[ OK ]'], width: 6, height: 1 });
   });
 
   it('returns null for unknown id', () => {

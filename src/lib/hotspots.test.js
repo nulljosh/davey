@@ -59,7 +59,7 @@ describe('hotspots', () => {
   it('a heavy project stays quick', () => {
     const many = [login, home, ...Array.from({ length: 2000 }, (_, i) => ({ ...createElement(getPreset('button'), 2 + (i % 20), 1 + (i % 10)), opens: home.id }))];
     const t = performance.now();
-    expect(flowLines(many).length).toBeGreaterThan(0);
+    expect(flowLines(many)).toEqual(flowLines([login, home, many[2]])); // 2000 same-word links are one line
     expect(performance.now() - t).toBeLessThan(500);
   });
 

@@ -72,7 +72,9 @@ describe('stampComponent', () => {
 
   it('clips when stamp goes out of bounds', () => {
     const g = createGrid(3, 3);
-    expect(() => stampComponent(g, ['ABCD'], 2, 0)).not.toThrow();
+    expect(stampComponent(g, ['ABCD'], 2, 0)).toEqual([[' ', ' ', 'A'], [' ', ' ', ' '], [' ', ' ', ' ']]);
+    expect(stampComponent(g, ['AB', 'CD'], -1, 2)).toEqual([[' ', ' ', ' '], [' ', ' ', ' '], ['B', ' ', ' ']]);
+    expect(g).toEqual(createGrid(3, 3)); // pure: the grid passed in is untouched
   });
 });
 

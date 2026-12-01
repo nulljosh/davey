@@ -20,7 +20,7 @@ describe('the real look', () => {
     for (const p of PRESETS) {
       const r = realPart(part(p.id));
       if (kept.has(p.id)) expect(r, p.id).toBeNull();
-      else expect(r, p.id).not.toBeNull();
+      else expect(typeof r?.kind, p.id).toBe('string');
     }
   });
   it('turns boxed parts into containers with their words, without the lines', () => {
@@ -33,7 +33,7 @@ describe('the real look', () => {
   });
   it('reads toggles, sliders, segments and tags', () => {
     expect(realPart(part('toggle')).kind).toBe('toggle');
-    expect(realPart(part('slider')).value).toBeGreaterThan(0);
+    expect(realPart(part('slider')).value).toBeCloseTo(3 / 7); // the knob sits 3 of 7 cells along
     expect(realPart(part('segmented')).items.length).toBeGreaterThan(1);
     expect(realPart(part('tags')).items).toContain('Design');
   });

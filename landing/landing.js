@@ -1,4 +1,4 @@
-// Landing behaviour: the hero's scroll offset (--sy) for the parallax, and fade-up on scroll. Nothing here is needed to read the page.
+// Landing behaviour: fade-up on scroll (hero.js runs the hero). Nothing here is needed to read the page.
 (function () {
   document.documentElement.classList.add('js');
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,13 +12,5 @@
       }, { rootMargin: '0px 0px -8% 0px' });
       items.forEach(function (el) { io.observe(el); });
     }
-    var hero = document.getElementById('hero');
-    if (!hero || still) return;
-    var tick = false;
-    window.addEventListener('scroll', function () {
-      if (tick) return;
-      tick = true;
-      requestAnimationFrame(function () { hero.style.setProperty('--sy', Math.min(window.scrollY || 0, 1000)); tick = false; });
-    }, { passive: true });
   });
 })();

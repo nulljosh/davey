@@ -10,8 +10,9 @@ const MAX_CURRENT = 4000;
 
 const SYSTEM = `You design app screens for Davey. Reply with the screen only, written in this syntax, no prose and no code fences.
 ${SYNTAX_HELP}
-Write every field as its label in double quotes, like "Email", never as underscores. Start with one "# Title" line naming the screen. Use real words, never "Label" or "Click here". A setting is a checkbox with its name, like [x] Notifications, never a field. Give every form an error
-line (like "That password is wrong.") and every list an empty state line. Keep it to one screen of about 6 to 14 lines.`;
+Write every field as its label in double quotes, like "Email", never as underscores. Start with one "# Title" line naming the screen. Use real words, never "Label" or "Click here". A setting is a checkbox with its name, like [x] Notifications, never a field. When the person names the parts,
+draw exactly those parts in their order and nothing else: no extra field, button, link, text, error line, empty state,
+tree, flow or arrow. Only when they name just the kind of screen, draw what that screen needs, at most 8 lines.`;
 
 // Into a picked area: the same syntax, but only what was asked, sized to the area (the # title is dropped on place).
 const AREA_SYSTEM = a => `You design one part of an app screen for Davey. Reply in this syntax only, no prose and no code fences.
@@ -40,7 +41,8 @@ export function cleanReply(text) {
   const title = lines.findIndex(l => /^#\s+\S/.test(l));
   // No title means the model answered in prose (or was talked out of its rules), not with a screen.
   if (title < 0) return '';
-  lines = lines.slice(title);
+  // A model aside ("Note: changes save automatically") is chatter, not a part of the screen.
+  lines = lines.slice(title).filter(l => !/^\s*(note|notes|tip|nb)\s*:/i.test(l));
   while (lines.length && !lines.at(-1).trim()) lines.pop();
   // A field written as "Name: ____" becomes the field it means.
   return lines.slice(0, 60).map(l => l.slice(0, 200).replace(/^\s*([^"\[\]:]{1,40}?):?\s*_{3,}\s*$/, '"$1"')).join('\n').trim();

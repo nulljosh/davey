@@ -1,6 +1,6 @@
 # Davey brand kit and design system
 
-**v38.0.0.** The mark is a box of glyphs: a corner, a half block, a full block and a corner, in a rounded box. It says what Davey makes and stays the same from version to version.
+**v55.6.0.** The mark is a box of glyphs: a corner, a half block, a full block and a corner, in a rounded box. It says what Davey makes and stays the same from version to version.
 
 `sheet.html` shows the whole kit on one page, light and dark. Screenshot it after any brand change.
 
@@ -60,7 +60,9 @@ outside the icon tile.
 ## Type
 The system font: SF Pro on Apple devices, `-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue",
 Helvetica, Arial, sans-serif` on the web. Never a custom face (Block Sans was retired in v3). Scale 34/40 bold,
-22/28 semibold, 17/24, 15/20, 13/16, line heights in steps of 4, large type tightened to -0.022em. Grid
+22/28 semibold, 17/24, 15/20, 13/16, line heights in steps of 4, large type tightened to -0.022em.
+Display, for the landing and the share image only: SF Pro bold from 44 to 128, line height 0.95 to 1.02,
+tracked to -0.035em (`--display` in `tokens.css`), with 12/16 small caps labels tracked +0.08em above it. Grid
 previews in the palette and inspector are the one exception, 11/16 monospace. Monospace (`ui-monospace`, SF Mono, Menlo)
 appears only inside the character grid and its previews, because the grid is the product.
 
@@ -79,7 +81,7 @@ is a switch in Settings, and a pasted or exported sketch is always text. A new p
 characters (below) and its real twin in `src/lib/real.js` and `ios/App/Real.swift`.
 
 ## The parts
-The 38 parts are drawn with single-line box characters (`┌─┐│└┘`) so they paste cleanly into any
+The 39 parts are drawn with single-line box characters (`┌─┐│└┘`) so they paste cleanly into any
 monospace font. Plain ASCII export maps them to `+ - |`. A new part keeps that look: one line weight,
 square corners, text padded by one space inside its frame.
 
@@ -87,5 +89,12 @@ square corners, text padded by one space inside its frame.
 Short sentences, plain words, one person at a time. Say what it does, then stop. No em dashes, no emojis,
 no "seamlessly". The line: Describe a screen. Edit it like a design tool. It is text underneath, so it pastes anywhere. The older line, "Sketch a screen in plain text", is retired as the pitch; it still describes the text look.
 
-## The landing and the Icelus plate
-The landing follows the Themis page, after the Hermes Agent site: one night-blue field (`--field`, `--field-deep` in dark), a giant headline in the system serif (`ui-serif`, New York on Apple devices, no bundled face), and one engraving. The engraving is Icelus, the winged dream god the app was first named for, cut from Bernard Picart's *The House of Sleep* (1733, Rijksmuseum, CC0) and printed as a blue plate: navy lines on pale paper, trimmed to the arch of his niche, with slow engraved rays behind. It is credited under the image. Never a stock photo, and never a screenshot in its place.
+## The landing
+The landing is in the house layout Davey shares with Plank and Keyrate, on Davey's own tokens: a sticky nav with
+the name in the middle, a display headline, capsule buttons in the accent, and a navy band (`--field`, `--field-deep`
+in dark) for the section that sells. The hero is one scene in Davey's own objects: an artboard tilted on the desk
+types a description into its Describe bar and draws the screen part by part from real engine frames
+(`landing/hero-demo.js`, from `scripts/hero-demo.mjs`), while parts and typed lines drift around it as keycaps.
+The real app runs right under the hero (`/app/?demo`). Every other picture is the app itself: screenshots in
+`landing/shots/`, light and dark, from `tools/landing-shots.sh`, and screens drawn by the engine as text. Never a
+stock photo, an engraving or a mockup frame. The footer band engraves Davey's parts (`landing/footer-band.js`).

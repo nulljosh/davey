@@ -76,8 +76,8 @@ describe('variables and modes', () => {
     const sent = [], tool = editTools(() => ({ dispatch: a => sent.push(a) })).find(x => x.name === 'set_canvas');
     expect(await tool.execute({ mode: 'ascii', name: 'space', value: 2 })).toEqual({ ok: true });
     expect(sent).toEqual([{ type: 'CANVAS', mode: 'ascii' }, { type: 'CANVAS', name: 'space', value: 2 }]);
-    expect((await tool.execute({ mode: 'neon' })).error).toBeTruthy();
-    expect((await tool.execute({ name: 'space', value: 1.5 })).error).toBeTruthy();
+    expect(await tool.execute({ mode: 'neon' })).toEqual({ error: 'mode must be null or one of ascii, single, heavy, double, rounded' });
+    expect(await tool.execute({ name: 'space', value: 1.5 })).toEqual({ error: 'value must be 0 to 8 or null' });
     expect(sent).toHaveLength(2);
   });
 

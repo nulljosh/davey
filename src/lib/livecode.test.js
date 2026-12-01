@@ -8,12 +8,10 @@ import { callTool } from './tools.js';
 describe('live code parts', () => {
   const code = () => createElement(getPreset('livecode'), 2, 2);
   it('keeps its HTML, capped, and draws as a code part in the real look', () => {
-    const el = updateElement([code()], code().id, { html: '<b>hi</b>' })[0];
     const a = code(), [set] = updateElement([a], a.id, { html: '<b>hi</b>' });
     expect(set.html).toBe('<b>hi</b>');
     expect(realPart(set)).toEqual({ kind: 'livecode', html: '<b>hi</b>' });
     expect(updateElement([a], a.id, { html: 'x'.repeat(HTML_MAX + 5) })[0].html.length).toBe(HTML_MAX);
-    expect(el).toBeTruthy();
   });
   it('only a code part takes HTML, and a project file keeps it only there', () => {
     const card = createElement(getPreset('card'), 0, 0);
