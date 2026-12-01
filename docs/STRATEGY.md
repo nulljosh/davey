@@ -1,6 +1,6 @@
 # Davey strategy
 
-Written 2026-10-18, updated 2026-10-19 for v37. Direction changed on 2026-10-19: Davey is a real design tool (Figma and Photoshop, with real elements) that you can talk to, and the text underneath is what makes it agent-readable. Rivals in detail: [RESEARCH.md](RESEARCH.md). Money: [MONEY.md](../MONEY.md). Order of work: [roadmap.md](../roadmap.md).
+Written 2026-10-18, updated 2026-10-19 for v37. Direction changed on 2026-10-19: Davey is a real design tool (Figma and Photoshop, with real elements) that you can talk to, and the text underneath is what makes it agent-readable. Rivals in detail: [RESEARCH.md](RESEARCH.md). Money: [MONEY.md](MONEY.md). Order of work: [roadmap.md](../roadmap.md).
 
 ## Where it stands
 
@@ -134,5 +134,5 @@ Photoshop is layers, colour and brushes. On a character grid that means (the rea
 1. The v37 native batch to the store: new text from `docs/store/37.0.0.md`, retaken screenshots of the real look.
 2. v38 Masks, then the native Describe chat and bring-your-own Claude key.
 3. The 30 second ad (`landing/ad.mp4`) on the landing and as the App Store preview; retake it in the real look.
-4. Product Hunt at v10-plus when Joshua says go; the relaunch text is in `docs/launch/`.
+4. Product Hunt at v10-plus when Joshua says go; the relaunch text is in `launch/`.
 5. The Claude skill and MCP listings.

@@ -1,7 +1,10 @@
-1/ Davey is live. Sketch an interface out of plain characters. https://wiretext.jaybulb.com
+# X thread
 
-2/ A wireframe tool that draws interfaces in Unicode. Drop components on a character grid, build the layout, paste it anywhere text goes. $0.99 on the App Store, free on web.
+1. Davey 37 is out. Describe a screen in a sentence and it draws. Edit it on a real canvas like a design
+   tool; underneath it is text, so it pastes into a PR, an issue or a chat. Free on the web: davey.jaybulb.com
 
-3/ Native on Apple platforms, web build for everything else. On Product Hunt: producthunt.com/products/davey
+2. Every part is its own object. Drag it, resize it, duplicate it, stack it, paint over it. Copy as text,
+   Markdown or plain ASCII, or share an image. [attach landing/ad.mp4]
 
-Post: https://x.com/nulljosh1/status/2109405528170582424 (2026-10-11)
+3. The same project file opens on web, iPhone, iPad, Mac, Apple Watch and the terminal. And agents can draw
+   too, through an API and an MCP server. $0.99 on the App Store.

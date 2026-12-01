@@ -1,5 +1,5 @@
 // Hero scene, after Plank and Keyrate. The artboard under the title types what a screen is for into its Describe bar,
-// then draws the screen part by part from real engine steps (hero-demo.js, from scripts/hero-demo.mjs): each part
+// then draws the screen part by part from real engine steps (hero-demo.js, from tools/hero-demo.mjs): each part
 // lands on the rows it changed, which flash. Review sweeps the screen, then the strip below says it was copied as
 // text. The readout under the buttons says the same in one line. Loose parts drift at three depths. Every layer
 // eases toward the scroll position at its own speed and leans away from the pointer on desktop. Reduced motion gets

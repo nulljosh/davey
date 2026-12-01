@@ -1,6 +1,6 @@
 # Davey Privacy Policy
 
-*Last updated October 2026*
+*Last updated December 2026*
 
 Davey is a design tool for screens. It doesn't want your data, and it collects as little as it can.
 
@@ -21,4 +21,4 @@ No ads. No selling data. No tracking cookies.
 Davey isn't aimed at children under 13 and doesn't knowingly collect anything from them.
 
 ## Contact
-Questions: trommatic@icloud.com
+Questions: info@jaybulb.com

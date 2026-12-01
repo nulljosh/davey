@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Wireframes in the docs still close
         uses: ./
-        with: { files: "README.md docs/*.md WHITEPAPER.md" }
+        with: { files: "README.md docs/*.md" }
       - name: README file references aren't stale
         run: |
           python3 - <<'PY'

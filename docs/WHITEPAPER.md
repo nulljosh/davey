@@ -87,7 +87,7 @@ without touching the parts. `extent.js` takes min and max by loop so huge input 
 (`tools/code-check.mjs` compiles every part both ways). `deck.js` turns screens into slides: present full
 screen, save a PDF, or download one HTML deck. `handoff.js` writes the Markdown build brief for a coding
 agent. `agentkit.js` serves MCP resources (`icelus://syntax`, `icelus://parts`, worked examples from
-[docs/EXAMPLES.md](docs/EXAMPLES.md)) and three prompts: `sketch_screen`, `review_project`,
+[docs/EXAMPLES.md](EXAMPLES.md)) and three prompts: `sketch_screen`, `review_project`,
 `build_from_design`.
 
 ## Agents and sharing
@@ -96,7 +96,7 @@ agent. `agentkit.js` serves MCP resources (`icelus://syntax`, `icelus://parts`, 
 with no database: wireframe in, wireframe out, bodies capped at 256 KB. In the browser, WebMCP tools drive the
 live canvas through the same reducer as the mouse, so undo covers them. A share link carries the project in the
 URL hash, deflated, with inflation capped. The embed is a read-only page that writes the sketch with
-`textContent`, so any site may frame it. Details in [docs/API.md](docs/API.md).
+`textContent`, so any site may frame it. Details in [docs/API.md](API.md).
 
 ## Fast, readable, everywhere
 

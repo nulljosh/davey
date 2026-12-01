@@ -1,15 +1,17 @@
+# Directories (submit once each, by hand)
+
 Name: Davey
 
-One-liner: Sketch an interface out of plain characters.
+One-liner: Describe a screen and it draws. A design tool with text underneath.
 
-Description: A wireframe tool that draws interfaces in Unicode instead of images. Pick a component, stamp it on a monospace grid, copy the result as text that pastes into a commit message, an issue, or a chat. $0.99 on the App Store, free on web.
+Description: Davey is a design tool for screens. Describe one in a sentence and it draws, then edit it on a
+real canvas with a brush, selections, gradients, color and layers. Every screen is text underneath, so it pastes
+into a pull request, README or chat and stays editable. Lay out whole flows, or paste any text wireframe back in. Web, iPhone, iPad, Mac, Apple Watch and the terminal, in 27 languages, with
+an API, an MCP server, Shortcuts actions and a GitHub Action.
 
-Category: Design Tools / Developer Tools
+Category: Design tools, AI design, wireframing
 
-Links: https://wiretext.jaybulb.com · https://apps.apple.com/app/id6794988951 · https://github.com/nulljosh/davey
+Links: https://davey.jaybulb.com · https://apps.apple.com/app/id6794988951
 
-Submit to: AlternativeTo, Indie Hackers products, Uneed, SaaSHub.
-
-BetaList: skip, the app is already live, BetaList is pre-launch only.
-
-dev.to: skip, no real technical hook for a build-story post. The grid engine is a plain string array with an immutable stamp function, not enough for a standalone technical writeup.
+Where: AlternativeTo (as an alternative to ASCIIFlow, Monodraw, Balsamiq), Uneed, SaaSHub, Indie Hackers
+products, There's An AI For That (for the MCP and API), and MCP server lists (mcp.so, Smithery, Glama).

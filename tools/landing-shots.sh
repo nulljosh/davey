@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
 mkdir -p landing/shots
 slugs="${*:-sign-in describe}"
-node scripts/shot-links.mjs http://localhost:8765/app/ | while read -r slug url; do
+node tools/shot-links.mjs http://localhost:8765/app/ | while read -r slug url; do
   case " $slugs " in *" $slug "*) ;; *) continue ;; esac
   for mode in light dark; do
     [ "$slug" = sign-in ] && [ "$mode" = dark ] && continue # sign-in feeds the share image, light only

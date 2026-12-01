@@ -20,7 +20,7 @@ gets a new icon and new App Store text. Checkpoints where Joshua gets a report: 
 
 The long plan lives in the wiki page davey.md under Someday: one major per era (56 Prototype, 57 Together, 58 Open everything, 59 Everywhere, 60 The hundred), one minor per line, and the /mobbin gap rows as 55.x minors first. Pull the next line back here when it starts.
 
-## Launch queue (dated, kit in docs/launch)
+## Launch queue (dated, kit in launch/)
 - [ ] Reddit r/webdev on 2026-10-26 (post refreshed for v10)
 - [ ] Directories: AlternativeTo, Uneed, SaaSHub, Indie Hackers, MCP lists (one per tick, Joshua's yes per form)
 - [ ] Product Hunt relaunch, not before 2027-03-21 (Blockframe launched 2026-09-21)

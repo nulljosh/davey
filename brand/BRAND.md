@@ -94,7 +94,7 @@ The landing is in the house layout Davey shares with Plank and Keyrate, on Davey
 the name in the middle, a display headline, capsule buttons in the accent, and a navy band (`--field`, `--field-deep`
 in dark) for the section that sells. The hero is one scene in Davey's own objects: an artboard tilted on the desk
 types a description into its Describe bar and draws the screen part by part from real engine frames
-(`landing/hero-demo.js`, from `scripts/hero-demo.mjs`), while parts and typed lines drift around it as keycaps.
+(`landing/hero-demo.js`, from `tools/hero-demo.mjs`), while parts and typed lines drift around it as keycaps.
 The real app runs right under the hero (`/app/?demo`). Every other picture is the app itself: screenshots in
 `landing/shots/`, light and dark, from `tools/landing-shots.sh`, and screens drawn by the engine as text. Never a
 stock photo, an engraving or a mockup frame. The footer band engraves Davey's parts (`landing/footer-band.js`).

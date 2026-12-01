@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Privacy. Davey</title>
+<meta name="description" content="Davey's privacy policy: your work stays on your device, and nothing is tracked.">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://davey.jaybulb.com/privacy">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="stylesheet" href="/landing.css?v=56">
+<style>
+  .policy { max-width: 680px; margin: 0 auto; padding: var(--sp-8) var(--sp-5) var(--sp-9); }
+  .policy h1 { font-size: clamp(44px, 6vw, 72px); line-height: 1.02; font-weight: 700; letter-spacing: var(--display); }
+  .policy h2 { font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.01em; margin-top: var(--sp-7); }
+  .policy p, .policy li { margin-top: var(--sp-3); color: var(--sub); }
+  .policy ul { padding-left: 1.2em; }
+  .policy b { color: var(--text); }
+  .policy a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="nav" aria-label="Site">
+  <nav class="nav-links" aria-label="Main"><a href="/">Home</a></nav>
+  <a class="nav-brand" href="/" aria-label="Davey home"><img src="/icon-192.png?v=2" alt="" width="28" height="28"><span>Davey</span></a>
+  <div class="nav-end"><a class="btn btn-solid" href="/app/">Open app</a></div>
+</header>
+<main class="policy">
+  <p class="label">Last updated December 2026</p>
+  <h1>Privacy</h1>
+  <p>Davey is a design tool for screens. It doesn't want your data, and it collects as little as it can.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Your work lives in your own browser or app storage. We never see it. Clear your browser data and it's gone. A share link carries the screen inside the link itself, not on a server.</p>
+
+  <h2>What leaves your device, only when you use it</h2>
+  <ul>
+    <li><b>Describe it.</b> When you send a message in the Describe chat, the sentence you typed (and, if you picked a screen to change, that screen's text) goes to Cloudflare Workers AI, which writes the screen. Nothing else is sent. You don't need an account. Davey does not store your message or the answer; Cloudflare handles the request under its own terms.</li>
+    <li><b>Capture a page.</b> If you type a web address to draw that page, the address is sent to a Davey function that fetches the public page. Nothing is stored.</li>
+    <li><b>An account, if you make one.</b> An email, a password and a display name are kept by Davey's sign-in service so you can sign in. Your work is not uploaded. You can delete the account any time from Profile.</li>
+    <li><b>Site analytics.</b> The website uses Cloudflare Web Analytics, which counts visits without cookies and without tracking you across sites.</li>
+  </ul>
+
+  <h2>What we never do</h2>
+  <p>No ads. No selling data. No tracking cookies.</p>
+
+  <h2>Kids</h2>
+  <p>Davey isn't aimed at children under 13 and doesn't knowingly collect anything from them.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:info@jaybulb.com?subject=Davey%20privacy">info@jaybulb.com</a></p>
+</main>
+<footer class="foot">
+  <p class="legal">Davey &middot; &copy; 2026 Joshua Trommel &middot; <a href="/">davey.jaybulb.com</a></p>
+</footer>
+</body>
+</html>

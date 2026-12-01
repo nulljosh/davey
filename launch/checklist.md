@@ -1,4 +1,8 @@
-Joshua does by hand
-1. Pick a launch day (Tue-Thu, 12:01 AM PT). Run /launch <app> --ph to prefill Product Hunt, then click Submit.
-2. Post the reddit/ files (checklist.md notes which subs need account checks first) and x.md the same morning. hn.md is marked skip, no technical hook. Drafts only, nothing auto-posts.
-3. Reply to every comment on launch day.
+# What Joshua does by hand
+
+1. Product Hunt: open the existing Product Hunt page and rename it Davey with the tagline, icon and
+   gallery from `producthunt.md`. No new launch until v10 (not before 2027-03-21).
+2. Reddit: post r/SideProject first, r/webdev a week later, from `reddit.md`.
+3. X: post the thread in `x.md` with `landing/ad.mp4` on post 2.
+4. Directories: submit `directories.md` to each site listed, one sitting.
+5. Show HN: wait for v5 and check the account can post (`hn.md`).
