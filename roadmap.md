@@ -59,3 +59,6 @@ The long plan lives in the wiki page davey.md under Someday: one major per era (
 
 ## Ingested 2026-11-18
 - [ ] (Note "Davey") Reference app, link only: Mockup UI/UX Design https://apps.apple.com/ca/app/mockup-ui-ux-design/id1527554407. Q: competitor to study, or features to copy?
+
+## Ingested 2026-12-13
+- [ ] (Note "Davey") The GitHub description is too wordy. Shorten it.
