@@ -1,6 +1,6 @@
 # Davey brand kit and design system
 
-**v55.6.0.** The mark is a box of glyphs: a corner, a half block, a full block and a corner, in a rounded box. It says what Davey makes and stays the same from version to version.
+**v55.7.0.** The mark is a box of glyphs: a corner, a half block, a full block and a corner, in a rounded box. It says what Davey makes and stays the same from version to version.
 
 `sheet.html` shows the whole kit on one page, light and dark. Screenshot it after any brand change.
 

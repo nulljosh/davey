@@ -5,7 +5,6 @@
    <BuildAction
       parallelizeBuildables = "YES"
       buildImplicitDependencies = "YES"
-      buildArchitectures = "Automatic"
       runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
@@ -19,6 +18,20 @@
                BlueprintIdentifier = "7E4C7AAEA4C655087F3E0638"
                BuildableName = "Davey-iOS.app"
                BlueprintName = "Davey-iOS"
+               ReferencedContainer = "container:Davey.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "D154CBEC3437EA8F9C28153C"
+               BuildableName = "DaveyUITests.xctest"
+               BlueprintName = "DaveyUITests"
                ReferencedContainer = "container:Davey.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -40,7 +53,20 @@
          </BuildableReference>
       </MacroExpansion>
       <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "D154CBEC3437EA8F9C28153C"
+               BuildableName = "DaveyUITests.xctest"
+               BlueprintName = "DaveyUITests"
+               ReferencedContainer = "container:Davey.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"

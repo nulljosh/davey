@@ -1,6 +1,6 @@
 <img src="icon.svg" width="80" alt="Davey">
 
-![version](https://img.shields.io/badge/version-v55.6.0-blue)
+![version](https://img.shields.io/badge/version-v55.7.0-blue)
 ![license](https://img.shields.io/badge/license-Apache%202.0-green)
 [![tests](https://github.com/nulljosh/davey/actions/workflows/test.yml/badge.svg)](https://github.com/nulljosh/davey/actions/workflows/test.yml)
 
@@ -8,7 +8,7 @@
 
 Describe a screen and it draws. Edit it like Figma, with real buttons, fields and switches. Underneath, every screen is text on a character grid, so it pastes into a README or a chat and stays editable.
 
-Free on the web, iPhone, iPad and Mac. Formerly Icelus.
+Free on the web, iPhone, iPad and Mac, with an optional Davey Pro in the Apple apps. Formerly Icelus.
 
 ## Features
 

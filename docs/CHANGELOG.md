@@ -3,6 +3,10 @@
 Davey was called Icelus, Charwork, Wiretext, Blockframe, Blockprint, Glyphic and Glyphbox before. Every release
 ships on the web, iPhone, iPad and Mac unless it says otherwise.
 
+## 2026-12-18
+
+- **55.7.0** Davey Pro on iPhone, iPad and Mac: React and SwiftUI code, the build brief, presenting and PowerPoint, with 3 days free. The editor and every other export stay free, and anyone who already had Davey keeps it all. Native only.
+
 ## 2026-12-01
 
 - **55.6.0** Renamed to Davey, at davey.jaybulb.com. A new landing page in the house layout, every picture the real app. Describe draws what you name and nothing more. The Modal and Tabs parts close their boxes, and Browser selects at its real size. Web and native.

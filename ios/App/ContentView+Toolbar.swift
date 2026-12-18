@@ -51,7 +51,7 @@ extension ContentView {
         .background(Theme.background)
     }
 
-    /// Copy or share the canvas as text, Markdown, plain ASCII or an image, the same four as the web.
+    /// Copy or share the canvas. Text, Markdown, ASCII, HTML and images are free; code, the brief and decks are Davey Pro.
     var exportMenu: some View {
         Menu {
             Button("Copy text") { copyToClipboard(trimText(state.text)) }
@@ -62,15 +62,15 @@ extension ContentView {
             }
             Button("Copy as typed lines") { copyToClipboard(toSketch(state.elements).source) }
             Button("Copy HTML") { copyToClipboard(toHTML(state.elements, cols: state.cols, rows: state.rows)) }
-            Button("Copy React code") { copyToClipboard(toReact(state.elements, cols: state.cols, rows: state.rows)) }
-            Button("Copy SwiftUI code") { copyToClipboard(toSwiftUI(state.elements, cols: state.cols, rows: state.rows)) }
+            Button("Copy React code") { withPro { copyToClipboard(toReact(state.elements, cols: state.cols, rows: state.rows)) } }
+            Button("Copy SwiftUI code") { withPro { copyToClipboard(toSwiftUI(state.elements, cols: state.cols, rows: state.rows)) } }
             let deck = slides(state.elements, cols: state.cols, rows: state.rows)
             if let first = startScreen(state.elements, selectedId: selectedId) { Button("Play") { playing = first.id } }
-            if !deck.isEmpty { Button("Present") { presenting = deck } }
+            if !deck.isEmpty { Button("Present") { withPro { presenting = deck } } }
             if state.elements.contains(where: { $0.symbol != nil }) {
                 Button("Copy library") { copyToClipboard(serializeLibrary(makeLibrary(state.elements, name: String(localized: "Library")))) }
             }
-            Button("Copy for Claude Code") { copyToClipboard(handoff(state.elements, cols: state.cols, rows: state.rows, name: String(localized: "Davey project"))) }
+            Button("Copy for Claude Code") { withPro { copyToClipboard(handoff(state.elements, cols: state.cols, rows: state.rows, name: String(localized: "Davey project"))) } }
             if state.elements.contains(where: { $0.presetId == "screen" }) {
                 Button("Copy all screens") {
                     copyToClipboard(screensDocument(state.elements, cols: state.cols, rows: state.rows) ?? "")
@@ -79,7 +79,9 @@ extension ContentView {
             Divider()
             ShareLink("Share text", item: trimText(state.text))
             ShareLink("Share image", item: Snapshot(text: state.text), preview: SharePreview("Davey wireframe"))
-            if !deck.isEmpty {
+            if !deck.isEmpty, !pro.isPro {
+                Button("Share PowerPoint") { pro.showingPlans = true }
+            } else if !deck.isEmpty {
                 ShareLink("Share PowerPoint", item: PptxDeck(data: toPptx(state.elements, cols: state.cols, rows: state.rows)), preview: SharePreview("Davey deck"))
             }
         } label: {

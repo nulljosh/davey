@@ -10,6 +10,7 @@ struct AccountSheet: View {
     let onTutorial: () -> Void
     var client = AccountClient()
     @Environment(\.dismiss) private var dismiss
+    @ObservedObject private var pro = ProStore.shared
     @AppStorage("glyphbox-look") private var look = "real"
     @State private var view = "signin" // signin | signup | forgot | sent
     @State private var email = ""
@@ -101,6 +102,9 @@ struct AccountSheet: View {
                 }
                 .padding(.vertical, 4)
             }
+        }
+        if ProStore.canSell {
+            Section { ProRow() } header: { Text(verbatim: pro.plan.name) } footer: { ProFooter() }
         }
         Section("Canvas") {
             Picker("Look", selection: $look) {
