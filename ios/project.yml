@@ -9,8 +9,8 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.9"
-    MARKETING_VERSION: "55.6.0"
-    CURRENT_PROJECT_VERSION: "202610191230"
+    MARKETING_VERSION: "55.7.0"
+    CURRENT_PROJECT_VERSION: "202612181900"
 
 targets:
   Davey-iOS:
@@ -42,11 +42,31 @@ targets:
         # valid macOS entitlement and makes Mac profile creation fail outright.
         CODE_SIGN_ENTITLEMENTS[sdk=macosx*]: Davey-macOS.entitlements
 
+  # Buys Davey Pro from a local test store. Run by .github/workflows/test.yml.
+  DaveyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+        excludes: ["*.storekit"]
+      - path: UITests/Davey.storekit
+        buildPhase: resources
+    dependencies:
+      - target: Davey-iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nulljosh.wiretext.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Davey-iOS
+
 schemes:
   Davey-iOS:
     build:
       targets:
         Davey-iOS: all
+        DaveyUITests: [test]
+    test:
+      targets: [DaveyUITests]
     run:
       config: Debug
     archive:

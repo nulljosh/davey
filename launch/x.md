@@ -7,4 +7,4 @@
    Markdown or plain ASCII, or share an image. [attach landing/ad.mp4]
 
 3. The same project file opens on web, iPhone, iPad, Mac, Apple Watch and the terminal. And agents can draw
-   too, through an API and an MCP server. $0.99 on the App Store.
+   too, through an API and an MCP server. Free on the App Store.

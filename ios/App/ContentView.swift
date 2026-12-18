@@ -5,6 +5,7 @@ import UniformTypeIdentifiers
 
 struct ContentView: View {
     @State var state = EditorState()
+    @ObservedObject var pro = ProStore.shared
     @State var selection: Preset? = presets.first
     @State var selectedId: String?
     /// Parts picked to group: while picking, a tap adds or drops a part.
@@ -40,7 +41,7 @@ struct ContentView: View {
     @State var typing = false
     @State var capturing = false
     @State var showingAccount = false
-    @State var accountTab = "profile"
+    @State var accountTab = "settings" // the sheet can read the first value, so it must be the common one
     /// Signed in, or nil. Kept in the Keychain (Account.swift).
     @State var session = SessionStore.load()
     @State var showingLayers = false
@@ -136,6 +137,7 @@ struct ContentView: View {
             if let presenting { PresentView(slides: presenting).frame(minWidth: 800, minHeight: 500) }
         }
         #endif
+        .proPlans($pro.showingPlans)
         .sheet(isPresented: $capturing) {
             CaptureSheet { source in
                 sketchSource = source; capturing = false

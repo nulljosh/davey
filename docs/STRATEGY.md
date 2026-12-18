@@ -4,7 +4,7 @@ Written 2026-10-18, updated 2026-10-19 for v37. Direction changed on 2026-10-19:
 
 ## Where it stands
 
-Free on the web, $0.99 on the App Store. As of 2026-10-18: 27 downloads since July, all while it was free, none since the price;
+Free on the web, free on the App Store with Davey Pro from 55.7.0 ($1.99 a month or $14.99 a year). As of 2026-10-18: 27 downloads since July, all while it was free, none since the price;
 706 store impressions, 9.5% conversion. iOS 12.0.0 went live on 2026-10-19; the v37 native batch is next. The web app is the trial, the store is the checkout, and right now the
 checkout sells nothing.
 
@@ -94,7 +94,7 @@ Own the plain-text screen format, the way Markdown owns plain-text documents.
    and an `npx davey` CLI, so when an agent is asked to sketch a screen it reaches for Davey.
 3. **Be where the text lands.** A GitHub Action that renders and checks wireframes in READMEs and PRs, VS Code and
    Obsidian plugins, Slack unfurls. Every pasted sketch carries a small "made with Davey" link back.
-4. **Price it out of reach.** Free on the web forever, $0.99 native. Nobody undercuts free plus a dollar.
+4. **Price it out of reach.** Free on the web forever, and a free native editor. Pro is only the handoff, at $1.99 a month.
 5. **A data moat.** A public gallery of screens (v93). Templates people remix keep them here; the gallery
    also teaches agents what good screens look like.
 

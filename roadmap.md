@@ -20,7 +20,7 @@ gets a new icon and new App Store text. Checkpoints where Joshua gets a report: 
 
 The long plan lives in the wiki page davey.md under Someday: one major per era (56 Prototype, 57 Together, 58 Open everything, 59 Everywhere, 60 The hundred), one minor per line, and the /mobbin gap rows as 55.x minors first. Pull the next line back here when it starts.
 
-- [ ] **55.6.0 waiting for review (submitted 2026-12-01, iPhone and Mac):** store name Davey Design (bare Davey is taken in Apple's own check), privacy URL https://davey.jaybulb.com/privacy, age rating answered for dating and shared location. Watch for the verdict.
+- [ ] **55.7.0 Davey Pro:** built and tested; submit iPhone and Mac in its turn (one submission a week). Before it goes: the App Privacy label needs email for accounts, and deploy the site the day it goes live (the FAQ and privacy page already name Pro)
 
 ## Launch queue (dated, kit in launch/)
 - [ ] Reddit r/webdev on 2026-10-26 (post refreshed for v10)
@@ -39,7 +39,7 @@ The long plan lives in the wiki page davey.md under Someday: one major per era (
 
 ## Open questions for Joshua
 - Public repo: say the word and it flips.
-- Price stays $0.99 on the App Store, free on the web (the $1 rule).
+- Price, settled 2026-12-18: free to download, Davey Pro $1.99 a month or $14.99 a year on the Apple apps, free on the web.
 
 ## Ingested 2026-10-30
 

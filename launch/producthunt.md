@@ -14,7 +14,7 @@ request or a chat and an agent can read it. Web, iPhone, iPad, Mac, Watch, termi
 
 Topics: Design Tools, Developer Tools, Artificial Intelligence
 
-Pricing: Free on the web. $0.99 once on the App Store, no subscription.
+Pricing: Free on the web. Free on the App Store, with Davey Pro for $1.99 a month or $14.99 a year.
 
 Links: https://davey.jaybulb.com · https://apps.apple.com/app/id6794988951
 
@@ -37,5 +37,5 @@ The same engine runs on the web, iPhone, iPad, Mac, Apple Watch and the terminal
 small JSON project file. There is also an HTTP API and an MCP server, because agents are writing more of
 our specs and they should be able to sketch the screen too.
 
-The web app is free and needs no account. The App Store version is $0.99 once. I'd love to hear what part
+The web app is free and needs no account. The App Store version is free too, with an optional Davey Pro. I'd love to hear what part
 you reach for that isn't there yet.

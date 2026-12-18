@@ -4,15 +4,17 @@ How Davey makes money. The company plan is `REVENUE.md` in the Code root; the le
 
 ## Price and rail
 
-Free on the App Store since 2026-11-25 (the free experiment; it was $0.99 upfront, ASC 6794988951), iPhone, iPad and Mac. Apple keeps 15%, so each sale pays about $0.84. Free on the web at davey.jaybulb.com, where the landing page runs the real app.
+Free to download (ASC 6794988951), iPhone, iPad and Mac. From 55.7.0, Davey Pro is $1.99 a month or $14.99 a year after 3 free days, sold through the App Store. Apple keeps 15%. Free on the web at davey.jaybulb.com, where there is no Pro.
 
 ## What is actually sold
 
-The design tool: the canvas, the parts, the text under every screen, the exports and the agent tools. All of it is ours. The dollar is for the app. The paid parts of the cloud (Describe it and Translate) are a cost we carry, not a second thing to buy.
+Handing a screen to a developer or a room: React and SwiftUI code, the build brief for Claude Code, presenting a deck and sharing it as PowerPoint. The whole editor, files, play mode, review, and text, Markdown, ASCII, HTML and image export stay free.
+
+Anyone who had Davey before 55.7.0 keeps everything (`ProPlan.hadItBefore`).
 
 ## Who pays and why
 
-A product person or developer who wants a wireframe they can paste into a commit, an issue or a chat. Most rivals charge more, and some charge monthly. Davey is one dollar, and it saves as you draw.
+A product person or developer who draws a screen and wants the code for it, or has to show it to people.
 
 ## Cost to serve
 
@@ -26,26 +28,12 @@ Describe it and Translate call Workers AI (Llama 3.3 70B) through the `[ai]` bin
 - Last read in the old file (date not recorded): 27 downloads, 706 store impressions and 102 page views. Every download came while the app was free.
 - Revenue: no verified number (the App Store Connect key cannot read sales yet).
 
-## Role in the company plan
-
-Catalogue. GTM.md lists it as a $0.99 app that is free on the web. It serves Stage 0 as one more dollar app that has to prove strangers pay. Under Stage 2 it earns a place on the grid or is retired.
-
 ## Next
 
-Once 2.0.0 is live, read the first month of store sales against web page views.
-
-## Million, billion, trillion
-
-**A million.** Davey is the wireframe tool people paste into their pull requests, bought once for a dollar.
-
-**A billion.** Davey is the design tool on every Jaybulb device, where a sketch becomes text a developer can use.
-
-**A trillion.** Davey is how every screen on the platform gets drawn and handed to a developer, as text.
+Once 55.7.0 is live, read the first month of trials against downloads.
 
 ## Change it
 
-`asc pricing schedule create --app 6794988951 --price 0.99 --base-territory USA --start-date YYYY-MM-DD`. Swap `--price 0.99` for `--free` to revert. No build, no review. Only with Joshua's yes in chat.
-
-Anyone who got Davey while it was free keeps it free.
+Plan prices live in App Store Connect and in `ios/UITests/Davey.storekit`. Only with Joshua's yes in chat.
 
 *ASC 6794988951. Verified 2026-11-02.*
