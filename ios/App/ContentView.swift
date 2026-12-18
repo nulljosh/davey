@@ -41,7 +41,7 @@ struct ContentView: View {
     @State var typing = false
     @State var capturing = false
     @State var showingAccount = false
-    @State var accountTab = "profile"
+    @State var accountTab = "settings" // the sheet can read the first value, so it must be the common one
     /// Signed in, or nil. Kept in the Keychain (Account.swift).
     @State var session = SessionStore.load()
     @State var showingLayers = false
