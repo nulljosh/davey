@@ -17,7 +17,7 @@ JavaScript and ported line for line to Swift, with the same tests on both sides.
 | `components/RealLayer.jsx` | The real look: each part drawn as a real control over the same grid; never takes a click |
 | `components/ChatPanel.jsx` | Describe it: the chat that sends a turn to `/api/describe` and places the answer |
 | `components/BrushBar.jsx`, `SelectBar.jsx`, `useBrush.js` | Brush, eraser, gradient; marquee and wand selections |
-| `components/Present.jsx`, `ReviewList.jsx`, `AccountPanel.jsx`, `Tutorial.jsx`, `Boxy.jsx` | Decks, the review list, Profile and Settings, the five-step tutorial, the mascot |
+| `components/Present.jsx`, `ReviewList.jsx`, `AccountPanel.jsx`, `Welcome.jsx`, `Tutorial.jsx`, `Boxy.jsx` | Decks, the review list, Profile and Settings, the first-run card, the four-step tutorial, the mascot |
 | `components/Toolbar.jsx`, `Inspector.jsx`, `LayerList.jsx`, `ElementOverlay.jsx` | The palette (Paint, Pick, More, Mine), the inspector, the layer list, resize handles and the inline text editor |
 | `components/useZoom.js`, `canvasHelpers.js` | Zoom, pinch and scroll; theme tokens, font measure, spoken part descriptions |
 | `lib/engine.js`, `lib/lines.js`, `lib/shapes.js`, `lib/extent.js` | Grid, parts, undo, exports, project files; joins, arrows, styles, screens, snap, accent mask; tables, charts and flowchart boxes; min and max by loop for huge input |
