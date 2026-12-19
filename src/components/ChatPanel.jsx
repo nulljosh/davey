@@ -5,7 +5,7 @@ import './ChatPanel.css';
 
 // Describe it: say what a screen is for and a model draws it. With a screen picked, say what to change and
 // it redraws that screen. Each answer is typed lines the app parses, so it lands like any screen template.
-export default function ChatPanel({ onClose, onScreen, current, currentName, area, notes = [] }) {
+export default function ChatPanel({ onClose, onScreen, first = '', current, currentName, area, notes = [] }) {
   const [turns, setTurns] = useState([]); // [{ role, content }], content is typed lines for the assistant
   const [draft, setDraft] = useState('');
   const [busy, setBusy] = useState(false);
@@ -13,9 +13,13 @@ export default function ChatPanel({ onClose, onScreen, current, currentName, are
   const listRef = useRef(null);
   useEffect(() => { listRef.current?.scrollTo(0, listRef.current.scrollHeight); }, [turns, busy]);
 
-  async function send(e) {
-    e.preventDefault();
-    const todo = area ? [] : notes, message = notesAsk(draft, todo); // notes for Claude ride along (describe.js)
+  // Words typed on the welcome card are sent as the first turn, once.
+  const sentFirst = useRef(false);
+  useEffect(() => { if (first && !sentFirst.current) { sentFirst.current = true; send(null, first); } }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  async function send(e, words = draft) {
+    e?.preventDefault();
+    const todo = area ? [] : notes, message = notesAsk(words, todo); // notes for Claude ride along (describe.js)
     if (!message || busy) return;
     setBusy(true); setProblem('');
     const history = turns.slice(-6);

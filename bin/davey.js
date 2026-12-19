@@ -14,7 +14,7 @@
 //   davey system [dir]                a design system file from a codebase's components and radius tokens
 //
 // No file, or "-", reads stdin.
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, realpathSync, statSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -141,7 +141,8 @@ export function run([command, ...rest], read, list = sourceFiles) {
   }
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+// npm and npx run this through a link, so compare the real path.
+if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const read = f => readFileSync(!f || f === '-' ? 0 : f, 'utf8');
   try {
     const { out, err, code = 0 } = run(process.argv.slice(2), read);

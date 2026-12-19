@@ -12,6 +12,10 @@ Handing a screen to a developer or a room: React and SwiftUI code, the build bri
 
 Anyone who had Davey before 55.7.0 keeps everything (`ProPlan.hadItBefore`).
 
+## What an account gets you
+
+A display name, kept with your email address. That is all: files stay on the device, every free feature works signed out, and Davey Pro belongs to the Apple ID, not to the account. So the paid line is drawn at Pro, not at sign-in.
+
 ## Who pays and why
 
 A product person or developer who draws a screen and wants the code for it, or has to show it to people.

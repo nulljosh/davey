@@ -278,8 +278,9 @@
   z-index: 2;
 }
 
-/* Welcome: one line and two ways in. */
-.tour-lead { margin: 0 0 var(--sp-5); font-size: 17px; line-height: 24px; color: var(--color-soft); }
+/* Welcome: say what you want, or take the tutorial. */
+.tour-words { width: 100%; margin-bottom: var(--sp-3); text-align: start; }
+.tour-look { margin-top: var(--sp-3); }
 .tour-card .tour-skip { margin-top: var(--sp-2); }
 
 /* The tutorial card: bottom centre, above the phone tab bar, never covering the middle of the grid. */
