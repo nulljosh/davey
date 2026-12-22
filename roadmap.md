@@ -58,7 +58,7 @@ The long plan lives in the wiki page davey.md under Someday: one major per era (
 - [ ] (Davey) What does making an account get a user? List features and see how we can make this subscription or pay gated.
 
 ## Ingested 2026-11-18
-- [ ] (Note "Davey") Reference app, link only: Mockup UI/UX Design https://apps.apple.com/ca/app/mockup-ui-ux-design/id1527554407. Q: competitor to study, or features to copy?
+- [x] (Note "Davey") Reference app, link only: Mockup UI/UX Design https://apps.apple.com/ca/app/mockup-ui-ux-design/id1527554407. Q: competitor to study, or features to copy? Decided 2026-12-22: competitor to study, added to the rivals table in docs/STRATEGY.md. Features to copy not picked yet.
 
 ## Ingested 2026-12-13
 
