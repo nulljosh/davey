@@ -12,6 +12,22 @@ Handing a screen to a developer or a room: React and SwiftUI code, the build bri
 
 Anyone who had Davey before 55.7.0 keeps everything (`ProPlan.hadItBefore`).
 
+## What an account gets
+
+An account (email, password and display name, through jaybulb-api) gets no feature today. Every feature works signed out, and Davey Pro is bought with the Apple ID, so it needs no account either. Your work is not uploaded, so signing in on a second device brings nothing with it.
+
+- **Free, signed out:** the whole editor, files, play mode, review, text, Markdown, ASCII, HTML and image export, Describe it (web), Capture a page, share links.
+- **Davey Pro, no account:** React and SwiftUI code, the build brief for Claude Code, Present and share as PowerPoint.
+- **Account only:** your name on Profile, sign in, sign out, delete the account.
+
+Ways to make an account pay-gated, for Joshua to pick:
+
+1. **Keep it as it is (recommended for now).** Nothing to lose, and nobody is asked to sign up before they can draw.
+2. **Gate what an account adds, not the account.** When cloud projects ship (roadmap, v62, an owner-only table on jaybulb-api), sync them as Pro. The check goes on the server, so Pro must be known there too.
+3. **Gate sign-in.** Not recommended: it locks out everyone who uses Davey signed out, and `src/lib/account.js` promises signed out is first class.
+
+The web has no Pro. Charging on the web would need a payment provider such as Stripe, which is not built.
+
 ## Who pays and why
 
 A product person or developer who draws a screen and wants the code for it, or has to show it to people.
