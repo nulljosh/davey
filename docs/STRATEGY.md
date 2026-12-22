@@ -33,6 +33,8 @@ checkout sells nothing.
 | Google Stitch (free, Gemini) | Infinite canvas, voice, clickable prototypes, DESIGN.md export, an MCP server for Claude Code | Output is pixels and code; no component library, no multiplayer yet |
 | Claude Design (Anthropic, April 2026) | Prompt to prototype, decks, design systems from a codebase, Claude Code handoff | A heavy design surface, not a sketch that pastes into a PR |
 
+Mockup UI/UX Design (App Store, iPhone and Mac, id 1527554407) is a competitor to study, in the Balsamiq and Uizard space. Its features have not been checked against Davey yet, so none are copied; any feature we take goes into the gaps list above first.
+
 The pattern: every tool outputs a picture or a file. Davey outputs text. Text diffs, pastes, survives
 in a commit, and is the native language of agents.
 
