@@ -29,5 +29,10 @@
   },
   "bin": {
     "davey": "bin/davey.js"
-  }
+  },
+  "files": [
+    "bin",
+    "src/lib",
+    "!**/*.test.js"
+  ]
 }
