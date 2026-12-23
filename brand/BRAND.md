@@ -18,25 +18,24 @@ of a feature.
 - Clear space equal to the glyph's thickest stroke. Smallest size 16 px. Check it at 29 px before shipping.
 
 ## Mascot
-Boxy is a frame in Davey, still being drawn: a rounded blueprint-blue outline with its last corner open where
-the pen is, two text cursors for eyes, a small smile, and two selection handles for feet. It is the thing you
-make in the app, caught halfway and pleased about it. The pen flashes like a caret and the eyes blink every few
-seconds; both stop for reduced motion. Never a solid block (that read as a toy brick).
+Boxy is a Main Street guy, the photographer with the shop on the corner: a blueprint-blue hat and shirt, two
+text cursors for eyes, a small smile, and a white camera on a strap. The eyes blink every few seconds, and on the
+web the camera's flash light blinks too; both stop for reduced motion.
 
-- `mascot.svg` is the source (240 grid). Outline and handles the accent, the inside `#DCE8FF`, the pen `#5B9BFF`,
-  face `#1D1D1F`.
-- On a dark ground the outline turns `#5B9BFF` and the face navy (`#0B1F5C`).
+- `mascot.svg` is the source (240 grid). Hat, shirt and lens the accent, the face and hat band `#DCE8FF`, the flash
+  light `#5B9BFF`, eyes and smile `#1D1D1F`. Never a skin tone: Boxy is drawn in the palette.
+- On a dark ground the hat, shirt and lens turn `#5B9BFF`.
 - Boxy in text is a stamp in the palette, so the mascot pastes wherever the wireframes do:
 
 ```
-╭────╴╱
-│ ▌ ▌ │
-│  ◡  │
-▣─────▣
+ ▄███▄
+ │▌ ▌│
+ │ ◡ │
+╭─[○]─╮
 ```
 
 Boxy appears on the landing, the welcome card, the empty canvas and the ad's end card. Never inside the
-app icon, never with a frame around it, never with props.
+app icon, never with a frame around it, never with props beyond the camera.
 
 ## Colour
 One palette, the same numbers on every platform. `tokens.css` is the one token file (color light and dark,

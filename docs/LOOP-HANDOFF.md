@@ -16,8 +16,7 @@ A /loop that works `roadmap.md` one item per tick: build the smallest version th
 ## Next, in order
 
 1. Next store submission: the Davey name and the privacy URL, `https://davey.jaybulb.com/privacy`, on the app info.
-2. The photographer mascot (a Main Street guy, like a photographer) and simpler onboarding.
-3. The /mobbin gap rows, one minor each from 55.7, before 56.0.
+2. The /mobbin gap rows, one minor each from 55.7, before 56.0.
 
 ## Restart prompt
 
