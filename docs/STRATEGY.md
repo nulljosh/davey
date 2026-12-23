@@ -32,6 +32,7 @@ checkout sells nothing.
 | Uizard, Visily ($11-12/mo) | Prompt or photo to a multi-screen draft | Pixels, behind a subscription |
 | Google Stitch (free, Gemini) | Infinite canvas, voice, clickable prototypes, DESIGN.md export, an MCP server for Claude Code | Output is pixels and code; no component library, no multiplayer yet |
 | Claude Design (Anthropic, April 2026) | Prompt to prototype, decks, design systems from a codebase, Claude Code handoff | A heavy design surface, not a sketch that pastes into a PR |
+| Mockup UI/UX Design (App Store, [id1527554407](https://apps.apple.com/ca/app/mockup-ui-ux-design/id1527554407)) | Native UI mockup app on Apple devices. Studied as a competitor, not yet as a source of features; features and price not checked | Not yet studied |
 
 The pattern: every tool outputs a picture or a file. Davey outputs text. Text diffs, pastes, survives
 in a commit, and is the native language of agents.

@@ -43,7 +43,7 @@ import {
   toAscii, trimText, toMarkdown, serializeProject, parseProject, screensDocument,
   groupElements, ungroupElements, groupMates, makeSymbol, detachSymbol, symbolUses, freshTag, accentMask, adjustLayer, partsInside,
 } from './lib/engine.js';
-import { getPreset } from './lib/presets.js';
+import { getPreset, PHOTO_TOOL } from './lib/presets.js';
 import { goToStep, takeSnapshot, cleanSnapshotName } from './lib/history.js';
 import { useWebMCP } from './lib/webmcp.js';
 import { encodeShare, decodeShare } from './lib/share.js';
@@ -891,7 +891,8 @@ export default function App() {
             <Boxy size={96} />
             <h2>{t('tour_title')}</h2>
             <p className="tour-lead">{t('tour_lead')}</p>
-            <button className="btn btn-primary" onClick={startLesson}>{t('tour_lesson')}</button>
+            <button className="btn btn-primary" onClick={() => { dismissTour(); setChatOpen(true); }}>{t('describe_title')}</button>
+            <button className="btn tour-skip" onClick={startLesson}>{t('tour_lesson')}</button>
             <button className="btn tour-skip" onClick={dismissTour}>{t('tour_explore')}</button>
           </div>
         </div>
@@ -904,7 +905,7 @@ export default function App() {
       {presenting && <Present slides={presenting} onClose={closePresent} />}
       {playing && <Play elements={state.elements} start={playing} onClose={closePlay} />}
       {filesOpen && <FilesPanel files={files} onClose={() => setFilesOpen(false)} />}
-      {chatOpen && <ChatPanel onClose={() => setChatOpen(false)} current={describedSource} currentName={describedScreen?.text}
+      {chatOpen && <ChatPanel onClose={() => setChatOpen(false)} onPhoto={() => handleSelectPreset(PHOTO_TOOL)} current={describedSource} currentName={describedScreen?.text}
         area={cellArea(cellSel)} notes={describedNotes} onScreen={source => { dispatch({ type: 'PLACE_DESCRIBED', source, replaceId: describedScreen?.id, area: cellArea(cellSel) }); setCellSel([]); }} />}
       <input ref={photoRef} type="file" accept="image/*" hidden onChange={handlePhoto} />
       <input ref={fileRef} type="file" accept=".davey,.icelus,.morphis,.morpheus,.glyphbox,.glyphic,.blockprint,.json,.txt,text/plain,application/json" hidden onChange={handleOpenFile} />
