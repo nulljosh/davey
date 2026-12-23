@@ -14,19 +14,15 @@ Anyone who had Davey before 55.7.0 keeps everything (`ProPlan.hadItBefore`).
 
 ## What an account gets
 
-An account (email, password and display name, through jaybulb-api) gets no feature today. Every feature works signed out, and Davey Pro is bought with the Apple ID, so it needs no account either. Your work is not uploaded, so signing in on a second device brings nothing with it.
+An account is optional and unlocks nothing paid. It is an email, a password and a display name on jaybulb-api. Signed in you can set your name, sign out, or delete the account from Profile. Everything works signed out (`src/lib/account.js`, `ios/App/AccountSheet.swift`, `src/components/AccountPanel.jsx`).
 
-- **Free, signed out:** the whole editor, files, play mode, review, text, Markdown, ASCII, HTML and image export, Describe it (web), Capture a page, share links.
-- **Davey Pro, no account:** React and SwiftUI code, the build brief for Claude Code, Present and share as PowerPoint.
-- **Account only:** your name on Profile, sign in, sign out, delete the account.
+Pro does not use an account. `ProStore` asks the App Store on the device (`ios/App/AppPro.swift`), and it is not live until 55.7.0 ships.
 
-Ways to make an account pay-gated, for Joshua to pick:
+Ways to gate something on an account (none built; Joshua's call):
 
-1. **Keep it as it is (recommended for now).** Nothing to lose, and nobody is asked to sign up before they can draw.
-2. **Gate what an account adds, not the account.** When cloud projects ship (roadmap, v62, an owner-only table on jaybulb-api), sync them as Pro. The check goes on the server, so Pro must be known there too.
-3. **Gate sign-in.** Not recommended: it locks out everyone who uses Davey signed out, and `src/lib/account.js` promises signed out is first class.
-
-The web has no Pro. Charging on the web would need a payment provider such as Stripe, which is not built.
+1. Keep Pro on the App Store, as now. No server, and the last answer is kept for offline use. Recommended until cloud projects exist.
+2. Gate a free feature behind sign-in alone. Nothing is paid, and it breaks "works without an account" in `docs/PRIVACY.md` and the whitepaper.
+3. Gate a server feature by account entitlement, such as cloud projects (roadmap v62). This needs jaybulb-api to store plan status, a second billing source.
 
 ## Who pays and why
 
