@@ -1,0 +1,4 @@
+01-sign-in||-glyphbox-tour-seen YES -shot-sheet new-sign-in|14
+02-onboarding||-glyphbox-tour-seen YES -shot-sheet new-onboarding|8
+03-checkout||-glyphbox-tour-seen YES -shot-sheet new-checkout|8
+04-settings||-glyphbox-tour-seen YES -shot-sheet settings|8
