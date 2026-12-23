@@ -20,7 +20,7 @@ gets a new icon and new App Store text. Checkpoints where Joshua gets a report: 
 
 The long plan lives in the wiki page davey.md under Someday: one major per era (56 Prototype, 57 Together, 58 Open everything, 59 Everywhere, 60 The hundred), one minor per line, and the /mobbin gap rows as 55.x minors first. Pull the next line back here when it starts.
 
-- [ ] **55.7.0 Davey Pro:** built and tested; submit iPhone and Mac in its turn (one submission a week). Before it goes: the App Privacy label needs email for accounts, and deploy the site the day it goes live (the FAQ and privacy page already name Pro)
+- [ ] **55.7.0 Davey Pro:** built and tested; submit iPhone and Mac in its turn (one submission a week). App Store Connect, 2026-12-22: 55.7.0 is not sent yet on iPhone or Mac; 55.6.0 is live on both. Before it goes: the App Privacy label needs email for accounts, and deploy the site the day it goes live (the FAQ and privacy page already name Pro)
 
 ## Launch queue (dated, kit in launch/)
 - [ ] Reddit r/webdev on 2026-10-26 (post refreshed for v10)
@@ -55,6 +55,7 @@ The long plan lives in the wiki page davey.md under Someday: one major per era (
 ## Ingested 2026-11-16
 - [ ] (Note "Davey") Needs a super stupid simple name, like Dave. Make the mascot a Main Street guy, like a photographer. Dumb down the onboarding process/tutorial too.
 - [ ] (Davey) Anything else it is missing, marketing-wise, distribution and user introductions? The main idea: you upload photos, ideas, words through the chat and it builds it out as UI, like a graphing/blueprinting app similar to Figma.
+  - Answered 2026-12-22. Missing, in order: (1) the chat takes text only. A photo goes on the canvas with the Photo tool and the model never sees it (`ChatPanel.jsx`). Photos, sketches and words in the chat that build a screen is a new feature, its own minor. (2) Distribution: `npx davey` is not on npm and the MCP registry entry is not published, both blocked on Joshua's npm login and registry key (v5 above). (3) Launch posts (Product Hunt, Reddit, X, directories, Show HN) wait on Joshua by hand (`launch/checklist.md`). (4) The App Store name and privacy URL still say Icelus and the old domain; the name is Joshua's call and changes on the next submission.
 - [x] (Davey) What does making an account get a user? List features and see how we can make this subscription or pay gated. Answered 2026-12-22 in `docs/MONEY.md` ("What an account gets"): an account gets no feature today, and Davey Pro needs no account. Gating an account behind pay waits on Joshua's pick.
 
 ## Ingested 2026-11-18
