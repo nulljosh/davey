@@ -1,4 +1,5 @@
 func runTutorialChecks() {
+    check(tutorialSteps == ["pick", "place", "edit", "move", "copy", "done"], "tutorial: five things to do, nothing to only read")
     let button = presets.first { $0.id == "button" }!
     var elements: [Element] = [], start = lessonSnapshot(elements)
     check(!stepDone("pick", selected: nil, elements: elements, copies: 0, start: start)

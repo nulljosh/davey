@@ -18,15 +18,14 @@ of a feature.
 - Clear space equal to the glyph's thickest stroke. Smallest size 16 px. Check it at 29 px before shipping.
 
 ## Mascot
-Boxy is a frame in Davey, still being drawn: a rounded blueprint-blue outline with its last corner open where
-the pen is, two text cursors for eyes, a small smile, and two selection handles for feet. It is the thing you
-make in the app, caught halfway and pleased about it. The pen flashes like a caret and the eyes blink every few
-seconds; both stop for reduced motion. Never a solid block (that read as a toy brick).
+Boxy is a Main Street photographer: a flat cap, a blueprint-blue jacket, a camera round his neck, two text
+cursors for eyes and a small smile. On the web the camera light flashes like a caret. The eyes blink every few
+seconds. Both stop for reduced motion.
 
-- `mascot.svg` is the source (240 grid). Outline and handles the accent, the inside `#DCE8FF`, the pen `#5B9BFF`,
-  face `#1D1D1F`.
-- On a dark ground the outline turns `#5B9BFF` and the face navy (`#0B1F5C`).
-- Boxy in text is a stamp in the palette, so the mascot pastes wherever the wireframes do:
+- `mascot.svg` is the source (240 grid). Cap, jacket and outline the accent, the face `#DCE8FF`, the cap's brim
+  and the lens `#5B9BFF`, the camera white, eyes and smile `#1D1D1F`.
+- On a dark ground the cap, jacket and outline turn `#5B9BFF`.
+- Boxy in text is a stamp in the palette and keeps the first Boxy, a frame still being drawn:
 
 ```
 ╭────╴╱
@@ -35,8 +34,9 @@ seconds; both stop for reduced motion. Never a solid block (that read as a toy b
 ▣─────▣
 ```
 
-Boxy appears on the landing, the welcome card, the empty canvas and the ad's end card. Never inside the
-app icon, never with a frame around it, never with props.
+Boxy appears on the welcome card, the empty canvas, the launch splash and the ad's end card (the ad shows the
+first Boxy until it is filmed again). Never inside the app icon, never with a frame around it, and the camera is
+the only prop.
 
 ## Colour
 One palette, the same numbers on every platform. `tokens.css` is the one token file (color light and dark,

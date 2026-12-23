@@ -98,7 +98,7 @@ function monoBlock(lines, x, y, size, lh, color = INK, alpha = 1) {
   lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh)); ctx.restore();
 }
 
-function boxy(cx, cy, s, t, wave = 0) { // brand/mascot.svg: a frame still being drawn, cursor eyes, handle feet
+function boxy(cx, cy, s, t, wave = 0) { // the first Boxy, as filmed: a frame still being drawn, cursor eyes, handle feet
   const k = s / 120;
   ctx.save(); ctx.translate(cx - 120 * k, cy - 128 * k); ctx.scale(k, k);
   ctx.fillStyle = '#DCE8FF'; rr(67, 77, 106, 106, 21); ctx.fill();

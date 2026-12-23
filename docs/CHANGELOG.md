@@ -3,6 +3,10 @@
 Davey was called Icelus, Charwork, Wiretext, Blockframe, Blockprint, Glyphic and Glyphbox before. Every release
 ships on the web, iPhone, iPad and Mac unless it says otherwise.
 
+## Next
+
+- Boxy is now a Main Street photographer, with a flat cap and a camera. The tutorial is five things to do, with the three reading steps gone. Web and native.
+
 ## 2026-12-18
 
 - **55.7.0** Davey Pro on iPhone, iPad and Mac: React and SwiftUI code, the build brief, presenting and PowerPoint, with 3 days free. The editor and every other export stay free, and anyone who already had Davey keeps it all. Native only.
