@@ -44,7 +44,7 @@ import {
   toAscii, trimText, toMarkdown, serializeProject, parseProject, screensDocument,
   groupElements, ungroupElements, groupMates, makeSymbol, detachSymbol, symbolUses, freshTag, accentMask, adjustLayer, partsInside,
 } from './lib/engine.js';
-import { getPreset } from './lib/presets.js';
+import { getPreset, PHOTO_TOOL } from './lib/presets.js';
 import { goToStep, takeSnapshot, cleanSnapshotName } from './lib/history.js';
 import { useWebMCP } from './lib/webmcp.js';
 import { encodeShare, decodeShare } from './lib/share.js';
@@ -895,7 +895,7 @@ export default function App() {
       {presenting && <Present slides={presenting} onClose={closePresent} />}
       {playing && <Play elements={state.elements} start={playing} onClose={closePlay} />}
       {filesOpen && <FilesPanel files={files} onClose={() => setFilesOpen(false)} />}
-      {chatOpen && <ChatPanel first={typeof chatOpen === 'string' ? chatOpen : ''} onClose={() => setChatOpen(false)} current={describedSource} currentName={describedScreen?.text}
+      {chatOpen && <ChatPanel first={typeof chatOpen === 'string' ? chatOpen : ''} onClose={() => setChatOpen(false)} onPhoto={() => handleSelectPreset(PHOTO_TOOL)} current={describedSource} currentName={describedScreen?.text}
         area={cellArea(cellSel)} notes={describedNotes} onScreen={source => { dispatch({ type: 'PLACE_DESCRIBED', source, replaceId: describedScreen?.id, area: cellArea(cellSel) }); setCellSel([]); }} />}
       <input ref={photoRef} type="file" accept="image/*" hidden onChange={handlePhoto} />
       <input ref={fileRef} type="file" accept=".davey,.icelus,.morphis,.morpheus,.glyphbox,.glyphic,.blockprint,.json,.txt,text/plain,application/json" hidden onChange={handleOpenFile} />

@@ -28,9 +28,9 @@
     "davey": "bin/davey.js"
   },
   "files": [
-    "bin/davey.js",
-    "src/lib/*.js",
-    "!src/lib/*.test.js"
+    "bin",
+    "src/lib",
+    "!**/*.test.js"
   ],
   "publishConfig": {
     "access": "public"

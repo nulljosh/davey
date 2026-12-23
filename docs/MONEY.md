@@ -12,9 +12,17 @@ Handing a screen to a developer or a room: React and SwiftUI code, the build bri
 
 Anyone who had Davey before 55.7.0 keeps everything (`ProPlan.hadItBefore`).
 
-## What an account gets you
+## What an account gets
 
-A display name, kept with your email address. That is all: files stay on the device, every free feature works signed out, and Davey Pro belongs to the Apple ID, not to the account. So the paid line is drawn at Pro, not at sign-in.
+An account is optional and unlocks nothing paid. It is an email, a password and a display name on jaybulb-api. Signed in you can set your name, sign out, or delete the account from Profile. Everything works signed out (`src/lib/account.js`, `ios/App/AccountSheet.swift`, `src/components/AccountPanel.jsx`).
+
+Pro does not use an account. `ProStore` asks the App Store on the device (`ios/App/AppPro.swift`), and it is not live until 55.7.0 ships.
+
+Ways to gate something on an account (none built; Joshua's call):
+
+1. Keep Pro on the App Store, as now. No server, and the last answer is kept for offline use. Recommended until cloud projects exist.
+2. Gate a free feature behind sign-in alone. Nothing is paid, and it breaks "works without an account" in `docs/PRIVACY.md` and the whitepaper.
+3. Gate a server feature by account entitlement, such as cloud projects (roadmap v62). This needs jaybulb-api to store plan status, a second billing source.
 
 ## Who pays and why
 
