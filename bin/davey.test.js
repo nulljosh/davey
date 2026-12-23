@@ -42,3 +42,15 @@ describe('check README wireframes', () => {
     expect(run(['check', 'a.md'], () => '```\n┌─┐\n└─┘\n```').out).toBe('ok, 1 file');
   });
 });
+
+describe('the installed command', () => {
+  it('runs through a link, the way npm and npx start it', async () => {
+    const { mkdtempSync, symlinkSync } = await import('node:fs');
+    const { tmpdir } = await import('node:os');
+    const { join } = await import('node:path');
+    const { execFileSync } = await import('node:child_process');
+    const link = join(mkdtempSync(join(tmpdir(), 'davey-')), 'davey');
+    symlinkSync(join(import.meta.dirname, 'davey.js'), link);
+    expect(execFileSync(process.execPath, [link, 'draw'], { input: '[Go]\n', encoding: 'utf8' })).toContain('[ Go ]');
+  });
+});

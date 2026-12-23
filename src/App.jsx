@@ -6,6 +6,7 @@ import Canvas from './components/Canvas.jsx';
 import Inspector from './components/Inspector.jsx';
 import Boxy from './components/Boxy.jsx';
 import Tutorial from './components/Tutorial.jsx';
+import Welcome from './components/Welcome.jsx';
 import Present from './components/Present.jsx';
 import Play from './components/Play.jsx';
 import FilesPanel, { useFiles } from './components/FilesPanel.jsx';
@@ -885,27 +886,16 @@ export default function App() {
         </div>
       )}
 
-      {showTour && (
-        <div className="tour-overlay" onClick={dismissTour}>
-          <div className="tour-card" role="dialog" aria-modal="true" aria-label={t('tour_title')} onClick={(e) => e.stopPropagation()}>
-            <Boxy size={96} />
-            <h2>{t('tour_title')}</h2>
-            <p className="tour-lead">{t('tour_lead')}</p>
-            <button className="btn btn-primary" onClick={() => { dismissTour(); setChatOpen(true); }}>{t('describe_title')}</button>
-            <button className="btn tour-skip" onClick={startLesson}>{t('tour_lesson')}</button>
-            <button className="btn tour-skip" onClick={dismissTour}>{t('tour_explore')}</button>
-          </div>
-        </div>
-      )}
+      {showTour && <Welcome onClose={dismissTour} onLesson={startLesson} onDescribe={words => { dismissTour(); setChatOpen(words); }} />}
       {accountOpen && (
         <AccountPanel tab={accountOpen} onClose={() => { setAccountOpen(false); setRecovery(false); }} user={user} setUser={setUser} recovery={recovery} setRecovery={setRecovery}
           settings={{ darkMode, setDarkMode, look, setLook, more, setMore, onTutorial: startLesson }} />
       )}
-      {lesson !== null && <Tutorial step={lesson} onClose={() => setLesson(null)} onNext={() => setLesson(l => l + 1)} />}
+      {lesson !== null && <Tutorial step={lesson} onClose={() => setLesson(null)} />}
       {presenting && <Present slides={presenting} onClose={closePresent} />}
       {playing && <Play elements={state.elements} start={playing} onClose={closePlay} />}
       {filesOpen && <FilesPanel files={files} onClose={() => setFilesOpen(false)} />}
-      {chatOpen && <ChatPanel onClose={() => setChatOpen(false)} onPhoto={() => handleSelectPreset(PHOTO_TOOL)} current={describedSource} currentName={describedScreen?.text}
+      {chatOpen && <ChatPanel first={typeof chatOpen === 'string' ? chatOpen : ''} onClose={() => setChatOpen(false)} onPhoto={() => handleSelectPreset(PHOTO_TOOL)} current={describedSource} currentName={describedScreen?.text}
         area={cellArea(cellSel)} notes={describedNotes} onScreen={source => { dispatch({ type: 'PLACE_DESCRIBED', source, replaceId: describedScreen?.id, area: cellArea(cellSel) }); setCellSel([]); }} />}
       <input ref={photoRef} type="file" accept="image/*" hidden onChange={handlePhoto} />
       <input ref={fileRef} type="file" accept=".davey,.icelus,.morphis,.morpheus,.glyphbox,.glyphic,.blockprint,.json,.txt,text/plain,application/json" hidden onChange={handleOpenFile} />
@@ -920,7 +910,7 @@ export default function App() {
         <div className="app-header-actions header-desktop">
           <button className="btn btn-icon-round" onClick={handleUndo} title={t('undo_hint')} aria-label={t('undo')}><UndoIcon /></button>
           <button className="btn btn-icon-round" onClick={handleRedo} title={t('redo_hint')} aria-label={t('redo')}><RedoIcon /></button>
-          {!DEMO && <button className="btn" onClick={() => setChatOpen(o => !o)} aria-pressed={chatOpen}>{t('describe')}</button>}
+          {!DEMO && <button className="btn" onClick={() => setChatOpen(o => !o)} aria-pressed={!!chatOpen}>{t('describe')}</button>}
           <button className="btn" onClick={() => fileRef.current && fileRef.current.click()}>{t('open')}</button>
           <details className="menu">
             <summary className="btn btn-primary">{t('export')}</summary>
@@ -964,7 +954,7 @@ export default function App() {
         {/* Mobile header: icons only */}
         <div className="app-header-actions header-mobile">
           {/* Undo and Redo live in the bottom bar on a phone, so the header keeps the one thing that makes a screen. */}
-          {!DEMO && <button className="btn" onClick={() => setChatOpen(o => !o)} aria-pressed={chatOpen}>{t('describe')}</button>}
+          {!DEMO && <button className="btn" onClick={() => setChatOpen(o => !o)} aria-pressed={!!chatOpen}>{t('describe')}</button>}
           {DEMO ? (<button className="btn btn-icon-round" onClick={() => setDarkMode(d => !d)} title={t('toggle_dark')} aria-label={t('toggle_dark')}>
             {darkMode ? <SunIcon /> : <MoonIcon />}
           </button>) : (<button className="btn btn-icon-round" onClick={() => setAccountOpen('settings')} title={t('settings')} aria-label={t('settings')}><GearIcon /></button>)}
