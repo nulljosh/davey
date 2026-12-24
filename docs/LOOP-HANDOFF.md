@@ -23,3 +23,5 @@ A /loop that works `roadmap.md` one item per tick: build the smallest version th
 ```
 /loop Read ~/.claude/loops/davey.md and run one tick.
 ```
+
+- When 55.7.0 is live in the App Store, put this back at the end of the first answers in the FAQ on the landing page (taken out 2026-12-23, it was not true yet): "In the Apple apps, Davey Pro adds React and SwiftUI code, a build brief and PowerPoint for $1.99 a month or $14.99 a year, after 3 free days."
