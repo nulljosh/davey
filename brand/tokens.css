@@ -60,8 +60,8 @@
   --accent-muted: rgba(29, 78, 216, 0.12);
   --ring: 0 0 0 4px rgba(29, 78, 216, 0.30);
 
-  /* The landing's navy band (landing/landing.css copies these, since landing/ ships alone): the navy of Boxy's
-     face, a deeper night in dark, pale blue ink for type on it. Display type tracks to --display. */
+  /* The landing's navy band (landing/landing.css copies these, since landing/ ships alone): navy,
+     a deeper night in dark, pale blue ink for type on it. Display type tracks to --display. */
   --display:     -0.035em;
   --field:       #0B1F5C;
   --field-deep:  #061133;

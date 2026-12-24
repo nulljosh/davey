@@ -98,23 +98,30 @@ function monoBlock(lines, x, y, size, lh, color = INK, alpha = 1) {
   lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh)); ctx.restore();
 }
 
-function boxy(cx, cy, s, t, wave = 0) { // brand/mascot.svg: a frame still being drawn, cursor eyes, handle feet
+function boxy(cx, cy, s, t, wave = 0) { // brand/mascot.svg: a photographer in a hat, with a camera on a strap
   const k = s / 120;
+  const block = (x, y, w, h, r, color) => { ctx.fillStyle = color; rr(x, y, w, h, r); ctx.fill(); };
+  const dome = (l, top, r, b, rad) => { // flat bottom, round top corners: the shirt and the crown of the hat
+    ctx.fillStyle = LIGHT; ctx.beginPath(); ctx.moveTo(l, b); ctx.arcTo(l, top, r, top, rad); ctx.arcTo(r, top, r, b, rad); ctx.lineTo(r, b); ctx.closePath(); ctx.fill();
+  };
   ctx.save(); ctx.translate(cx - 120 * k, cy - 128 * k); ctx.scale(k, k);
-  ctx.fillStyle = '#DCE8FF'; rr(67, 77, 106, 106, 21); ctx.fill();
-  ctx.strokeStyle = LIGHT; ctx.lineWidth = 14; ctx.lineCap = 'round';
-  ctx.beginPath(); ctx.moveTo(146, 70); ctx.lineTo(88, 70); ctx.arcTo(60, 70, 60, 98, 28); ctx.lineTo(60, 162); ctx.arcTo(60, 190, 88, 190, 28);
-  ctx.lineTo(152, 190); ctx.arcTo(180, 190, 180, 162, 28); ctx.lineTo(180, 104); ctx.stroke();
-  if (wave > 0) { // the pen waves
-    ctx.save(); ctx.translate(172, 75); ctx.rotate(Math.PI / 4 + Math.sin(t * 9) * 0.5 * wave); ctx.fillStyle = '#fff'; rr(-6, -17, 12, 34, 6); ctx.fill(); ctx.restore();
-  } else { ctx.save(); ctx.translate(172, 75); ctx.rotate(Math.PI / 4); ctx.fillStyle = '#fff'; rr(-6, -17, 12, 34, 6); ctx.fill(); ctx.restore(); }
-  ctx.lineWidth = 5; ctx.fillStyle = '#fff';
-  for (const x of [51, 171]) { rr(x, 181, 18, 18, 4); ctx.fill(); ctx.stroke(); }
+  dome(44, 146, 196, 216, 42);
+  ctx.fillStyle = '#fff'; for (const x of [92, 148]) ctx.fillRect(x - 2.5, 149, 5, 25);
+  block(82, 62, 76, 90, 36, '#DCE8FF');
+  ctx.save(); ctx.translate(120, 76); ctx.rotate(Math.sin(t * 9) * 0.12 * wave); ctx.translate(-120, -76); // the hat tips
+  dome(86, 32, 154, 72, 20);
+  ctx.fillStyle = '#DCE8FF'; ctx.fillRect(86, 58, 68, 10);
+  block(66, 70, 108, 12, 6, LIGHT);
+  ctx.restore();
   const blink = (t % 3.2) < 0.12 ? 0.15 : 1;
-  ctx.fillStyle = INK;
-  for (const x of [96, 133]) { rr(x, 121 - 15 * blink, 11, 30 * blink, 5.5 * blink); ctx.fill(); }
-  ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round';
-  ctx.beginPath(); ctx.moveTo(104, 156); ctx.quadraticCurveTo(120, 168, 136, 156); ctx.stroke();
+  for (const x of [103, 128]) block(x, 104 - 10 * blink, 9, 20 * blink, 4.5 * blink, INK);
+  ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(108, 126); ctx.quadraticCurveTo(120, 136, 132, 126); ctx.stroke();
+  block(104, 164, 32, 14, 5, '#fff');
+  block(84, 172, 72, 36, 9, '#fff');
+  block(107, 177, 26, 26, 13, LIGHT);
+  block(114, 184, 12, 12, 6, '#DCE8FF');
+  block(139, 178, 10, 7, 2, LIGHT);
   ctx.restore();
 }
 
@@ -258,7 +265,7 @@ function endScene(t) {
   const a = seg(t, 25.1, 25.7);
   if (a <= 0) return;
   ctx.save(); ctx.globalAlpha = a;
-  boxy(W / 2, 360 + Math.sin(t * 2.4) * 8, 250, t, seg(t, 25.6, 26.0) * (1 - seg(t, 28.2, 28.6)));
+  boxy(W / 2, 340 + Math.sin(t * 2.4) * 8, 250, t, seg(t, 25.6, 26.0) * (1 - seg(t, 28.2, 28.6)));
   text('Davey', W / 2, 640, 132, 700);
   text('Sketch a screen in plain text.', W / 2, 740, 48, 600, 'rgba(255,255,255,.88)');
   text('Free on the web and the App Store.', W / 2, 850, 30, 600, 'rgba(255,255,255,.78)', 'center', seg(t, 26.4, 27.0));
