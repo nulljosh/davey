@@ -124,11 +124,23 @@ enum FileLibrary {
     private static func url(_ id: String) -> URL? { dir?.appendingPathComponent("\(id).json") }
     /// The index, or a new one that files the canvas already open as Untitled.
     static func loadIndex() -> FileIndex {
-        let index = cleanIndex(dir.flatMap { try? Data(contentsOf: $0.appendingPathComponent("index.json")) })
+        let file = dir?.appendingPathComponent("index.json")
+        let data = file.flatMap { try? Data(contentsOf: $0) }
+        let index = cleanIndex(data)
+        if data != nil, index.files.isEmpty, let file { setAside(file) }
         return index.files.isEmpty ? addFile(index, id: newFileId(), name: "Untitled") : index
     }
     static func saveIndex(_ index: FileIndex) { if let u = dir?.appendingPathComponent("index.json") { try? serializeIndex(index).write(to: u, options: .atomic) } }
-    static func load(_ id: String) -> EditorState? { url(id).flatMap { try? String(contentsOf: $0, encoding: .utf8) }.flatMap(parseProject) }
+    static func load(_ id: String) -> EditorState? {
+        guard let file = url(id), FileManager.default.fileExists(atPath: file.path) else { return nil }
+        let state = (try? String(contentsOf: file, encoding: .utf8)).flatMap(parseProject)
+        if state == nil { setAside(file) }
+        return state
+    }
+    /// Keep an unreadable file under another name so the next save cannot overwrite it.
+    private static func setAside(_ file: URL) {
+        try? FileManager.default.moveItem(at: file, to: file.appendingPathExtension("unreadable-\(Int(Date().timeIntervalSince1970))"))
+    }
     static func save(_ id: String, _ state: EditorState) { if let u = url(id) { try? serializeProject(state).write(to: u, atomically: true, encoding: .utf8) } }
     static func delete(_ id: String) { if let u = url(id) { try? FileManager.default.removeItem(at: u) } }
 }
