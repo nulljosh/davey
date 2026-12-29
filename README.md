@@ -1,10 +1,10 @@
-<img src="icon.svg" width="80" alt="Davey">
+![Davey: describe a screen, it takes shape](brand/kit/1-cover.png)
 
 ![version](https://img.shields.io/badge/version-v55.7.0-blue)
 ![license](https://img.shields.io/badge/license-Apache%202.0-green)
 [![tests](https://github.com/nulljosh/davey/actions/workflows/test.yml/badge.svg)](https://github.com/nulljosh/davey/actions/workflows/test.yml)
 
-**[davey.jaybulb.com](https://davey.jaybulb.com)** · [App Store](https://apps.apple.com/app/id6794988951)
+[App Store](https://apps.apple.com/app/id6794988951)
 
 Describe a screen and it draws. Edit it like Figma, with real buttons, fields and switches. Underneath, every screen is text on a character grid, so it pastes into a README or a chat and stays editable.
 
@@ -21,7 +21,7 @@ npm install && npm run dev
 npm test
 ```
 
-[Whitepaper](docs/WHITEPAPER.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](roadmap.md) · [Privacy](docs/PRIVACY.md)
+[Whitepaper](docs/WHITEPAPER.md) · [Architecture](docs/ARCHITECTURE.md) · [Brand](brand/BRAND.md) · [Roadmap](roadmap.md) · [Privacy](docs/PRIVACY.md)
 
 ## License
 
