@@ -60,13 +60,25 @@
   --accent-muted: rgba(29, 78, 216, 0.12);
   --ring: 0 0 0 4px rgba(29, 78, 216, 0.30);
 
-  /* The landing's navy band (landing/landing.css copies these, since landing/ ships alone): navy,
-     a deeper night in dark, pale blue ink for type on it. Display type tracks to --display. */
-  --display:     -0.035em;
-  --field:       #0B1F5C;
-  --field-deep:  #061133;
-  --on-field:    #F2F5FF;
-  --on-field-2:  #A9C4F7;
+  /* The icon's colors, for the site, the kit and pictures of the product (landing/landing.css copies them, since
+     landing/ ships alone). Blueprint and sky are grounds, the tiles are surfaces with --tile-ink words; actions stay
+     --accent. */
+  --night:       #0A1F55;
+  --blueprint:   #123A8C;
+  --wire:        #8FD0FF;
+  --sky:         #D8EEFF;
+  --sky-deep:    #8CC4FF;
+  --tile-red:    #FF4F45;
+  --tile-yellow: #FFC928;
+  --tile-green:  #2FC85A;
+  --tile-blue:   #1C7BFF;
+  --tile-ink:    #15161C;  /* not --ink: the app's real parts use that for a part's own color */
+  --seam:        15.08deg;  /* how far the icon's seam leans */
+  --r-tile:      24px;
+
+  /* Display face for headlines and the name, never body text or the app (type/build_font.py). */
+  --font-display: "Boxy", var(--font);
+  --display:     -0.015em;
 }
 
 /* Dark is true black, grouped surfaces #1c1c1e. */
