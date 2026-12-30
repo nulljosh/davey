@@ -8,22 +8,36 @@
 
 /* Begin PBXBuildFile section */
 		011FDDC0EC2C0C5EB8FD3AEA /* Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E8EAD09972F565B8B9AD9B1 /* Actions.swift */; };
+		068E6ABE38BB062F774BAC87 /* Symbols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63206A574FEA1F126C33D121 /* Symbols.swift */; };
+		07983F106D8EBCC9678A6B7F /* Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E8EAD09972F565B8B9AD9B1 /* Actions.swift */; };
+		108DDA3EF92D7A8A1611E929 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1271438814519A60403637E /* Project.swift */; };
 		12083C5BDEF96015E150661E /* CaptureSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D622F239DC9F5E9865D046C1 /* CaptureSheet.swift */; };
 		1A99163088AF850D36C7FF9F /* Select.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACFC3BEFBD469D5195D4FE69 /* Select.swift */; };
 		1F5B57660F1F3C535AF501CC /* ContentView+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0CEC0F7BB36091FC190026E /* ContentView+Actions.swift */; };
 		2093F7661B5B3434088503DD /* PresentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 053910BC81289AF29511D5DD /* PresentView.swift */; };
+		236414DE1587234988B7956B /* PaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8945D3918DC618A6F25FC4CE /* PaletteView.swift */; };
+		251A38591672C63D8372CAA5 /* Lines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2765ECDA6E1ACBA3240F2761 /* Lines.swift */; };
 		2757BAF3E83FC52269E626AF /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0F1E277A6F9BBEA83CECA3 /* Library.swift */; };
 		2A255C08BB6221D5882F0059 /* HTML.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13F347F9CE053C3FAEBC2E1D /* HTML.swift */; };
+		2D05362720D4854CC0124A7F /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73F50966B0C97A6C42CCD8BE /* Store.swift */; };
 		2D1FD5DC457C49BC8781CE68 /* Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D468424BC9F5CC5D60F63 /* Layout.swift */; };
+		2D5A3FFF59F70EA6DACCACFF /* Mask.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7484664CFE4BDA8AA8848B7 /* Mask.swift */; };
+		2F999ED53CA5FABC8D577D22 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C68C688A93E41F47B4796EA9 /* ContentView.swift */; };
 		3776B242E934BF7CAC2B12D8 /* TutorialViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2FC1E85FD42413BCAD0CD3D /* TutorialViews.swift */; };
 		3E7F9484C9D87C3C424DBD15 /* CanvasVarsMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95B49F51AE592B47EE36E0D /* CanvasVarsMenu.swift */; };
 		407F57B6167F998B0A8528C8 /* DaveyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F09FC96E669CA10D10E56C /* DaveyApp.swift */; };
+		42AC62ADAD4A3A9E96EFABD8 /* DaveyWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 75AF4342CB17509F668E478B /* DaveyWatch.app */; platformFilters = (ios, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		5255A5618429BBCBD0DC217A /* Lines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2765ECDA6E1ACBA3240F2761 /* Lines.swift */; };
 		52B9CFAA0AFFEF325E05E019 /* Handoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847694F0A4ACFD668B6554AD /* Handoff.swift */; };
 		55F73D2B87FEAAAEC840FCBA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A37D769EBD4AC1A82B880074 /* Theme.swift */; };
 		590EA4B92CD89E9D4F3E67D8 /* Mask.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7484664CFE4BDA8AA8848B7 /* Mask.swift */; };
 		5952DF5B1404209D2FC71AE1 /* Brush.swift in Sources */ = {isa = PBXBuildFile; fileRef = 095B1C4A1AF6A03F1B8828FD /* Brush.swift */; };
 		5CC1CD8FBA3202E7B9B8D943 /* ContentView+Phone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A3A9F6C133C10C8D996A2F3 /* ContentView+Phone.swift */; };
+		5E5EAF24D8A8B270327CF7C1 /* Hotspots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC8654A6A696ABF0C4F87FF /* Hotspots.swift */; };
+		6111D27F334700C2B1F86FA8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F2E10BF488ACDC8BDD06915C /* Assets.xcassets */; };
+		6362F0D88ACCF791C6C5B524 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A37D769EBD4AC1A82B880074 /* Theme.swift */; };
+		65D62845C67A0033F5336B52 /* Modes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4332C325EC642353F20C6DFE /* Modes.swift */; };
+		6B19565F950675B2B9FD2F60 /* Shapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7645F8B9F00DE89E6CD26F18 /* Shapes.swift */; };
 		6B5C3C5337A8153B263B80FA /* Real.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECA04CB8DE2DFCF48E67F02 /* Real.swift */; };
 		6C27F40FDCBBB6883141E4D9 /* Heal.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5285AAC4BB62EB2C8BB9B68 /* Heal.swift */; };
 		6CBB86657384A70B4CB1EE95 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8CDB29BB83366DF45EDD176 /* Palette.swift */; };
@@ -32,6 +46,7 @@
 		7133C531373B1557B65AA3FC /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9175793692EF70AEC34E62B /* PlayView.swift */; };
 		7264A938E55CA399853DDF84 /* Photo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B140F07A0CC64104E2ACA6 /* Photo.swift */; };
 		734E1421BC82B3B6CC0D887E /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9961462D5A08C4C570CFF6F0 /* CanvasView.swift */; };
+		7499A013569087BA0FFB61EE /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DCB2355769D8AF50477E772 /* History.swift */; };
 		7D4DD8DEF3408A3706F7E048 /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E62543F39316C6BE98D0153 /* Import.swift */; };
 		80FC56B699C7B43F9B4289F0 /* Inspect.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22190DF442D9E002D250D03 /* Inspect.swift */; };
 		81ED295AC6535AA727FB0371 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840ED85BAF72300ECF7DCECD /* Intents.swift */; };
@@ -42,8 +57,11 @@
 		8946A1D4F8A27EA766E68C54 /* Code.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E61F17E785B33F6B00FEAF0 /* Code.swift */; };
 		8BCAD481328681B0DD867430 /* Davey.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 3070B5F54E857EA999602E01 /* Davey.storekit */; };
 		8DE888333B5484E0E04704BC /* DaveyPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84AB303388735A4ABB91DA0D /* DaveyPro.swift */; };
+		8F2449D0839833C84FF94F6F /* Heal.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5285AAC4BB62EB2C8BB9B68 /* Heal.swift */; };
+		8FFDB0738DDF31CF3EB013D0 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97E7A4A1D67B35FBA2B75AEA /* CanvasView.swift */; };
 		9072A26C62A126308B9F6205 /* MaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DAE834B1FC5A34F194279B1 /* MaskView.swift */; };
 		96A883A4BD04DA1F899D53FE /* ContentView+Files.swift in Sources */ = {isa = PBXBuildFile; fileRef = 416BEAFC909E0D4F281A3F97 /* ContentView+Files.swift */; };
+		972F7F1D51D8A50D24983A99 /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5932B3E82F2C1948A83E379 /* Engine.swift */; };
 		981C80C80B0DF700514B1428 /* Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F9C833345A43BB4645B286E /* Color.swift */; };
 		9C7E5E6617F5ECCD656B95B6 /* Shapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7645F8B9F00DE89E6CD26F18 /* Shapes.swift */; };
 		9D547F34EBC0456B5E894AE6 /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5932B3E82F2C1948A83E379 /* Engine.swift */; };
@@ -58,21 +76,25 @@
 		BC2FE33BAE9D6638B457B9F9 /* LiveCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA63584B43EA47723D2824B /* LiveCodeView.swift */; };
 		C043AD964768C42104DE69DE /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5741DF734E0FC14C3E05E458 /* Deck.swift */; };
 		C4029A1C0827B0D656165379 /* Pptx.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEFEBCFFC7923D45E7C2D7D2 /* Pptx.swift */; };
+		C609BE5BAEAA30D114E584D7 /* DaveyWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DDA6CEA2A6051BFBCC7363C /* DaveyWatchApp.swift */; };
 		C6B825EA899C55335B1AE39D /* BoxyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D689D26301A06987C1318BE3 /* BoxyView.swift */; };
 		C7C3BBF371659861CC6280E0 /* Syntax.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47FA90F735930DFC5501A1D5 /* Syntax.swift */; };
 		C98247246422209C41CD5609 /* ContentView+Brush.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F056091B43FA0DA706EC9CB /* ContentView+Brush.swift */; };
 		D06C68CA9A773FE797912ED3 /* Hotspots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC8654A6A696ABF0C4F87FF /* Hotspots.swift */; };
 		D47AF3286A603933847D6FB2 /* PaywallTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76DE941528FF945FD4F6A5CC /* PaywallTests.swift */; };
+		D59F361DC6E858BBF0BD7FD1 /* Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417D468424BC9F5CC5D60F63 /* Layout.swift */; };
 		D75E4708704E2CA86313047E /* CopySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA77926DB17ECDDDF332585 /* CopySheet.swift */; };
 		D7C8B6B04D5062FC9802BAF4 /* Files.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DA85E0F65EDCFE33F757900 /* Files.swift */; };
 		D845AD816CB569A6F0632C43 /* Tweaks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8949FCC26BD5158CCBF002A5 /* Tweaks.swift */; };
 		D9CF46FDB48BF43E93843911 /* Presets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 824C5F5A8AC7B022C16CBB29 /* Presets.swift */; };
 		DED4E1E8D590DB8B0D56E087 /* Symbols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63206A574FEA1F126C33D121 /* Symbols.swift */; };
+		DFB669C872D2D17385762F12 /* Presets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 824C5F5A8AC7B022C16CBB29 /* Presets.swift */; };
 		E5FE112DFD018CF0F2B60C7C /* RealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8E969806F17B0B531CD3D2 /* RealView.swift */; };
 		E6A9C550887821874763C8E7 /* CopyDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2595A535695D662072635E3 /* CopyDeck.swift */; };
 		E97838119946E9C3727876D4 /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DCB2355769D8AF50477E772 /* History.swift */; };
 		E9784D7238059C966E6BDBAF /* Tutorial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF1174E09F8DBCFEF97EF71 /* Tutorial.swift */; };
 		EA45CCB65E368E3B02B9ED86 /* AccountSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73FC1477612824060E9717CE /* AccountSheet.swift */; };
+		EE20A2F6F64971E168EC902E /* Grids.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE222CC62A9887C1DDBD2B04 /* Grids.swift */; };
 		EE513032765F579ED8F48584 /* ContentView+Toolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 326C62C8C28D03F6DF4B0821 /* ContentView+Toolbar.swift */; };
 		F1262C0E9ACC66213F88D4A9 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1271438814519A60403637E /* Project.swift */; };
 		F27D5B930266793FD8E27D29 /* HistorySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D95FF0103F2B30DF075041B /* HistorySheet.swift */; };
@@ -84,6 +106,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		780672CE5C7FDB58AC1C486B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B38C0CB8C230D00892A7F54C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0F55D9F4BC43BB99513DEB3D;
+			remoteInfo = DaveyWatch;
+		};
 		86FD1734B99159565D3A7D77 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = B38C0CB8C230D00892A7F54C /* Project object */;
@@ -92,6 +121,20 @@
 			remoteInfo = "Davey-iOS";
 		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DB8063E68F665243A067DF81 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				42AC62ADAD4A3A9E96EFABD8 /* DaveyWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		012D17C2A5F556D0DFB246A7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -129,6 +172,7 @@
 		73F50966B0C97A6C42CCD8BE /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
 		73FC1477612824060E9717CE /* AccountSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSheet.swift; sourceTree = "<group>"; };
 		74DE4AB2EB146C0DAFDD21B1 /* AppPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPro.swift; sourceTree = "<group>"; };
+		75AF4342CB17509F668E478B /* DaveyWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DaveyWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7645F8B9F00DE89E6CD26F18 /* Shapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shapes.swift; sourceTree = "<group>"; };
 		76DE941528FF945FD4F6A5CC /* PaywallTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTests.swift; sourceTree = "<group>"; };
 		7F9C833345A43BB4645B286E /* Color.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color.swift; sourceTree = "<group>"; };
@@ -136,10 +180,13 @@
 		840ED85BAF72300ECF7DCECD /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
 		847694F0A4ACFD668B6554AD /* Handoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Handoff.swift; sourceTree = "<group>"; };
 		84AB303388735A4ABB91DA0D /* DaveyPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaveyPro.swift; sourceTree = "<group>"; };
+		8945D3918DC618A6F25FC4CE /* PaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteView.swift; sourceTree = "<group>"; };
 		8949FCC26BD5158CCBF002A5 /* Tweaks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tweaks.swift; sourceTree = "<group>"; };
+		8DDA6CEA2A6051BFBCC7363C /* DaveyWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaveyWatchApp.swift; sourceTree = "<group>"; };
 		8E0F1E277A6F9BBEA83CECA3 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
 		8EC8654A6A696ABF0C4F87FF /* Hotspots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotspots.swift; sourceTree = "<group>"; };
 		8F056091B43FA0DA706EC9CB /* ContentView+Brush.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Brush.swift"; sourceTree = "<group>"; };
+		97E7A4A1D67B35FBA2B75AEA /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
 		9961462D5A08C4C570CFF6F0 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
 		9B77FC13E31A5F3910471200 /* DaveyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DaveyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9DA85E0F65EDCFE33F757900 /* Files.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Files.swift; sourceTree = "<group>"; };
@@ -155,6 +202,7 @@
 		B9175793692EF70AEC34E62B /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
 		BD333D0F8A88CED5F2CC1135 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
 		C5D54FB4E4FCBCDD28EAC79E /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		C68C688A93E41F47B4796EA9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		C70550A66D5E42DCF5A294BC /* ContentView+Canvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView+Canvas.swift"; sourceTree = "<group>"; };
 		C924693B46FFC23287187440 /* LayersSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayersSheet.swift; sourceTree = "<group>"; };
 		C95B49F51AE592B47EE36E0D /* CanvasVarsMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasVarsMenu.swift; sourceTree = "<group>"; };
@@ -170,6 +218,7 @@
 		E5932B3E82F2C1948A83E379 /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine.swift; sourceTree = "<group>"; };
 		F22190DF442D9E002D250D03 /* Inspect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inspect.swift; sourceTree = "<group>"; };
 		F2595A535695D662072635E3 /* CopyDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CopyDeck.swift; sourceTree = "<group>"; };
+		F2E10BF488ACDC8BDD06915C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		FEFEBCFFC7923D45E7C2D7D2 /* Pptx.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pptx.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -179,8 +228,18 @@
 			children = (
 				D20DF027CC13B6AB8C8C1060 /* App */,
 				9BD0B12B1F64EC75FBFE9CED /* UITests */,
+				EAE1B420B1D6896511F7D21D /* watchos */,
 				D523DF0351D2EB4A4CBA82DF /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		6CC7D149AE17C37AAB7E816A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				97E7A4A1D67B35FBA2B75AEA /* CanvasView.swift */,
+				8945D3918DC618A6F25FC4CE /* PaletteView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 		9BD0B12B1F64EC75FBFE9CED /* UITests */ = {
@@ -277,23 +336,56 @@
 			children = (
 				DC01E3A358F2337C5E23E100 /* Davey-iOS.app */,
 				9B77FC13E31A5F3910471200 /* DaveyUITests.xctest */,
+				75AF4342CB17509F668E478B /* DaveyWatch.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		EAE1B420B1D6896511F7D21D /* watchos */ = {
+			isa = PBXGroup;
+			children = (
+				F2E10BF488ACDC8BDD06915C /* Assets.xcassets */,
+				C68C688A93E41F47B4796EA9 /* ContentView.swift */,
+				8DDA6CEA2A6051BFBCC7363C /* DaveyWatchApp.swift */,
+				6CC7D149AE17C37AAB7E816A /* Views */,
+			);
+			name = watchos;
+			path = ../watchos;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		0F55D9F4BC43BB99513DEB3D /* DaveyWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3DB62533FB53EB2D96138DF /* Build configuration list for PBXNativeTarget "DaveyWatch" */;
+			buildPhases = (
+				4C0F9354748FC1D62E9CA58E /* Sources */,
+				66EE6CC44A7A04F39229784E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DaveyWatch;
+			packageProductDependencies = (
+			);
+			productName = DaveyWatch;
+			productReference = 75AF4342CB17509F668E478B /* DaveyWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
 		7E4C7AAEA4C655087F3E0638 /* Davey-iOS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2BB5C26A4942213F3189C551 /* Build configuration list for PBXNativeTarget "Davey-iOS" */;
 			buildPhases = (
 				C366C9BD0D832650557ED39D /* Sources */,
 				5FDB96320E1DD7315C8772BE /* Resources */,
+				DB8063E68F665243A067DF81 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				061AA48F9EFBD6BB52E7648B /* PBXTargetDependency */,
 			);
 			name = "Davey-iOS";
 			packageProductDependencies = (
@@ -330,6 +422,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					0F55D9F4BC43BB99513DEB3D = {
+						DevelopmentTeam = QMM486NPYC;
+						ProvisioningStyle = Automatic;
+					};
 					7E4C7AAEA4C655087F3E0638 = {
 						DevelopmentTeam = QMM486NPYC;
 						ProvisioningStyle = Automatic;
@@ -379,6 +475,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				0F55D9F4BC43BB99513DEB3D /* DaveyWatch */,
 				7E4C7AAEA4C655087F3E0638 /* Davey-iOS */,
 				D154CBEC3437EA8F9C28153C /* DaveyUITests */,
 			);
@@ -395,6 +492,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		66EE6CC44A7A04F39229784E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6111D27F334700C2B1F86FA8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A927B89F20D6BFEA89BE7D6A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -406,6 +511,33 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		4C0F9354748FC1D62E9CA58E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07983F106D8EBCC9678A6B7F /* Actions.swift in Sources */,
+				8FFDB0738DDF31CF3EB013D0 /* CanvasView.swift in Sources */,
+				2F999ED53CA5FABC8D577D22 /* ContentView.swift in Sources */,
+				C609BE5BAEAA30D114E584D7 /* DaveyWatchApp.swift in Sources */,
+				972F7F1D51D8A50D24983A99 /* Engine.swift in Sources */,
+				EE20A2F6F64971E168EC902E /* Grids.swift in Sources */,
+				8F2449D0839833C84FF94F6F /* Heal.swift in Sources */,
+				7499A013569087BA0FFB61EE /* History.swift in Sources */,
+				5E5EAF24D8A8B270327CF7C1 /* Hotspots.swift in Sources */,
+				D59F361DC6E858BBF0BD7FD1 /* Layout.swift in Sources */,
+				251A38591672C63D8372CAA5 /* Lines.swift in Sources */,
+				2D5A3FFF59F70EA6DACCACFF /* Mask.swift in Sources */,
+				65D62845C67A0033F5336B52 /* Modes.swift in Sources */,
+				236414DE1587234988B7956B /* PaletteView.swift in Sources */,
+				DFB669C872D2D17385762F12 /* Presets.swift in Sources */,
+				108DDA3EF92D7A8A1611E929 /* Project.swift in Sources */,
+				6B19565F950675B2B9FD2F60 /* Shapes.swift in Sources */,
+				2D05362720D4854CC0124A7F /* Store.swift in Sources */,
+				068E6ABE38BB062F774BAC87 /* Symbols.swift in Sources */,
+				6362F0D88ACCF791C6C5B524 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		C366C9BD0D832650557ED39D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -494,6 +626,14 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		061AA48F9EFBD6BB52E7648B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilters = (
+				ios,
+			);
+			target = 0F55D9F4BC43BB99513DEB3D /* DaveyWatch */;
+			targetProxy = 780672CE5C7FDB58AC1C486B /* PBXContainerItemProxy */;
+		};
 		B4389D8E1A5686B87DCD1622 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 7E4C7AAEA4C655087F3E0638 /* Davey-iOS */;
@@ -584,6 +724,44 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
+		};
+		6C65D7475B478EFC0B263DEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Davey;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.nulljosh.wiretext;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.wiretext.watchos;
+				PRODUCT_NAME = Davey;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		82BF64FED2060D829037EC4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Davey;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.nulljosh.wiretext;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.wiretext.watchos;
+				PRODUCT_NAME = Davey;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
 		};
 		9CC4F03D3787CE530B4BEF3B /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -726,6 +904,15 @@
 			buildConfigurations = (
 				B5DFB2440817265ECC817FD7 /* Debug */,
 				69706E5FED703E6F11375099 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D3DB62533FB53EB2D96138DF /* Build configuration list for PBXNativeTarget "DaveyWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82BF64FED2060D829037EC4C /* Debug */,
+				6C65D7475B478EFC0B263DEF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
